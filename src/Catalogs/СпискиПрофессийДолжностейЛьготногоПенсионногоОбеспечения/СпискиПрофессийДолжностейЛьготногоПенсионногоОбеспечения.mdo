@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="a6aa6473-2b66-4763-ba09-59ee2b756069" extendedConfigurationObject="e75cd2d7-d7ee-490b-8ace-bcd537649baa">
+  <producedTypes>
+    <objectType typeId="95435764-5975-4068-9543-7a5666be5cdd" valueTypeId="31c940fc-40e5-4cb6-b34f-c3e94e9d12b7"/>
+    <refType typeId="e4956508-7137-4562-885a-99a3d98de281" valueTypeId="692b1a87-f025-4b45-930d-667bd4e92636"/>
+    <selectionType typeId="4c352086-229d-4e70-87bb-55508232359c" valueTypeId="2dfb34e9-6a55-46e2-a9e3-466a8350bd4c"/>
+    <listType typeId="27e0a236-1382-410a-9e18-6e3f97f92e81" valueTypeId="64e643fa-48af-4389-ad3c-f8dbdc1510ed"/>
+    <managerType typeId="09733ded-251a-4422-b7aa-2c99d1c0bd65" valueTypeId="f9c9d5fd-60f3-4483-b2f8-475481ff0421"/>
+  </producedTypes>
+  <name>СпискиПрофессийДолжностейЛьготногоПенсионногоОбеспечения</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:CatalogExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+</mdclass:Catalog>

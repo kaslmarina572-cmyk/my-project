@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="e38af2fe-cc5c-447a-ac3e-32c5d81b6dda" extendedConfigurationObject="97333d4d-0f21-412b-a13c-5f62b900e657">
+  <producedTypes>
+    <refType typeId="cd904562-e806-48a2-802a-0e5ff0526baa" valueTypeId="b867c36c-7f2b-4076-a3ab-0b8315b54e8b"/>
+    <listType typeId="b15d6fb5-3337-40a1-ae1c-4768f3439c29" valueTypeId="3782108b-27e9-416e-b4f2-fa34c8869e09"/>
+    <managerType typeId="fa7cd48f-63f4-4428-8d24-8290c0b8c2a8" valueTypeId="e2fdc119-5b17-4989-8ea2-e16fbaaca7fc"/>
+  </producedTypes>
+  <name>ВидыРаботСДосрочнойПенсией</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:EnumExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+</mdclass:Enum>

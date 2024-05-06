@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="91b075be-df92-4fdc-a014-892cb793553b">
+  <producedTypes>
+    <objectType typeId="744573a5-d94f-48c5-8981-c0e43276cd6c" valueTypeId="37068271-0cd9-424d-895a-42cbde7c652f"/>
+    <managerType typeId="23eb4069-da40-4971-8eb2-ad9475c1e0cd" valueTypeId="231496b9-8dac-4878-b3dc-13fea4955533"/>
+  </producedTypes>
+  <name>Доработка_СтатистикаПерсонала</name>
+  <synonym>
+    <key>ru</key>
+    <value>Доработка статистика персонала</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <templates uuid="4e91c03f-54b0-4220-bd7f-4bd7d5f973e8">
+    <name>ФормаП4</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма п4</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:Report>

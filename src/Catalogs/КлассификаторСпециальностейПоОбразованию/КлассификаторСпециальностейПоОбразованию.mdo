@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="9b1074a5-3fab-4563-ad6c-7eae717e37d6" extendedConfigurationObject="c61fbdf4-4876-4a75-82ed-f6c758578b66">
+  <producedTypes>
+    <objectType typeId="45a9aeb4-85eb-4733-840a-deda06cc70a6" valueTypeId="18c3a94b-dc4d-4732-9bcb-b7c504350c76"/>
+    <refType typeId="07047578-baaa-4f7d-8522-1c7c9f67506b" valueTypeId="327795ce-ab8f-4d0c-bed4-16b2759e4a78"/>
+    <selectionType typeId="8f2370d1-9a1a-40f9-bd97-b13feeae789b" valueTypeId="f0b69377-ce62-43fd-9da0-790422aa8a80"/>
+    <listType typeId="2ea20fd9-886b-41a4-972c-ec16d1841973" valueTypeId="f09cdd26-c045-4398-aca1-1642aa6570c3"/>
+    <managerType typeId="197987a4-d135-46cd-a153-19bd5fb627f9" valueTypeId="710821d6-b626-4e80-941a-09429a1a2228"/>
+  </producedTypes>
+  <name>КлассификаторСпециальностейПоОбразованию</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:CatalogExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+</mdclass:Catalog>

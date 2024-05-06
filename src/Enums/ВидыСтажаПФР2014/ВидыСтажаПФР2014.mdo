@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="cb0d183e-8f55-4835-8e52-0cba3a38c430" extendedConfigurationObject="bbe6013d-a278-4946-ba90-d364cddf1041">
+  <producedTypes>
+    <refType typeId="f12b181f-ed52-4fbc-88a9-767e22df9edc" valueTypeId="66cf00b2-4d14-4d48-990e-bc46c3d9e661"/>
+    <listType typeId="417a1ea9-ca4d-4ad8-b220-bf935c1a7c49" valueTypeId="6809e53e-9a14-4398-b79e-d8eb10eaeb33"/>
+    <managerType typeId="fd0bb9de-e6ff-483d-bd3d-8ae74218fa20" valueTypeId="a19628de-b3f0-44d0-a123-44a9fe92740c"/>
+  </producedTypes>
+  <name>ВидыСтажаПФР2014</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:EnumExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <enumValues uuid="749befbb-df92-429f-9df4-e997bdc9c70c" extendedConfigurationObject="aff5d62e-b868-4ef5-8246-4e6cab8eed18">
+    <name>МЕСЯЦ</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="bab23c80-29be-4c1e-a77c-1a42cc6c34bf" extendedConfigurationObject="0fade886-8b43-4a29-ba55-570eb15e3d73">
+    <name>МЕДНЕТРУД</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+</mdclass:Enum>

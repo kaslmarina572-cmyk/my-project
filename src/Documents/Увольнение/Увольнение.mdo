@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="07039a51-c10e-49a2-a246-e87efb09358e" extendedConfigurationObject="aef659d6-bf3c-4c70-ae9e-af146c01cf76">
+  <producedTypes>
+    <objectType typeId="049474f6-734f-43d5-8fb8-ac10983d873c" valueTypeId="68dcb9e4-450c-4db5-86a8-989499bf1e84"/>
+    <refType typeId="588eaac0-7751-481d-a3fc-633b787c09e5" valueTypeId="c74a8492-78dc-4d57-a537-df3deec26648"/>
+    <selectionType typeId="081c515b-c6da-4afe-8b43-f0fc6ba9a21a" valueTypeId="87764e2f-96d8-4466-8c9e-0efdaa5bfd71"/>
+    <listType typeId="173ee2d0-5ed4-481f-82da-67329eee814d" valueTypeId="a26215c9-ef93-4242-aa75-4f19f5fb3065"/>
+    <managerType typeId="ed3b4510-fd19-4687-8a94-b6dbd78ea196" valueTypeId="96736e83-255a-4555-b5ff-159de3bef7dd"/>
+  </producedTypes>
+  <name>Увольнение</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:DocumentExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <objectModule>Extended</objectModule>
+  </extension>
+  <attributes uuid="c71f04ec-2212-44a3-9eb2-d6b63c4056cd">
+    <name>ТрудоваяФункция</name>
+    <synonym>
+      <key>ru</key>
+      <value>Трудовая функция</value>
+    </synonym>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension"/>
+    <type>
+      <types>CatalogRef.ТрудовыеФункции</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="cb829152-e6ca-4be2-bacf-314db53fd57b">
+    <name>Подраздделение</name>
+    <synonym>
+      <key>ru</key>
+      <value>Подраздделение</value>
+    </synonym>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension"/>
+    <type>
+      <types>CatalogRef.ПодразделенияОрганизаций</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="870a7ba2-a42a-4dba-b2a5-d327667e36fe">
+    <name>Должность</name>
+    <synonym>
+      <key>ru</key>
+      <value>Должность</value>
+    </synonym>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension"/>
+    <type>
+      <types>CatalogRef.Должности</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <forms uuid="71f373c5-6463-45e6-90a1-2031d379e97e" extendedConfigurationObject="012c69b6-0777-47c7-b2ec-467271840a27">
+    <name>ФормаДокумента</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFormExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <form>Extended</form>
+    </extension>
+  </forms>
+</mdclass:Document>

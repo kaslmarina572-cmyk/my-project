@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="393be443-d78e-442b-98d4-402fbd9e5495" extendedConfigurationObject="f3d81545-0083-4b4c-b1f2-abb472c96529">
+  <producedTypes>
+    <refType typeId="eb50a115-d0c2-4a2a-8228-8fbae67819f1" valueTypeId="08a8d804-06ca-45ee-a009-f34fe77eff88"/>
+    <listType typeId="22c08f75-7af5-4eff-ab25-9677e2e9894b" valueTypeId="040b0596-2f30-4826-86b0-cd43d3e19add"/>
+    <managerType typeId="ce3521c8-b8e4-4427-ac8b-ac6871895f31" valueTypeId="c618a2e8-599b-4243-9d02-f4c7cdaf6772"/>
+  </producedTypes>
+  <name>КомпенсацияУдержаниеОтпускаПриУвольнении</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:EnumExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <enumValues uuid="a195dbcd-c2d2-4bd7-905b-8ea114b3d054" extendedConfigurationObject="59c1210c-7229-413a-904d-e26e956fba53">
+    <name>КомпенсироватьНеИспользованные</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="6b4b11ca-4377-48d1-8bc2-5fcc269283db" extendedConfigurationObject="850ff26f-8b2c-4790-b8e8-3606a66601f5">
+    <name>УдержатьЗаИспользованныеАвансом</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+</mdclass:Enum>

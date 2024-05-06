@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="6779ddfa-eb15-4efa-ae5d-b0f96ccd7f2e" extendedConfigurationObject="8f857a1b-ebf6-49a2-8dd7-6e2a5e8824c9">
+  <producedTypes>
+    <objectType typeId="2e89c18d-e4ad-4e98-8042-3343e9dad5f9" valueTypeId="44cd5f43-0dea-4c50-a57a-6db97bfb3f50"/>
+    <refType typeId="6675a3ab-9862-4173-9aa7-bb153024b72c" valueTypeId="c4c3bd91-48cb-4125-b035-858a8cdd0c53"/>
+    <selectionType typeId="9835bb93-a0ef-4720-a232-f7d2a3ce92be" valueTypeId="eef8ef72-440e-4c41-a52a-beda0ddccf73"/>
+    <listType typeId="3bfd7c08-402a-4c5c-ac83-8caf651f02e5" valueTypeId="a9d79a74-17a5-48fb-bedb-b163be52dee0"/>
+    <managerType typeId="9c018e40-b6ac-4885-8e13-b8c68d501c8f" valueTypeId="67453719-d296-44bf-bb26-3876cc03d8ec"/>
+  </producedTypes>
+  <name>ПоказателиРасчетаЗарплаты</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:CatalogExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+</mdclass:Catalog>

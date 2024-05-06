@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="95d8369c-af7f-46fe-970b-bb08814bd533" extendedConfigurationObject="17827428-a71c-4e7d-a940-f2259466c3c1">
+  <producedTypes>
+    <refType typeId="e33f2610-1a39-4d4b-9446-5e903d45f666" valueTypeId="2c063f82-0fae-4168-afd5-3ae132e3363e"/>
+    <listType typeId="fa0e5e78-0a8d-43e6-acfa-e2c6ddc12e21" valueTypeId="d70fd840-bdaf-485a-bb4e-907b86964048"/>
+    <managerType typeId="18cb1c7d-d1b7-4456-a673-b61d1ae8ddcc" valueTypeId="a9bed4b5-644a-4684-9af6-e9e2700935cc"/>
+  </producedTypes>
+  <name>СпособыРасчетовСФизическимиЛицами</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:EnumExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+</mdclass:Enum>

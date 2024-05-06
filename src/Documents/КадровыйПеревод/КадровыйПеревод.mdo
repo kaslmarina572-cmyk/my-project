@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="7cc8ea71-7a58-4c1f-9fbf-2f937c2bce22" extendedConfigurationObject="9f3711e5-69f1-406d-b6f7-9e1d9ebc4707">
+  <producedTypes>
+    <objectType typeId="05e58abb-a5a7-4501-9341-b6004704c6cd" valueTypeId="47a4803d-1c77-45d5-9566-01b64accd35c"/>
+    <refType typeId="c92dcbc5-0885-46c4-952d-49a6a19439c6" valueTypeId="fde65605-d291-45cd-8e8c-fd74880b48b8"/>
+    <selectionType typeId="ea8c2381-c2f4-4b71-b171-1959ba6f763e" valueTypeId="f5b7036d-1cab-4e16-97c6-832dc6c9c257"/>
+    <listType typeId="e9b33835-b19a-4a6f-b7d6-bffeeacf4eb3" valueTypeId="72d3171a-5fa4-4bdd-b50c-1b6bdb99e284"/>
+    <managerType typeId="6a6f6238-58c5-44df-af90-5639b975df9e" valueTypeId="326f6289-fb35-475e-bad5-62799a7332ac"/>
+  </producedTypes>
+  <name>КадровыйПеревод</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:DocumentExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <objectModule>Extended</objectModule>
+    <managerModule>Extended</managerModule>
+  </extension>
+  <forms uuid="5ceb9f0f-8a2c-46f2-8fac-9f4626f637cc" extendedConfigurationObject="ef233996-ed78-413b-be15-a5abe8738d0f">
+    <name>ФормаДокумента</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFormExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <form>Extended</form>
+    </extension>
+  </forms>
+</mdclass:Document>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="1d3375a4-ac1a-4ec0-987b-cdd4a78b233f" extendedConfigurationObject="f7417e62-fe98-4e00-832d-a5d7905b3c6a">
+  <producedTypes>
+    <refType typeId="51a0831b-cc62-458c-9ef8-46d05808a28e" valueTypeId="09a3ef88-1276-40ed-a25e-537e2afa9012"/>
+    <listType typeId="1b8b5159-fe7c-4884-9540-07977cdf274a" valueTypeId="badfcad9-9263-4919-bc33-84b922e28490"/>
+    <managerType typeId="a713a58e-555a-4b92-a13c-3fe5e9946629" valueTypeId="0dd393a2-b16f-42d6-adfe-4391b9af2e9b"/>
+  </producedTypes>
+  <name>СпособыРасчетаАванса</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:EnumExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+</mdclass:Enum>

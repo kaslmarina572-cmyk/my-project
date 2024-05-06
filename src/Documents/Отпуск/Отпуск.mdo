@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="bf341639-57bc-4d95-bf5c-d06e89bb2970" extendedConfigurationObject="8ad2326b-1707-4567-b03b-c186729074a1">
+  <producedTypes>
+    <objectType typeId="62c6d63b-61bb-428e-8456-49aa4917d3c1" valueTypeId="31883207-7c5b-4b57-afc3-ad9fea74babd"/>
+    <refType typeId="7624c33d-c1f0-484f-840b-faa58638f54d" valueTypeId="64399d76-bc96-4e06-91fc-0c55601799fd"/>
+    <selectionType typeId="ed480813-08ee-4306-b4b3-838912065f24" valueTypeId="a0f0faf8-957c-41c5-a290-bf683a1b9d83"/>
+    <listType typeId="0bcf7558-7390-4d4e-bbd0-d753a9398d1b" valueTypeId="ec9bce30-0a65-4d83-b31e-2e02435fb21c"/>
+    <managerType typeId="141a9cbd-5a11-4138-b13f-39af7ba90459" valueTypeId="af06b256-bf48-411e-a2b9-e4e2e7c85cd4"/>
+  </producedTypes>
+  <name>Отпуск</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:DocumentExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <objectModule>Extended</objectModule>
+  </extension>
+</mdclass:Document>

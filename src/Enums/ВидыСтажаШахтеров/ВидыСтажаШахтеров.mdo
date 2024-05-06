@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="b8a71bb5-b513-4cf5-8542-1ed7854be946" extendedConfigurationObject="2d884bb0-8172-4fcf-be8b-299df0367819">
+  <producedTypes>
+    <refType typeId="96c7337c-3a10-4812-afa9-0e9ef393dfba" valueTypeId="ee49c0b0-fef6-43d8-8309-921f247d02d8"/>
+    <listType typeId="49ed19b4-ecf1-4f95-9b7a-9ea25b583b96" valueTypeId="d3b441c7-96d3-4ec1-8277-f03f63b9f778"/>
+    <managerType typeId="111b0fd7-cb72-4441-a2fd-a98399d3932e" valueTypeId="6a9bd576-5bdb-4c0b-b070-560db591802f"/>
+  </producedTypes>
+  <name>ВидыСтажаШахтеров</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:EnumExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+</mdclass:Enum>

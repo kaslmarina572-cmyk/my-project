@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="53814f60-310b-44e0-b9a6-6f029669c1de" extendedConfigurationObject="4e287843-931a-4dd2-9ed1-be19cba80225">
+  <producedTypes>
+    <objectType typeId="b64cef57-3c30-486e-b3f0-0a3d9fc5fbb5" valueTypeId="b6a6df21-2742-40e6-86f4-43a32ae69fba"/>
+    <refType typeId="2e5d547c-c40a-4e6e-9fc0-1a7c661a6d55" valueTypeId="df3ce22c-7eee-4c9e-9ba1-7b3af4a4b72b"/>
+    <selectionType typeId="675e11be-6118-4f45-b509-7c550f4fce2b" valueTypeId="73b44597-78ac-4c8d-806b-53bffbbc7af3"/>
+    <listType typeId="9f14c120-a6ce-42fb-bda1-01f1cbc23b63" valueTypeId="8d642bae-1be1-4538-b2f6-e624c230b8f0"/>
+    <managerType typeId="19d70196-5d21-4f40-82fd-4cdf7e304543" valueTypeId="c6460db0-66ca-4adf-be17-79d621872354"/>
+  </producedTypes>
+  <name>СпособыОтраженияЗарплатыВБухУчете</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:CatalogExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+</mdclass:Catalog>

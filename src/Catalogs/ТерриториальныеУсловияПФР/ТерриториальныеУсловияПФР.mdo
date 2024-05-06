@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="bfc521bf-b435-40b8-b692-89854604a6d6" extendedConfigurationObject="c0175caa-699e-48d8-a96c-ac841c397d00">
+  <producedTypes>
+    <objectType typeId="58799440-b1b0-421f-ba3f-2ff98e2b7e8a" valueTypeId="c3558f7e-4603-4b25-b5c3-8d6f3022fe69"/>
+    <refType typeId="2cc72763-a635-4ce1-9747-7a66e9d57afb" valueTypeId="8f4cd950-8395-4ba0-851e-df995d2ce45a"/>
+    <selectionType typeId="9badc84a-070f-4ab8-8672-b3a783b2f7ac" valueTypeId="f8d31867-a127-458b-a2d9-0586653ead84"/>
+    <listType typeId="720f26b8-1ac4-46cc-958f-d506170c0a84" valueTypeId="16364606-0419-4434-b908-593fb1588570"/>
+    <managerType typeId="7a389065-059e-43b5-88eb-b951f38e87d3" valueTypeId="6eb7e78e-5eb1-45bd-a6a1-e336cd50e0d1"/>
+  </producedTypes>
+  <name>ТерриториальныеУсловияПФР</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:CatalogExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+</mdclass:Catalog>

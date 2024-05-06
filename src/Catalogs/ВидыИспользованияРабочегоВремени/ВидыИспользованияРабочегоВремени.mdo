@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="2d018814-6271-494c-ab22-4f7ac06b23d5" extendedConfigurationObject="f1ae8166-42dc-403e-ade4-33ff8c5ffa11">
+  <producedTypes>
+    <objectType typeId="5130baa5-1172-4a3d-98c4-a69db02df069" valueTypeId="de760345-3bdf-4bf6-8f8e-9dfe158c76d1"/>
+    <refType typeId="e6247294-dea9-454c-a479-581a5627e350" valueTypeId="3dfde03f-4f4a-455a-96a3-9e51246f2719"/>
+    <selectionType typeId="481de752-90f3-4da2-bd3b-cb6098359f68" valueTypeId="051292d7-56d3-4d0a-b673-0f0fb7723e22"/>
+    <listType typeId="9bda9e8b-bdcd-497d-a37a-60d793472fe0" valueTypeId="e2b604cb-02e0-4be3-bd7c-d790effc3c00"/>
+    <managerType typeId="58656efa-c0fe-4c0e-a112-fc74a5537896" valueTypeId="6f9a724b-ab82-4204-a16d-a7b4b989d2ad"/>
+  </producedTypes>
+  <name>ВидыИспользованияРабочегоВремени</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:CatalogExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <codeLength>Extended</codeLength>
+    <codeAllowedLength>Checked</codeAllowedLength>
+    <descriptionLength>Extended</descriptionLength>
+    <codeType>Extended</codeType>
+    <predefined>Extended</predefined>
+  </extension>
+  <descriptionLength>50</descriptionLength>
+  <predefined>
+    <items id="57bd8575-22ed-4407-9634-44eecd44c98f">
+      <name>РабочееВремя</name>
+      <description>Рабочее время</description>
+      <extension xsi:type="mdclassExtension:PredefinedItemExtension">
+        <state>AdoptedCheck</state>
+      </extension>
+      <code xsi:type="core:NumberValue">
+        <value>0</value>
+      </code>
+    </items>
+  </predefined>
+</mdclass:Catalog>
