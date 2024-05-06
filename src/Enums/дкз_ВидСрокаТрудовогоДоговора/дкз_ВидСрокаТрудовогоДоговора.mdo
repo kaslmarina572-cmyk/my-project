@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="0d61441c-37cf-4714-bcae-4fc8e5c96119">
+  <producedTypes>
+    <refType typeId="079a0207-e520-4843-8493-a45b9cbc1575" valueTypeId="ba0ebb37-1750-49d7-8b93-970571fca070"/>
+    <listType typeId="e7ac643c-ff68-4cf5-b211-5abff6546fa5" valueTypeId="08196c67-de1a-49f1-a7f3-762dba9d65c3"/>
+    <managerType typeId="f7fc3e57-0a56-4fa6-8742-0e6a74b1b8fc" valueTypeId="8fe49baf-921b-469e-9816-889a965d309b"/>
+  </producedTypes>
+  <name>дкз_ВидСрокаТрудовогоДоговора</name>
+  <synonym>
+    <key>ru</key>
+    <value>Дкз вид срока трудового договора</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="cc1eb56c-a08b-449a-8dde-7a007400dc86">
+    <name>НеопределенныйСрок</name>
+    <synonym>
+      <key>ru</key>
+      <value>Неопределенный срок</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="e3cb38e1-652b-41aa-ae8d-1ca1fac8cd37">
+    <name>ОпределенныйСрок</name>
+    <synonym>
+      <key>ru</key>
+      <value>Определенный срок</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

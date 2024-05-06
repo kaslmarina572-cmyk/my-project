@@ -40,6 +40,7 @@
     </extension>
     <languageCode>ru</languageCode>
   </languages>
+  <subsystems>Subsystem.Кадры</subsystems>
   <styleItems>StyleItem.ПоясняющийТекст</styleItems>
   <styleItems>StyleItem.ОбъединенныеЭлементыФормыФон</styleItems>
   <styleItems>StyleItem.ФонУправляющегоПоля</styleItems>
@@ -89,6 +90,11 @@
   <catalogs>Catalog.КлассификаторЗанятий</catalogs>
   <catalogs>Catalog.ТерриториальныеУсловияПФР</catalogs>
   <catalogs>Catalog.ФизическиеЛица</catalogs>
+  <catalogs>Catalog.дкз_ВидыДополнительныхРабот</catalogs>
+  <catalogs>Catalog.дкз_ВидыПоручаемыхРабот</catalogs>
+  <catalogs>Catalog.дкз_ОбстоятельстваЗаключенияСрочногоДоговора</catalogs>
+  <catalogs>Catalog.дкз_УсловияОкончанияРабот</catalogs>
+  <catalogs>Catalog.дкз_ПродолжительностьСрочногоДоговора</catalogs>
   <documents>Document.ПриемНаРаботу</documents>
   <documents>Document.Увольнение</documents>
   <documents>Document.КадровыйПеревод</documents>
@@ -98,6 +104,7 @@
   <documents>Document.ИзменениеШтатногоРасписания</documents>
   <documents>Document.УтверждениеТарифнойСетки</documents>
   <documents>Document.СведенияОТрудовойДеятельностиРаботниковСЗВ_ТД</documents>
+  <documents>Document.дкз_ПоручениеДополнительнойРаботыДС</documents>
   <enums>Enum.КомпенсацияУдержаниеОтпускаПриУвольнении</enums>
   <enums>Enum.ВидыСтажаПФР2014</enums>
   <enums>Enum.ВидыФормОтчетовОРасходахИЧисленностиРаботниковГосударственныхОрганов</enums>
@@ -116,6 +123,7 @@
   <enums>Enum.ОтношениеКЕНВДЗатратНаЗарплату</enums>
   <enums>Enum.СпособыОплатыПоДоговоруГПХ</enums>
   <enums>Enum.СпособыРасчетовСФизическимиЛицами</enums>
+  <enums>Enum.дкз_ВидСрокаТрудовогоДоговора</enums>
   <reports>Report.Доработка_СтатистикаПерсонала</reports>
   <chartsOfCharacteristicTypes>ChartOfCharacteristicTypes.дкз_Константы</chartsOfCharacteristicTypes>
   <chartsOfCharacteristicTypes>ChartOfCharacteristicTypes.ДополнительныеРеквизитыИСведения</chartsOfCharacteristicTypes>
