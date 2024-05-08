@@ -24,6 +24,8 @@
   <checkUnique>true</checkUnique>
   <autonumbering>true</autonumbering>
   <defaultObjectForm>Document.дкз_ПоручениеДополнительнойРаботыДС.Form.ФормаДокумента</defaultObjectForm>
+  <defaultListForm>Document.дкз_ПоручениеДополнительнойРаботыДС.Form.ФормаСписка</defaultListForm>
+  <defaultChoiceForm>Document.дкз_ПоручениеДополнительнойРаботыДС.Form.ФормаВыбора</defaultChoiceForm>
   <postInPrivilegedMode>true</postInPrivilegedMode>
   <unpostInPrivilegedMode>true</unpostInPrivilegedMode>
   <attributes uuid="0f716d89-aebc-4888-ba50-e6dc731b4109">
@@ -63,6 +65,24 @@
     <synonym>
       <key>ru</key>
       <value>Форма документа</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="fd5691ab-3538-4ea2-94fe-e76038ad973c">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="1b2fdb23-2d6c-41aa-b8a0-9833b63c5421">
+    <name>ФормаВыбора</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма выбора</value>
     </synonym>
     <usePurposes>PersonalComputer</usePurposes>
     <usePurposes>MobileDevice</usePurposes>
@@ -173,7 +193,7 @@
         <value>Обстоятельства поручения работы</value>
       </synonym>
       <type>
-        <types>CatalogRef.дкз_ОбстоятельстваЗаключенияСрочногоДоговора</types>
+        <types>CatalogRef.ОснованияЗаключенияСрочныхТрудовыхДоговоров</types>
       </type>
       <minValue xsi:type="core:UndefinedValue"/>
       <maxValue xsi:type="core:UndefinedValue"/>

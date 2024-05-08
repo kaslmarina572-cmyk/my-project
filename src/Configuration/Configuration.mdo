@@ -62,6 +62,7 @@
   <commonModules>CommonModule.дкз_КонстантыПовтИсп</commonModules>
   <commonModules>CommonModule.КадровыйУчет</commonModules>
   <commonModules>CommonModule.ургюу_Печать</commonModules>
+  <commonModules>CommonModule.УправлениеПечатьюПереопределяемый</commonModules>
   <definedTypes>DefinedType.ЗначениеПоказателяРасчетаЗарплаты</definedTypes>
   <definedTypes>DefinedType.ОснованиеПодписи</definedTypes>
   <definedTypes>DefinedType.ЗаявлениеОВеденииТрудовойКнижки</definedTypes>
@@ -92,9 +93,9 @@
   <catalogs>Catalog.ФизическиеЛица</catalogs>
   <catalogs>Catalog.дкз_ВидыДополнительныхРабот</catalogs>
   <catalogs>Catalog.дкз_ВидыПоручаемыхРабот</catalogs>
-  <catalogs>Catalog.дкз_ОбстоятельстваЗаключенияСрочногоДоговора</catalogs>
   <catalogs>Catalog.дкз_УсловияОкончанияРабот</catalogs>
   <catalogs>Catalog.дкз_ПродолжительностьСрочногоДоговора</catalogs>
+  <catalogs>Catalog.ОснованияЗаключенияСрочныхТрудовыхДоговоров</catalogs>
   <documents>Document.ПриемНаРаботу</documents>
   <documents>Document.Увольнение</documents>
   <documents>Document.КадровыйПеревод</documents>

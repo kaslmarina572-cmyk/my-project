@@ -7,6 +7,6 @@
   </extension>
   <content>Document.дкз_ПоручениеДополнительнойРаботыДС</content>
   <content>Catalog.дкз_ВидыДополнительныхРабот</content>
-  <content>Catalog.дкз_ОбстоятельстваЗаключенияСрочногоДоговора</content>
+  <content>e0254bd4-401f-472e-8181-b696ede16fe7</content>
   <content>Enum.дкз_ВидСрокаТрудовогоДоговора</content>
 </mdclass:Subsystem>
