@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="c33cc4ea-7a77-48e1-b6c3-80afb64efc40">
+  <producedTypes>
+    <objectType typeId="c5138dfe-ce08-4fde-9aef-3dd90b737b25" valueTypeId="41f75b7d-ed94-4ebb-8732-1014facbdc5c"/>
+    <refType typeId="d17303fb-980a-40b2-a625-4c5a85d5bd2c" valueTypeId="c903728b-85ba-46dd-b8c6-61aa757a960c"/>
+    <selectionType typeId="8e725110-4bae-464e-883f-af606c72955c" valueTypeId="5c6b6c3c-ce4d-487d-8e01-13662c8711b9"/>
+    <listType typeId="2ba3e53f-e76b-417f-be5e-82c87c112bad" valueTypeId="15fdc04a-27e8-45de-903a-2d32b120dc92"/>
+    <managerType typeId="419f730a-ecda-438d-8100-efd0beb0078a" valueTypeId="a190e0aa-a3ea-486d-a9d1-b8b9f1f1c1d0"/>
+  </producedTypes>
+  <name>Ургюу_ПричинаПеревода</name>
+  <synonym>
+    <key>ru</key>
+    <value>Причина перевода</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.Ургюу_ПричинаПеревода.StandardAttribute.Description</inputByString>
+  <inputByString>Catalog.Ургюу_ПричинаПеревода.StandardAttribute.Code</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>150</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+</mdclass:Catalog>

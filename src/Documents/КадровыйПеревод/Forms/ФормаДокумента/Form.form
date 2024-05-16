@@ -235,6 +235,9 @@
           <userVisible>
             <common>true</common>
           </userVisible>
+          <dataPath xsi:type="form:DataPath">
+            <segments>Объект.ИгнорироватьПересеченияСрочныхКадровыхПереводов</segments>
+          </dataPath>
           <titleLocation>Right</titleLocation>
           <extendedTooltip>
             <name>ИгнорироватьПересеченияСрочныхКадровыхПереводовРасширеннаяПодсказка</name>
@@ -386,6 +389,9 @@
         <userVisible>
           <common>true</common>
         </userVisible>
+        <dataPath xsi:type="form:DataPath">
+          <segments>Объект.Организация</segments>
+        </dataPath>
         <extendedTooltip>
           <name>ОрганизацияExtendedTooltip</name>
           <id>330</id>
@@ -433,6 +439,9 @@
         <userVisible>
           <common>true</common>
         </userVisible>
+        <dataPath xsi:type="form:DataPath">
+          <segments>Объект.Сотрудник</segments>
+        </dataPath>
         <extendedTooltip>
           <name>СотрудникExtendedTooltip</name>
           <id>331</id>
@@ -492,6 +501,9 @@
           <userVisible>
             <common>true</common>
           </userVisible>
+          <dataPath xsi:type="form:DataPath">
+            <segments>Объект.ДатаНачала</segments>
+          </dataPath>
           <extendedTooltip>
             <name>ДатаНачалаExtendedTooltip</name>
             <id>333</id>
@@ -543,6 +555,9 @@
           <userVisible>
             <common>true</common>
           </userVisible>
+          <dataPath xsi:type="form:DataPath">
+            <segments>Объект.ДатаОкончания</segments>
+          </dataPath>
           <extendedTooltip>
             <name>ДатаОкончанияExtendedTooltip</name>
             <id>334</id>
@@ -661,6 +676,9 @@
           <userVisible>
             <common>true</common>
           </userVisible>
+          <dataPath xsi:type="form:DataPath">
+            <segments>Объект.Date</segments>
+          </dataPath>
           <extendedTooltip>
             <name>ДатаExtendedTooltip</name>
             <id>337</id>
@@ -712,6 +730,9 @@
             <userVisible>
               <common>true</common>
             </userVisible>
+            <dataPath xsi:type="form:DataPath">
+              <segments>Объект.Number</segments>
+            </dataPath>
             <extendedTooltip>
               <name>НомерExtendedTooltip</name>
               <id>338</id>
@@ -764,6 +785,9 @@
             <userVisible>
               <common>true</common>
             </userVisible>
+            <dataPath xsi:type="form:DataPath">
+              <segments>Объект.НомерПриказа</segments>
+            </dataPath>
             <toolTipRepresentation>Button</toolTipRepresentation>
             <extendedTooltip>
               <name>НомерПриказаРасширеннаяПодсказка</name>
@@ -894,6 +918,9 @@
         <userVisible>
           <common>true</common>
         </userVisible>
+        <dataPath xsi:type="form:DataPath">
+          <segments>Объект.СменаВидаДоговора</segments>
+        </dataPath>
         <titleLocation>Right</titleLocation>
         <extendedTooltip>
           <name>СменаВидаДоговораРасширеннаяПодсказка</name>
@@ -1130,6 +1157,9 @@
             <userVisible>
               <common>true</common>
             </userVisible>
+            <dataPath xsi:type="form:DataPath">
+              <segments>Объект.ИзменитьПодразделениеИДолжность</segments>
+            </dataPath>
             <titleLocation>Right</titleLocation>
             <extendedTooltip>
               <name>ИзмениласьПозицияExtendedTooltip</name>
@@ -1175,6 +1205,9 @@
             <userVisible>
               <common>true</common>
             </userVisible>
+            <dataPath xsi:type="form:DataPath">
+              <segments>Объект.ОбособленноеПодразделение</segments>
+            </dataPath>
             <extendedTooltip>
               <name>ОбособленноеПодразделениеExtendedTooltip</name>
               <id>343</id>
@@ -1228,6 +1261,9 @@
             <userVisible>
               <common>true</common>
             </userVisible>
+            <dataPath xsi:type="form:DataPath">
+              <segments>Объект.Подразделение</segments>
+            </dataPath>
             <extendedTooltip>
               <name>ПодразделениеExtendedTooltip</name>
               <id>344</id>
@@ -1285,6 +1321,9 @@
                 <userVisible>
                   <common>true</common>
                 </userVisible>
+                <dataPath xsi:type="form:DataPath">
+                  <segments>Объект.ДолжностьПоШтатномуРасписанию</segments>
+                </dataPath>
                 <titleLocation>Left</titleLocation>
                 <extendedTooltip>
                   <name>ПозицияШтатногоРасписанияExtendedTooltip</name>
@@ -1333,6 +1372,9 @@
                 <userVisible>
                   <common>true</common>
                 </userVisible>
+                <dataPath xsi:type="form:DataPath">
+                  <segments>Объект.Должность</segments>
+                </dataPath>
                 <extendedTooltip>
                   <name>ДолжностьExtendedTooltip</name>
                   <id>348</id>
@@ -1380,6 +1422,9 @@
                 <userVisible>
                   <common>true</common>
                 </userVisible>
+                <dataPath xsi:type="form:DataPath">
+                  <segments>Объект.ОтразитьВТрудовойКнижке</segments>
+                </dataPath>
                 <titleLocation>Right</titleLocation>
                 <toolTip>
                   <key>ru</key>
@@ -1428,6 +1473,9 @@
                   <userVisible>
                     <common>true</common>
                   </userVisible>
+                  <dataPath xsi:type="form:DataPath">
+                    <segments>Объект.ТрудоваяФункция</segments>
+                  </dataPath>
                   <extendedTooltip>
                     <name>ТрудоваяФункцияРасширеннаяПодсказка</name>
                     <id>940</id>
@@ -1475,6 +1523,9 @@
                   <userVisible>
                     <common>true</common>
                   </userVisible>
+                  <dataPath xsi:type="form:DataPath">
+                    <segments>Объект.НаименованиеДокумента</segments>
+                  </dataPath>
                   <extendedTooltip>
                     <name>НаименованиеДокументаРасширеннаяПодсказка</name>
                     <id>953</id>
@@ -1523,6 +1574,9 @@
                   <userVisible>
                     <common>true</common>
                   </userVisible>
+                  <dataPath xsi:type="form:DataPath">
+                    <segments>Объект.ОтразитьТерриториальныеУсловияПоТерриторииВыполненияРабот</segments>
+                  </dataPath>
                   <titleLocation>Right</titleLocation>
                   <extendedTooltip>
                     <name>ОтразитьТерриториальныеУсловияПоТерриторииВыполненияРаботРасширеннаяПодсказка</name>
@@ -1571,6 +1625,9 @@
                     <userVisible>
                       <common>true</common>
                     </userVisible>
+                    <dataPath xsi:type="form:DataPath">
+                      <segments>Объект.НаименованиеВторогоДокументаОснования</segments>
+                    </dataPath>
                     <extendedTooltip>
                       <name>НаименованиеВторогоДокументаОснованияРасширеннаяПодсказка</name>
                       <id>963</id>
@@ -1626,6 +1683,9 @@
                       <userVisible>
                         <common>true</common>
                       </userVisible>
+                      <dataPath xsi:type="form:DataPath">
+                        <segments>Объект.ДатаВторогоДокументаОснования</segments>
+                      </dataPath>
                       <extendedTooltip>
                         <name>ДатаВторогоДокументаОснованияРасширеннаяПодсказка</name>
                         <id>968</id>
@@ -1676,6 +1736,9 @@
                       <visible>true</visible>
                       <enabled>true</enabled>
                       <userVisible/>
+                      <dataPath xsi:type="form:DataPath">
+                        <segments>Объект.СерияВторогоДокументаОснования</segments>
+                      </dataPath>
                       <extendedTooltip>
                         <name>СерияВторогоДокументаОснованияРасширеннаяПодсказка</name>
                         <id>971</id>
@@ -1729,6 +1792,9 @@
                       <userVisible>
                         <common>true</common>
                       </userVisible>
+                      <dataPath xsi:type="form:DataPath">
+                        <segments>Объект.НомерВторогоДокументаОснования</segments>
+                      </dataPath>
                       <extendedTooltip>
                         <name>НомерВторогоДокументаОснованияРасширеннаяПодсказка</name>
                         <id>974</id>
@@ -2062,6 +2128,9 @@
             <userVisible>
               <common>true</common>
             </userVisible>
+            <dataPath xsi:type="form:DataPath">
+              <segments>Объект.ПКУ</segments>
+            </dataPath>
             <extendedTooltip>
               <name>ПКУРасширеннаяПодсказка</name>
               <id>807</id>
@@ -2120,6 +2189,9 @@
             <userVisible>
               <common>true</common>
             </userVisible>
+            <dataPath xsi:type="form:DataPath">
+              <segments>Объект.РазрядКатегория</segments>
+            </dataPath>
             <extendedTooltip>
               <name>РазрядКатегорияРасширеннаяПодсказка</name>
               <id>513</id>
@@ -2177,6 +2249,9 @@
               <userVisible>
                 <common>true</common>
               </userVisible>
+              <dataPath xsi:type="form:DataPath">
+                <segments>Объект.ИзменитьВидЗанятости</segments>
+              </dataPath>
               <titleLocation>Right</titleLocation>
               <extendedTooltip>
                 <name>ИзменитьВидЗанятостиРасширеннаяПодсказка</name>
@@ -2218,6 +2293,9 @@
               <userVisible>
                 <common>true</common>
               </userVisible>
+              <dataPath xsi:type="form:DataPath">
+                <segments>Объект.ВидЗанятости</segments>
+              </dataPath>
               <titleLocation>None</titleLocation>
               <extendedTooltip>
                 <name>ВидЗанятостиExtendedTooltip</name>
@@ -2318,6 +2396,9 @@
               <userVisible>
                 <common>true</common>
               </userVisible>
+              <dataPath xsi:type="form:DataPath">
+                <segments>Объект.ИзменитьТерриторию</segments>
+              </dataPath>
               <titleLocation>Right</titleLocation>
               <extendedTooltip>
                 <name>ИзменитьТерриториюРасширеннаяПодсказка</name>
@@ -2359,6 +2440,9 @@
               <userVisible>
                 <common>true</common>
               </userVisible>
+              <dataPath xsi:type="form:DataPath">
+                <segments>Объект.Территория</segments>
+              </dataPath>
               <titleLocation>None</titleLocation>
               <extendedTooltip>
                 <name>ТерриторияРасширеннаяПодсказка</name>
@@ -2544,6 +2628,9 @@
                 <userVisible>
                   <common>true</common>
                 </userVisible>
+                <dataPath xsi:type="form:DataPath">
+                  <segments>Объект.ИзменитьЕжегодныеОтпуска</segments>
+                </dataPath>
                 <titleLocation>Right</titleLocation>
                 <extendedTooltip>
                   <name>ИзменитьЕжегодныеОтпускаExtendedTooltip</name>
@@ -2743,6 +2830,9 @@
                 <userVisible>
                   <common>true</common>
                 </userVisible>
+                <dataPath xsi:type="form:DataPath">
+                  <segments>Объект.ИзменитьГрафикРаботы</segments>
+                </dataPath>
                 <titleLocation>Right</titleLocation>
                 <extendedTooltip>
                   <name>ИзменилсяГрафикExtendedTooltip</name>
@@ -2784,6 +2874,9 @@
                 <userVisible>
                   <common>true</common>
                 </userVisible>
+                <dataPath xsi:type="form:DataPath">
+                  <segments>Объект.ГрафикРаботы</segments>
+                </dataPath>
                 <extendedTooltip>
                   <name>ГрафикExtendedTooltip</name>
                   <id>356</id>
@@ -3384,6 +3477,9 @@
                 <userVisible>
                   <common>true</common>
                 </userVisible>
+                <dataPath xsi:type="form:DataPath">
+                  <segments>Объект.ИзменитьБухучетЗарплаты</segments>
+                </dataPath>
                 <titleLocation>Right</titleLocation>
                 <extendedTooltip>
                   <name>ИзменитьБухучетЗарплатыРасширеннаяПодсказка</name>
@@ -3425,6 +3521,9 @@
                 <userVisible>
                   <common>true</common>
                 </userVisible>
+                <dataPath xsi:type="form:DataPath">
+                  <segments>Объект.СтатьяФинансирования</segments>
+                </dataPath>
                 <toolTipRepresentation>ShowBottom</toolTipRepresentation>
                 <extendedTooltip>
                   <name>СтатьяФинансированияРасширеннаяПодсказка</name>
@@ -3477,6 +3576,9 @@
                 <userVisible>
                   <common>true</common>
                 </userVisible>
+                <dataPath xsi:type="form:DataPath">
+                  <segments>Объект.СпособОтраженияЗарплатыВБухучете</segments>
+                </dataPath>
                 <toolTipRepresentation>ShowBottom</toolTipRepresentation>
                 <extendedTooltip>
                   <name>СпособОтраженияЗарплатыВБухучетеРасширеннаяПодсказка</name>
@@ -3529,6 +3631,9 @@
                 <userVisible>
                   <common>true</common>
                 </userVisible>
+                <dataPath xsi:type="form:DataPath">
+                  <segments>Объект.ОтношениеКЕНВД</segments>
+                </dataPath>
                 <toolTipRepresentation>ShowBottom</toolTipRepresentation>
                 <extendedTooltip>
                   <name>ОтношениеКЕНВДРасширеннаяПодсказка</name>
@@ -3881,6 +3986,9 @@
         <userVisible>
           <common>true</common>
         </userVisible>
+        <dataPath xsi:type="form:DataPath">
+          <segments>Объект.БронированиеПозиции</segments>
+        </dataPath>
         <titleLocation>None</titleLocation>
         <extendedTooltip>
           <name>БронированиеПозицииРасширеннаяПодсказка</name>
@@ -3931,6 +4039,9 @@
           <userVisible>
             <common>true</common>
           </userVisible>
+          <dataPath xsi:type="form:DataPath">
+            <segments>Объект.НаПериодПереводаСохранятьЛьготныйСтажПФР</segments>
+          </dataPath>
           <titleLocation>Right</titleLocation>
           <toolTip>
             <key>ru</key>
@@ -3977,6 +4088,9 @@
           <userVisible>
             <common>true</common>
           </userVisible>
+          <dataPath xsi:type="form:DataPath">
+            <segments>Объект.ВидСтажаПФР</segments>
+          </dataPath>
           <extendedTooltip>
             <name>ВидСтажаПФРРасширеннаяПодсказка</name>
             <id>678</id>
@@ -4889,7 +5003,13 @@
           <userVisible>
             <common>true</common>
           </userVisible>
+          <dataPath xsi:type="form:DataPath">
+            <segments>Объект.УправленческиеНачисления</segments>
+          </dataPath>
           <titleLocation>None</titleLocation>
+          <excludedCommands>Change</excludedCommands>
+          <excludedCommands>Copy</excludedCommands>
+          <excludedCommands>EndEdit</excludedCommands>
           <items xsi:type="form:FormField">
             <name>УправленческиеНачисленияНачисление</name>
             <id>826</id>
@@ -4898,6 +5018,9 @@
             <userVisible>
               <common>true</common>
             </userVisible>
+            <dataPath xsi:type="form:DataPath">
+              <segments>Объект.УправленческиеНачисления.Начисление</segments>
+            </dataPath>
             <extendedTooltip>
               <name>УправленческиеНачисленияНачислениеРасширеннаяПодсказка</name>
               <id>828</id>
@@ -4945,6 +5068,9 @@
             <userVisible>
               <common>true</common>
             </userVisible>
+            <dataPath xsi:type="form:DataPath">
+              <segments>Объект.УправленческиеНачисления.Размер</segments>
+            </dataPath>
             <extendedTooltip>
               <name>УправленческиеНачисленияРазмерРасширеннаяПодсказка</name>
               <id>834</id>
@@ -5221,6 +5347,9 @@
               <userVisible>
                 <common>true</common>
               </userVisible>
+              <dataPath xsi:type="form:DataPath">
+                <segments>Объект.ИзменитьНачисления</segments>
+              </dataPath>
               <titleLocation>Right</titleLocation>
               <extendedTooltip>
                 <name>ИзменилисьНачисленияExtendedTooltip</name>
@@ -6303,7 +6432,19 @@
             <userVisible>
               <common>true</common>
             </userVisible>
+            <dataPath xsi:type="form:DataPath">
+              <segments>Объект.Начисления</segments>
+            </dataPath>
             <titleLocation>None</titleLocation>
+            <excludedCommands>CancelSearch</excludedCommands>
+            <excludedCommands>Change</excludedCommands>
+            <excludedCommands>Copy</excludedCommands>
+            <excludedCommands>CopyToClipboard</excludedCommands>
+            <excludedCommands>EndEdit</excludedCommands>
+            <excludedCommands>Find</excludedCommands>
+            <excludedCommands>SelectAll</excludedCommands>
+            <excludedCommands>SortListAsc</excludedCommands>
+            <excludedCommands>SortListDesc</excludedCommands>
             <items xsi:type="form:FormField">
               <name>НачисленияНачисление</name>
               <id>140</id>
@@ -6312,6 +6453,9 @@
               <userVisible>
                 <common>true</common>
               </userVisible>
+              <dataPath xsi:type="form:DataPath">
+                <segments>Объект.Начисления.Начисление</segments>
+              </dataPath>
               <extendedTooltip>
                 <name>НачисленияНачислениеExtendedTooltip</name>
                 <id>396</id>
@@ -6364,6 +6508,9 @@
               <userVisible>
                 <common>true</common>
               </userVisible>
+              <dataPath xsi:type="form:DataPath">
+                <segments>Объект.Начисления.Размер</segments>
+              </dataPath>
               <extendedTooltip>
                 <name>НачисленияРазмерExtendedTooltip</name>
                 <id>397</id>
@@ -6416,6 +6563,9 @@
               <userVisible>
                 <common>true</common>
               </userVisible>
+              <dataPath xsi:type="form:DataPath">
+                <segments>Объект.Начисления.ДокументОснование</segments>
+              </dataPath>
               <extendedTooltip>
                 <name>НачисленияДокументОснованиеРасширеннаяПодсказка</name>
                 <id>804</id>
@@ -6451,6 +6601,57 @@
                 <autoMaxWidth>true</autoMaxWidth>
                 <autoMaxHeight>true</autoMaxHeight>
                 <wrap>true</wrap>
+                <chooseType>true</chooseType>
+                <typeDomainEnabled>true</typeDomainEnabled>
+                <textEdit>true</textEdit>
+              </extInfo>
+            </items>
+            <items xsi:type="form:FormField">
+              <name>НачисленияУргюу_ДатаОкончания</name>
+              <id>1135</id>
+              <visible>true</visible>
+              <enabled>true</enabled>
+              <userVisible>
+                <common>true</common>
+              </userVisible>
+              <dataPath xsi:type="form:DataPath">
+                <segments>Объект.Начисления.Ургюу_ДатаОкончания</segments>
+              </dataPath>
+              <extendedTooltip>
+                <name>НачисленияУргюу_ДатаОкончанияРасширеннаяПодсказка</name>
+                <id>1137</id>
+                <visible>true</visible>
+                <enabled>true</enabled>
+                <userVisible>
+                  <common>true</common>
+                </userVisible>
+                <type>Label</type>
+                <autoMaxWidth>true</autoMaxWidth>
+                <autoMaxHeight>true</autoMaxHeight>
+                <extInfo xsi:type="form:LabelDecorationExtInfo">
+                  <horizontalAlign>Left</horizontalAlign>
+                </extInfo>
+              </extendedTooltip>
+              <contextMenu>
+                <name>НачисленияУргюу_ДатаОкончанияКонтекстноеМеню</name>
+                <id>1136</id>
+                <visible>true</visible>
+                <enabled>true</enabled>
+                <userVisible>
+                  <common>true</common>
+                </userVisible>
+                <autoFill>true</autoFill>
+              </contextMenu>
+              <type>InputField</type>
+              <editMode>EnterOnInput</editMode>
+              <showInHeader>true</showInHeader>
+              <headerHorizontalAlign>Left</headerHorizontalAlign>
+              <showInFooter>true</showInFooter>
+              <extInfo xsi:type="form:InputFieldExtInfo">
+                <autoMaxWidth>true</autoMaxWidth>
+                <autoMaxHeight>true</autoMaxHeight>
+                <wrap>true</wrap>
+                <extendedEditMultipleValues>true</extendedEditMultipleValues>
                 <chooseType>true</chooseType>
                 <typeDomainEnabled>true</typeDomainEnabled>
                 <textEdit>true</textEdit>
@@ -7115,6 +7316,9 @@
               <userVisible>
                 <common>true</common>
               </userVisible>
+              <dataPath xsi:type="form:DataPath">
+                <segments>Объект.Показатели</segments>
+              </dataPath>
               <titleLocation>None</titleLocation>
               <items xsi:type="form:FormField">
                 <name>ПоказателиПоказатель</name>
@@ -7124,6 +7328,9 @@
                 <userVisible>
                   <common>true</common>
                 </userVisible>
+                <dataPath xsi:type="form:DataPath">
+                  <segments>Объект.Показатели.Показатель</segments>
+                </dataPath>
                 <extendedTooltip>
                   <name>ПоказателиПоказательExtendedTooltip</name>
                   <id>400</id>
@@ -7172,6 +7379,9 @@
                 <userVisible>
                   <common>true</common>
                 </userVisible>
+                <dataPath xsi:type="form:DataPath">
+                  <segments>Объект.Показатели.Значение</segments>
+                </dataPath>
                 <extendedTooltip>
                   <name>ПоказателиЗначениеExtendedTooltip</name>
                   <id>401</id>
@@ -7507,6 +7717,9 @@
             <userVisible>
               <common>true</common>
             </userVisible>
+            <dataPath xsi:type="form:DataPath">
+              <segments>Объект.ПорядокРасчетаСтоимостиЕдиницыВремени</segments>
+            </dataPath>
             <toolTipRepresentation>Button</toolTipRepresentation>
             <extendedTooltip>
               <name>ПорядокРасчетаСтоимостиЕдиницыВремениРасширеннаяПодсказка</name>
@@ -7592,6 +7805,9 @@
             <userVisible>
               <common>true</common>
             </userVisible>
+            <dataPath xsi:type="form:DataPath">
+              <segments>Объект.СовокупнаяТарифнаяСтавка</segments>
+            </dataPath>
             <extendedTooltip>
               <name>СовокупнаяТарифнаяСтавкаРасширеннаяПодсказка</name>
               <id>504</id>
@@ -7724,6 +7940,9 @@
           <userVisible>
             <common>true</common>
           </userVisible>
+          <dataPath xsi:type="form:DataPath">
+            <segments>Объект.ВидТарифнойСтавки</segments>
+          </dataPath>
           <extendedTooltip>
             <name>ВидТарифнойСтавкиРасширеннаяПодсказка</name>
             <id>774</id>
@@ -7821,6 +8040,9 @@
             <userVisible>
               <common>true</common>
             </userVisible>
+            <dataPath xsi:type="form:DataPath">
+              <segments>Объект.ИзменитьАванс</segments>
+            </dataPath>
             <titleLocation>Right</titleLocation>
             <extendedTooltip>
               <name>ИзменитьАвансExtendedTooltip</name>
@@ -7869,6 +8091,9 @@
               <userVisible>
                 <common>true</common>
               </userVisible>
+              <dataPath xsi:type="form:DataPath">
+                <segments>Объект.СпособРасчетаАванса</segments>
+              </dataPath>
               <titleLocation>None</titleLocation>
               <extendedTooltip>
                 <name>СпособРасчетаАвансаExtendedTooltip</name>
@@ -7924,6 +8149,9 @@
                   <userVisible>
                     <common>true</common>
                   </userVisible>
+                  <dataPath xsi:type="form:DataPath">
+                    <segments>Объект.Аванс</segments>
+                  </dataPath>
                   <titleLocation>None</titleLocation>
                   <extendedTooltip>
                     <name>АвансРазмерГруппаСтраницаФиксированнойСуммойВеличинаExtendedTooltip</name>
@@ -8057,6 +8285,9 @@
                   <userVisible>
                     <common>true</common>
                   </userVisible>
+                  <dataPath xsi:type="form:DataPath">
+                    <segments>Объект.Аванс</segments>
+                  </dataPath>
                   <titleLocation>None</titleLocation>
                   <extendedTooltip>
                     <name>АвансРазмерГруппаСтраницаПроцентомОтТарифаВеличинаExtendedTooltip</name>
@@ -8369,6 +8600,9 @@
             <userVisible>
               <common>true</common>
             </userVisible>
+            <dataPath xsi:type="form:DataPath">
+              <segments>Объект.УчитыватьКакИндексациюЗаработка</segments>
+            </dataPath>
             <titleLocation>Right</titleLocation>
             <extendedTooltip>
               <name>УчитыватьКакИндексациюЗаработкаРасширеннаяПодсказка</name>
@@ -8414,6 +8648,9 @@
             <userVisible>
               <common>true</common>
             </userVisible>
+            <dataPath xsi:type="form:DataPath">
+              <segments>Объект.КоэффициентИндексации</segments>
+            </dataPath>
             <extendedTooltip>
               <name>КоэффициентИндексацииРасширеннаяПодсказка</name>
               <id>929</id>
@@ -8572,6 +8809,9 @@
         <userVisible>
           <common>true</common>
         </userVisible>
+        <dataPath xsi:type="form:DataPath">
+          <segments>Объект.ИзменитьЛьготы</segments>
+        </dataPath>
         <titleLocation>Right</titleLocation>
         <extendedTooltip>
           <name>ИзменитьЛьготыРасширеннаяПодсказка</name>
@@ -9308,6 +9548,9 @@
         <userVisible>
           <common>true</common>
         </userVisible>
+        <dataPath xsi:type="form:DataPath">
+          <segments>Объект.Льготы</segments>
+        </dataPath>
         <titleLocation>None</titleLocation>
         <items xsi:type="form:FormField">
           <name>ЛьготыЛьгота</name>
@@ -9317,6 +9560,9 @@
           <userVisible>
             <common>true</common>
           </userVisible>
+          <dataPath xsi:type="form:DataPath">
+            <segments>Объект.Льготы.Льгота</segments>
+          </dataPath>
           <extendedTooltip>
             <name>ЛьготыЛьготаРасширеннаяПодсказка</name>
             <id>711</id>
@@ -9368,6 +9614,9 @@
           <userVisible>
             <common>true</common>
           </userVisible>
+          <dataPath xsi:type="form:DataPath">
+            <segments>Объект.Льготы.Размер</segments>
+          </dataPath>
           <extendedTooltip>
             <name>ЛьготыРазмерРасширеннаяПодсказка</name>
             <id>717</id>
@@ -9629,6 +9878,9 @@
         <userVisible>
           <common>true</common>
         </userVisible>
+        <dataPath xsi:type="form:DataPath">
+          <segments>Объект.ИзменитьСведенияОДоговореКонтракте</segments>
+        </dataPath>
         <titleLocation>Right</titleLocation>
         <extendedTooltip>
           <name>ИзменитьСведенияОДоговореКонтрактеРасширеннаяПодсказка</name>
@@ -9680,6 +9932,9 @@
             <userVisible>
               <common>true</common>
             </userVisible>
+            <dataPath xsi:type="form:DataPath">
+              <segments>Объект.ТрудовойДоговорНомер</segments>
+            </dataPath>
             <extendedTooltip>
               <name>ТрудовойДоговорНомерExtendedTooltip</name>
               <id>610</id>
@@ -9732,6 +9987,9 @@
             <userVisible>
               <common>true</common>
             </userVisible>
+            <dataPath xsi:type="form:DataPath">
+              <segments>Объект.ТрудовойДоговорДата</segments>
+            </dataPath>
             <extendedTooltip>
               <name>ТрудовойДоговорДатаExtendedTooltip</name>
               <id>613</id>
@@ -9822,6 +10080,9 @@
               <userVisible>
                 <common>true</common>
               </userVisible>
+              <dataPath xsi:type="form:DataPath">
+                <segments>Объект.СрочныйДоговор</segments>
+              </dataPath>
               <titleLocation>Right</titleLocation>
               <extendedTooltip>
                 <name>СрочныйДоговорРасширеннаяПодсказка</name>
@@ -9868,6 +10129,9 @@
               <userVisible>
                 <common>true</common>
               </userVisible>
+              <dataPath xsi:type="form:DataPath">
+                <segments>Объект.ДатаЗавершенияТрудовогоДоговора</segments>
+              </dataPath>
               <titleLocation>None</titleLocation>
               <extendedTooltip>
                 <name>ДатаЗавершенияТрудовогоДоговораExtendedTooltip</name>
@@ -9955,6 +10219,9 @@
               <userVisible>
                 <common>true</common>
               </userVisible>
+              <dataPath xsi:type="form:DataPath">
+                <segments>Объект.ОснованиеСрочногоДоговора</segments>
+              </dataPath>
               <extendedTooltip>
                 <name>ОснованиеСрочногоДоговораРасширеннаяПодсказка</name>
                 <id>624</id>
@@ -10002,6 +10269,9 @@
               <userVisible>
                 <common>true</common>
               </userVisible>
+              <dataPath xsi:type="form:DataPath">
+                <segments>Объект.СезонныйДоговор</segments>
+              </dataPath>
               <titleLocation>Right</titleLocation>
               <extendedTooltip>
                 <name>СезонныйДоговорРасширеннаяПодсказка</name>
@@ -10075,6 +10345,9 @@
             <userVisible>
               <common>true</common>
             </userVisible>
+            <dataPath xsi:type="form:DataPath">
+              <segments>Объект.СрокЗаключенияДоговора</segments>
+            </dataPath>
             <extendedTooltip>
               <name>СрокЗаключенияДоговораРасширеннаяПодсказка</name>
               <id>658</id>
@@ -10163,6 +10436,9 @@
             <userVisible>
               <common>true</common>
             </userVisible>
+            <dataPath xsi:type="form:DataPath">
+              <segments>Объект.СпособПоступленияНаСлужбу</segments>
+            </dataPath>
             <extendedTooltip>
               <name>СпособПоступленияНаСлужбуРасширеннаяПодсказка</name>
               <id>632</id>
@@ -10210,6 +10486,9 @@
             <userVisible>
               <common>true</common>
             </userVisible>
+            <dataPath xsi:type="form:DataPath">
+              <segments>Объект.ПоступлениеНаСлужбуВпервые</segments>
+            </dataPath>
             <titleLocation>Right</titleLocation>
             <extendedTooltip>
               <name>ПоступлениеНаСлужбуВпервыеРасширеннаяПодсказка</name>
@@ -10283,6 +10562,9 @@
           <userVisible>
             <common>true</common>
           </userVisible>
+          <dataPath xsi:type="form:DataPath">
+            <segments>Объект.ОборудованиеРабочегоМеста</segments>
+          </dataPath>
           <extendedTooltip>
             <name>ОборудованиеРабочегоМестаРасширеннаяПодсказка</name>
             <id>649</id>
@@ -10335,6 +10617,9 @@
           <userVisible>
             <common>true</common>
           </userVisible>
+          <dataPath xsi:type="form:DataPath">
+            <segments>Объект.ИныеУсловияДоговора</segments>
+          </dataPath>
           <extendedTooltip>
             <name>ИныеУсловияДоговораРасширеннаяПодсказка</name>
             <id>652</id>
@@ -10390,6 +10675,9 @@
             <userVisible>
               <common>true</common>
             </userVisible>
+            <dataPath xsi:type="form:DataPath">
+              <segments>Объект.ОснованиеПредставителяНанимателя</segments>
+            </dataPath>
             <toolTip>
               <key>ru</key>
               <value>На основании чего представитель нанимателя имеет право на подписание трудового договора</value>
@@ -10442,6 +10730,9 @@
             <userVisible>
               <common>true</common>
             </userVisible>
+            <dataPath xsi:type="form:DataPath">
+              <segments>Объект.ВидАктаГосоргана</segments>
+            </dataPath>
             <extendedTooltip>
               <name>ВидАктаГосорганаРасширеннаяПодсказка</name>
               <id>646</id>
@@ -10598,6 +10889,9 @@
           <userVisible>
             <common>true</common>
           </userVisible>
+          <dataPath xsi:type="form:DataPath">
+            <segments>Объект.ИзменитьБухучетНачислений</segments>
+          </dataPath>
           <titleLocation>Right</titleLocation>
           <extendedTooltip>
             <name>ИзменитьБухучетНачисленийРасширеннаяПодсказка</name>
@@ -10639,6 +10933,9 @@
           <userVisible>
             <common>true</common>
           </userVisible>
+          <dataPath xsi:type="form:DataPath">
+            <segments>Объект.Начисления</segments>
+          </dataPath>
           <titleLocation>None</titleLocation>
           <items xsi:type="form:FormField">
             <name>БухучетНачисленийНачисление</name>
@@ -10648,6 +10945,9 @@
             <userVisible>
               <common>true</common>
             </userVisible>
+            <dataPath xsi:type="form:DataPath">
+              <segments>Объект.Начисления.Начисление</segments>
+            </dataPath>
             <extendedTooltip>
               <name>БухучетНачисленийНачислениеРасширеннаяПодсказка</name>
               <id>1043</id>
@@ -10700,6 +11000,9 @@
             <userVisible>
               <common>true</common>
             </userVisible>
+            <dataPath xsi:type="form:DataPath">
+              <segments>Объект.Начисления.ДокументОснование</segments>
+            </dataPath>
             <extendedTooltip>
               <name>БухучетНачисленийДокументОснованиеРасширеннаяПодсказка</name>
               <id>1106</id>
@@ -10748,6 +11051,9 @@
             <userVisible>
               <common>true</common>
             </userVisible>
+            <dataPath xsi:type="form:DataPath">
+              <segments>Объект.Начисления.КомандаРедактированияБухучетаНачисления</segments>
+            </dataPath>
             <extendedTooltip>
               <name>БухучетНачисленийКомандаРедактированияБухучетаНачисленияРасширеннаяПодсказка</name>
               <id>1046</id>
@@ -10797,6 +11103,9 @@
             <userVisible>
               <common>true</common>
             </userVisible>
+            <dataPath xsi:type="form:DataPath">
+              <segments>Объект.Начисления.КомментарийБухучет</segments>
+            </dataPath>
             <extendedTooltip>
               <name>БухучетНачисленийКомментарийБухучетРасширеннаяПодсказка</name>
               <id>1100</id>
@@ -11393,6 +11702,9 @@
           <userVisible>
             <common>true</common>
           </userVisible>
+          <dataPath xsi:type="form:DataPath">
+            <segments>Объект.ИзменитьБухучетЛьгот</segments>
+          </dataPath>
           <titleLocation>Right</titleLocation>
           <extendedTooltip>
             <name>ИзменитьБухучетЛьготРасширеннаяПодсказка</name>
@@ -11434,6 +11746,9 @@
           <userVisible>
             <common>true</common>
           </userVisible>
+          <dataPath xsi:type="form:DataPath">
+            <segments>Объект.Льготы</segments>
+          </dataPath>
           <titleLocation>None</titleLocation>
           <items xsi:type="form:FormField">
             <name>БухучетЛьготЛьгота</name>
@@ -11443,6 +11758,9 @@
             <userVisible>
               <common>true</common>
             </userVisible>
+            <dataPath xsi:type="form:DataPath">
+              <segments>Объект.Льготы.Льгота</segments>
+            </dataPath>
             <extendedTooltip>
               <name>БухучетЛьготЛьготаРасширеннаяПодсказка</name>
               <id>1091</id>
@@ -11491,6 +11809,9 @@
             <userVisible>
               <common>true</common>
             </userVisible>
+            <dataPath xsi:type="form:DataPath">
+              <segments>Объект.Льготы.КомандаРедактированияБухучетаНачисления</segments>
+            </dataPath>
             <extendedTooltip>
               <name>БухучетЛьготКомандаРедактированияБухучетаНачисленияРасширеннаяПодсказка</name>
               <id>1094</id>
@@ -11540,6 +11861,9 @@
             <userVisible>
               <common>true</common>
             </userVisible>
+            <dataPath xsi:type="form:DataPath">
+              <segments>Объект.Льготы.КомментарийБухучет</segments>
+            </dataPath>
             <extendedTooltip>
               <name>БухучетЛьготКомментарийБухучетРасширеннаяПодсказка</name>
               <id>1103</id>
@@ -11829,13 +12153,66 @@
           <name>ПричинаОснованиеПереводаГруппа</name>
           <id>669</id>
           <items xsi:type="form:FormField">
-            <name>ПричинаПеревода</name>
-            <id>264</id>
+            <name>Ургюу_ПричинаПеревода</name>
+            <id>1132</id>
             <visible>true</visible>
             <enabled>true</enabled>
             <userVisible>
               <common>true</common>
             </userVisible>
+            <dataPath xsi:type="form:DataPath">
+              <segments>Объект.Ургюу_ПричинаПеревода</segments>
+            </dataPath>
+            <extendedTooltip>
+              <name>Ургюу_ПричинаПереводаРасширеннаяПодсказка</name>
+              <id>1134</id>
+              <visible>true</visible>
+              <enabled>true</enabled>
+              <userVisible>
+                <common>true</common>
+              </userVisible>
+              <type>Label</type>
+              <autoMaxWidth>true</autoMaxWidth>
+              <autoMaxHeight>true</autoMaxHeight>
+              <extInfo xsi:type="form:LabelDecorationExtInfo">
+                <horizontalAlign>Left</horizontalAlign>
+              </extInfo>
+            </extendedTooltip>
+            <contextMenu>
+              <name>Ургюу_ПричинаПереводаКонтекстноеМеню</name>
+              <id>1133</id>
+              <visible>true</visible>
+              <enabled>true</enabled>
+              <userVisible>
+                <common>true</common>
+              </userVisible>
+              <autoFill>true</autoFill>
+            </contextMenu>
+            <type>InputField</type>
+            <editMode>Enter</editMode>
+            <showInHeader>true</showInHeader>
+            <headerHorizontalAlign>Left</headerHorizontalAlign>
+            <showInFooter>true</showInFooter>
+            <extInfo xsi:type="form:InputFieldExtInfo">
+              <autoMaxWidth>true</autoMaxWidth>
+              <autoMaxHeight>true</autoMaxHeight>
+              <wrap>true</wrap>
+              <extendedEditMultipleValues>true</extendedEditMultipleValues>
+              <chooseType>true</chooseType>
+              <typeDomainEnabled>true</typeDomainEnabled>
+              <textEdit>true</textEdit>
+            </extInfo>
+          </items>
+          <items xsi:type="form:FormField">
+            <name>ПричинаПеревода</name>
+            <id>264</id>
+            <enabled>true</enabled>
+            <userVisible>
+              <common>true</common>
+            </userVisible>
+            <dataPath xsi:type="form:DataPath">
+              <segments>Объект.ПричинаПеревода</segments>
+            </dataPath>
             <titleLocation>Left</titleLocation>
             <extendedTooltip>
               <name>ПричинаПереводаExtendedTooltip</name>
@@ -11874,6 +12251,7 @@
               <verticalStretch>false</verticalStretch>
               <wrap>true</wrap>
               <multiLine>true</multiLine>
+              <choiceButton>true</choiceButton>
               <chooseType>true</chooseType>
               <typeDomainEnabled>true</typeDomainEnabled>
               <textEdit>true</textEdit>
@@ -11887,6 +12265,9 @@
             <userVisible>
               <common>true</common>
             </userVisible>
+            <dataPath xsi:type="form:DataPath">
+              <segments>Объект.ОснованиеПеревода</segments>
+            </dataPath>
             <titleLocation>Left</titleLocation>
             <extendedTooltip>
               <name>ОснованиеПереводаExtendedTooltip</name>
@@ -12280,6 +12661,9 @@
         <userVisible>
           <common>true</common>
         </userVisible>
+        <dataPath xsi:type="form:DataPath">
+          <segments>Объект.Комментарий</segments>
+        </dataPath>
         <titleLocation>Left</titleLocation>
         <extendedTooltip>
           <name>КомментарийExtendedTooltip</name>
@@ -12332,6 +12716,9 @@
         <userVisible>
           <common>true</common>
         </userVisible>
+        <dataPath xsi:type="form:DataPath">
+          <segments>Объект.Ответственный</segments>
+        </dataPath>
         <extendedTooltip>
           <name>ОтветственныйExtendedTooltip</name>
           <id>339</id>
@@ -12813,6 +13200,9 @@
       <userVisible>
         <common>true</common>
       </userVisible>
+      <dataPath xsi:type="form:DataPath">
+        <segments>Объект.Ref</segments>
+      </dataPath>
       <extendedTooltip>
         <name>ПрисоединенныеФайлыРасширеннаяПодсказка</name>
         <id>801</id>
@@ -12890,8 +13280,3545 @@
   <enabled>true</enabled>
   <showTitle>true</showTitle>
   <showCloseButton>true</showCloseButton>
+  <attributes>
+    <name>Объект</name>
+    <id>1000001</id>
+    <valueType>
+      <types>DocumentObject.КадровыйПеревод</types>
+    </valueType>
+    <view>
+      <common>true</common>
+    </view>
+    <edit>
+      <common>true</common>
+    </edit>
+    <notDefaultUseAlwaysAttributes xsi:type="form:DataPath">
+      <segments>Объект.RegisterRecords</segments>
+    </notDefaultUseAlwaysAttributes>
+    <main>true</main>
+    <savedData>true</savedData>
+    <additionalColumns>
+      <tablePath xsi:type="form:DataPath">
+        <segments>Объект.УправленческиеНачисления</segments>
+      </tablePath>
+      <columns>
+        <name>ИспользуетсяПоОкончании</name>
+        <title>
+          <key>ru</key>
+          <value>Используется по окончании</value>
+        </title>
+        <id>1</id>
+        <valueType>
+          <types>Boolean</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>ДатаОкончанияНачисления</name>
+        <title>
+          <key>ru</key>
+          <value>Дата окончания начисления</value>
+        </title>
+        <id>2</id>
+        <valueType>
+          <types>Date</types>
+          <dateQualifiers/>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>ДоступенВыборОснования</name>
+        <title>
+          <key>ru</key>
+          <value>Доступен выбор основания</value>
+        </title>
+        <id>3</id>
+        <valueType>
+          <types>Boolean</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>ФОТНеРедактируется</name>
+        <title>
+          <key>ru</key>
+          <value>ФОТНе редактируется</value>
+        </title>
+        <id>4</id>
+        <valueType>
+          <types>Boolean</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>Показатель6НеСоответствуетПозиции</name>
+        <id>5</id>
+        <valueType>
+          <types>Boolean</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>Показатель5НеСоответствуетПозиции</name>
+        <id>6</id>
+        <valueType>
+          <types>Boolean</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>Показатель4НеСоответствуетПозиции</name>
+        <id>7</id>
+        <valueType>
+          <types>Boolean</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>Показатель3НеСоответствуетПозиции</name>
+        <id>8</id>
+        <valueType>
+          <types>Boolean</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>Показатель2НеСоответствуетПозиции</name>
+        <id>9</id>
+        <valueType>
+          <types>Boolean</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>Показатель1НеСоответствуетПозиции</name>
+        <id>10</id>
+        <valueType>
+          <types>Boolean</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>НачислениеНеСоответствуетПозиции</name>
+        <title>
+          <key>ru</key>
+          <value>Начисление не соответствует позиции</value>
+        </title>
+        <id>11</id>
+        <valueType>
+          <types>Boolean</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>Значение6НеСоответствуетПозиции</name>
+        <id>12</id>
+        <valueType>
+          <types>Boolean</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>Значение5НеСоответствуетПозиции</name>
+        <id>13</id>
+        <valueType>
+          <types>Boolean</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>Значение4НеСоответствуетПозиции</name>
+        <id>14</id>
+        <valueType>
+          <types>Boolean</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>Значение3НеСоответствуетПозиции</name>
+        <id>15</id>
+        <valueType>
+          <types>Boolean</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>Значение2НеСоответствуетПозиции</name>
+        <id>16</id>
+        <valueType>
+          <types>Boolean</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>Значение1НеСоответствуетПозиции</name>
+        <id>17</id>
+        <valueType>
+          <types>Boolean</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>ТекущееЗначение6</name>
+        <id>18</id>
+        <valueType>
+          <types>DefinedType.ЗначениеПоказателяРасчетаЗарплаты</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>ТекущееЗначение5</name>
+        <id>19</id>
+        <valueType>
+          <types>DefinedType.ЗначениеПоказателяРасчетаЗарплаты</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>ТекущееЗначение4</name>
+        <id>20</id>
+        <valueType>
+          <types>DefinedType.ЗначениеПоказателяРасчетаЗарплаты</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>ТекущееЗначение3</name>
+        <id>21</id>
+        <valueType>
+          <types>DefinedType.ЗначениеПоказателяРасчетаЗарплаты</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>ТекущееЗначение2</name>
+        <id>22</id>
+        <valueType>
+          <types>DefinedType.ЗначениеПоказателяРасчетаЗарплаты</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>ТекущееЗначение1</name>
+        <id>23</id>
+        <valueType>
+          <types>DefinedType.ЗначениеПоказателяРасчетаЗарплаты</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>РазмерДоРедактирования</name>
+        <title>
+          <key>ru</key>
+          <value>Размер до редактирования</value>
+        </title>
+        <id>24</id>
+        <valueType>
+          <types>Number</types>
+          <numberQualifiers>
+            <precision>15</precision>
+            <scale>2</scale>
+          </numberQualifiers>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>ОписаниеСтажевыхПоказателей</name>
+        <title>
+          <key>ru</key>
+          <value>Описание стажевых показателей</value>
+        </title>
+        <id>25</id>
+        <valueType>
+          <types>String</types>
+          <stringQualifiers/>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>Комментарий</name>
+        <title>
+          <key>ru</key>
+          <value>Комментарий</value>
+        </title>
+        <id>26</id>
+        <valueType>
+          <types>String</types>
+          <stringQualifiers/>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>ДействующийВидРасчета</name>
+        <title>
+          <key>ru</key>
+          <value>Действующий вид расчета</value>
+        </title>
+        <id>27</id>
+        <valueType>
+          <types>Boolean</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>ВидыСтажаПоказателей</name>
+        <title>
+          <key>ru</key>
+          <value>Виды стажа показателей</value>
+        </title>
+        <id>28</id>
+        <valueType/>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>ФиксированнаяСумма</name>
+        <title>
+          <key>ru</key>
+          <value>Фиксированная сумма</value>
+        </title>
+        <id>29</id>
+        <valueType>
+          <types>Boolean</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>ПустаяСтрокаЗаголовка</name>
+        <title>
+          <key>ru</key>
+          <value>Пустая строка заголовка</value>
+        </title>
+        <id>30</id>
+        <valueType>
+          <types>String</types>
+          <stringQualifiers/>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>ПредставлениеПериодаДействия</name>
+        <title>
+          <key>ru</key>
+          <value>Представление периода действия</value>
+        </title>
+        <id>31</id>
+        <valueType>
+          <types>String</types>
+          <stringQualifiers/>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>КомандаРасшифровки6</name>
+        <title>
+          <key>ru</key>
+          <value>Команда расшифровки6</value>
+        </title>
+        <id>32</id>
+        <valueType>
+          <types>String</types>
+          <stringQualifiers>
+            <length>20</length>
+          </stringQualifiers>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>КомандаРасшифровки5</name>
+        <title>
+          <key>ru</key>
+          <value>Команда расшифровки5</value>
+        </title>
+        <id>33</id>
+        <valueType>
+          <types>String</types>
+          <stringQualifiers>
+            <length>20</length>
+          </stringQualifiers>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>КомандаРасшифровки4</name>
+        <title>
+          <key>ru</key>
+          <value>Команда расшифровки4</value>
+        </title>
+        <id>34</id>
+        <valueType>
+          <types>String</types>
+          <stringQualifiers>
+            <length>20</length>
+          </stringQualifiers>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>КомандаРасшифровки3</name>
+        <title>
+          <key>ru</key>
+          <value>Команда расшифровки3</value>
+        </title>
+        <id>35</id>
+        <valueType>
+          <types>String</types>
+          <stringQualifiers>
+            <length>20</length>
+          </stringQualifiers>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>КомандаРасшифровки2</name>
+        <title>
+          <key>ru</key>
+          <value>Команда расшифровки2</value>
+        </title>
+        <id>36</id>
+        <valueType>
+          <types>String</types>
+          <stringQualifiers>
+            <length>20</length>
+          </stringQualifiers>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>КомандаРасшифровки1</name>
+        <title>
+          <key>ru</key>
+          <value>Команда расшифровки1</value>
+        </title>
+        <id>37</id>
+        <valueType>
+          <types>String</types>
+          <stringQualifiers>
+            <length>20</length>
+          </stringQualifiers>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>ТочностьПоказателя6</name>
+        <title>
+          <key>ru</key>
+          <value>Точность показателя6</value>
+        </title>
+        <id>38</id>
+        <valueType>
+          <types>String</types>
+          <stringQualifiers/>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>ТочностьПоказателя5</name>
+        <title>
+          <key>ru</key>
+          <value>Точность показателя5</value>
+        </title>
+        <id>39</id>
+        <valueType>
+          <types>String</types>
+          <stringQualifiers/>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>ТочностьПоказателя4</name>
+        <title>
+          <key>ru</key>
+          <value>Точность показателя4</value>
+        </title>
+        <id>40</id>
+        <valueType>
+          <types>String</types>
+          <stringQualifiers/>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>ТочностьПоказателя3</name>
+        <title>
+          <key>ru</key>
+          <value>Точность показателя3</value>
+        </title>
+        <id>41</id>
+        <valueType>
+          <types>String</types>
+          <stringQualifiers/>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>ТочностьПоказателя2</name>
+        <title>
+          <key>ru</key>
+          <value>Точность показателя2</value>
+        </title>
+        <id>42</id>
+        <valueType>
+          <types>String</types>
+          <stringQualifiers/>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>ТочностьПоказателя1</name>
+        <title>
+          <key>ru</key>
+          <value>Точность показателя1</value>
+        </title>
+        <id>43</id>
+        <valueType>
+          <types>String</types>
+          <stringQualifiers/>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>ПредставлениеПоказателя6</name>
+        <title>
+          <key>ru</key>
+          <value>Представление показателя6</value>
+        </title>
+        <id>44</id>
+        <valueType>
+          <types>String</types>
+          <stringQualifiers/>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>ПредставлениеПоказателя5</name>
+        <title>
+          <key>ru</key>
+          <value>Представление показателя5</value>
+        </title>
+        <id>45</id>
+        <valueType>
+          <types>String</types>
+          <stringQualifiers/>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>ПредставлениеПоказателя4</name>
+        <title>
+          <key>ru</key>
+          <value>Представление показателя4</value>
+        </title>
+        <id>46</id>
+        <valueType>
+          <types>String</types>
+          <stringQualifiers/>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>ПредставлениеПоказателя3</name>
+        <title>
+          <key>ru</key>
+          <value>Представление показателя3</value>
+        </title>
+        <id>47</id>
+        <valueType>
+          <types>String</types>
+          <stringQualifiers/>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>ПредставлениеПоказателя2</name>
+        <title>
+          <key>ru</key>
+          <value>Представление показателя2</value>
+        </title>
+        <id>48</id>
+        <valueType>
+          <types>String</types>
+          <stringQualifiers/>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>ПредставлениеПоказателя1</name>
+        <title>
+          <key>ru</key>
+          <value>Представление показателя1</value>
+        </title>
+        <id>49</id>
+        <valueType>
+          <types>String</types>
+          <stringQualifiers/>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>Показатель6</name>
+        <title>
+          <key>ru</key>
+          <value>Показатель6</value>
+        </title>
+        <id>50</id>
+        <valueType>
+          <types>CatalogRef.ПоказателиРасчетаЗарплаты</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>Показатель5</name>
+        <title>
+          <key>ru</key>
+          <value>Показатель5</value>
+        </title>
+        <id>51</id>
+        <valueType>
+          <types>CatalogRef.ПоказателиРасчетаЗарплаты</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>Показатель4</name>
+        <title>
+          <key>ru</key>
+          <value>Показатель4</value>
+        </title>
+        <id>52</id>
+        <valueType>
+          <types>CatalogRef.ПоказателиРасчетаЗарплаты</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>Показатель3</name>
+        <title>
+          <key>ru</key>
+          <value>Показатель3</value>
+        </title>
+        <id>53</id>
+        <valueType>
+          <types>CatalogRef.ПоказателиРасчетаЗарплаты</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>Показатель2</name>
+        <title>
+          <key>ru</key>
+          <value>Показатель2</value>
+        </title>
+        <id>54</id>
+        <valueType>
+          <types>CatalogRef.ПоказателиРасчетаЗарплаты</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>Показатель1</name>
+        <title>
+          <key>ru</key>
+          <value>Показатель1</value>
+        </title>
+        <id>55</id>
+        <valueType>
+          <types>CatalogRef.ПоказателиРасчетаЗарплаты</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>Значение6</name>
+        <title>
+          <key>ru</key>
+          <value>Значение6</value>
+        </title>
+        <id>56</id>
+        <valueType>
+          <types>DefinedType.ЗначениеПоказателяРасчетаЗарплаты</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>Значение5</name>
+        <title>
+          <key>ru</key>
+          <value>Значение5</value>
+        </title>
+        <id>57</id>
+        <valueType>
+          <types>DefinedType.ЗначениеПоказателяРасчетаЗарплаты</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>Значение4</name>
+        <title>
+          <key>ru</key>
+          <value>Значение4</value>
+        </title>
+        <id>58</id>
+        <valueType>
+          <types>DefinedType.ЗначениеПоказателяРасчетаЗарплаты</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>Значение3</name>
+        <title>
+          <key>ru</key>
+          <value>Значение3</value>
+        </title>
+        <id>59</id>
+        <valueType>
+          <types>DefinedType.ЗначениеПоказателяРасчетаЗарплаты</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>Значение2</name>
+        <title>
+          <key>ru</key>
+          <value>Значение2</value>
+        </title>
+        <id>60</id>
+        <valueType>
+          <types>DefinedType.ЗначениеПоказателяРасчетаЗарплаты</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>Значение1</name>
+        <title>
+          <key>ru</key>
+          <value>Значение1</value>
+        </title>
+        <id>61</id>
+        <valueType>
+          <types>DefinedType.ЗначениеПоказателяРасчетаЗарплаты</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>ЗначениеПоОкончании1</name>
+        <title>
+          <key>ru</key>
+          <value>Значение по окончании1</value>
+        </title>
+        <id>62</id>
+        <valueType>
+          <types>DefinedType.ЗначениеПоказателяРасчетаЗарплаты</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>ЗначениеПоОкончании2</name>
+        <title>
+          <key>ru</key>
+          <value>Значение по окончании1</value>
+        </title>
+        <id>63</id>
+        <valueType>
+          <types>DefinedType.ЗначениеПоказателяРасчетаЗарплаты</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>ЗначениеПоОкончании3</name>
+        <title>
+          <key>ru</key>
+          <value>Значение по окончании1</value>
+        </title>
+        <id>64</id>
+        <valueType>
+          <types>DefinedType.ЗначениеПоказателяРасчетаЗарплаты</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>ЗначениеПоОкончании4</name>
+        <title>
+          <key>ru</key>
+          <value>Значение по окончании1</value>
+        </title>
+        <id>65</id>
+        <valueType>
+          <types>DefinedType.ЗначениеПоказателяРасчетаЗарплаты</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>ЗначениеПоОкончании5</name>
+        <title>
+          <key>ru</key>
+          <value>Значение по окончании1</value>
+        </title>
+        <id>66</id>
+        <valueType>
+          <types>DefinedType.ЗначениеПоказателяРасчетаЗарплаты</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>ЗначениеПоОкончании6</name>
+        <title>
+          <key>ru</key>
+          <value>Значение по окончании1</value>
+        </title>
+        <id>67</id>
+        <valueType>
+          <types>DefinedType.ЗначениеПоказателяРасчетаЗарплаты</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+    </additionalColumns>
+    <additionalColumns>
+      <tablePath xsi:type="form:DataPath">
+        <segments>Объект.ЕжегодныеОтпуска</segments>
+      </tablePath>
+      <columns>
+        <name>ДействующийОтпуск</name>
+        <title>
+          <key>ru</key>
+          <value>Действующий отпуск</value>
+        </title>
+        <id>1</id>
+        <valueType>
+          <types>Boolean</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>Комментарий</name>
+        <title>
+          <key>ru</key>
+          <value>Комментарий</value>
+        </title>
+        <id>2</id>
+        <valueType>
+          <types>String</types>
+          <stringQualifiers/>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>ТекущееКоличествоДнейВГод</name>
+        <title>
+          <key>ru</key>
+          <value>Текущее количество дней в год</value>
+        </title>
+        <id>3</id>
+        <valueType>
+          <types>Number</types>
+          <numberQualifiers>
+            <precision>2</precision>
+            <nonNegative>true</nonNegative>
+          </numberQualifiers>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+    </additionalColumns>
+    <additionalColumns>
+      <tablePath xsi:type="form:DataPath">
+        <segments>Объект.Начисления</segments>
+      </tablePath>
+      <columns>
+        <name>Значение1</name>
+        <title>
+          <key>ru</key>
+          <value>Значение1</value>
+        </title>
+        <id>1</id>
+        <valueType>
+          <types>DefinedType.ЗначениеПоказателяРасчетаЗарплаты</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>Значение2</name>
+        <title>
+          <key>ru</key>
+          <value>Значение2</value>
+        </title>
+        <id>2</id>
+        <valueType>
+          <types>DefinedType.ЗначениеПоказателяРасчетаЗарплаты</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>Значение3</name>
+        <title>
+          <key>ru</key>
+          <value>Значение3</value>
+        </title>
+        <id>3</id>
+        <valueType>
+          <types>DefinedType.ЗначениеПоказателяРасчетаЗарплаты</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>Значение4</name>
+        <title>
+          <key>ru</key>
+          <value>Значение4</value>
+        </title>
+        <id>4</id>
+        <valueType>
+          <types>DefinedType.ЗначениеПоказателяРасчетаЗарплаты</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>Значение5</name>
+        <title>
+          <key>ru</key>
+          <value>Значение5</value>
+        </title>
+        <id>5</id>
+        <valueType>
+          <types>DefinedType.ЗначениеПоказателяРасчетаЗарплаты</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>Значение6</name>
+        <title>
+          <key>ru</key>
+          <value>Значение6</value>
+        </title>
+        <id>6</id>
+        <valueType>
+          <types>DefinedType.ЗначениеПоказателяРасчетаЗарплаты</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>Показатель1</name>
+        <title>
+          <key>ru</key>
+          <value>Показатель1</value>
+        </title>
+        <id>7</id>
+        <valueType>
+          <types>CatalogRef.ПоказателиРасчетаЗарплаты</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>Показатель2</name>
+        <title>
+          <key>ru</key>
+          <value>Показатель2</value>
+        </title>
+        <id>8</id>
+        <valueType>
+          <types>CatalogRef.ПоказателиРасчетаЗарплаты</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>Показатель3</name>
+        <title>
+          <key>ru</key>
+          <value>Показатель3</value>
+        </title>
+        <id>9</id>
+        <valueType>
+          <types>CatalogRef.ПоказателиРасчетаЗарплаты</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>Показатель4</name>
+        <title>
+          <key>ru</key>
+          <value>Показатель4</value>
+        </title>
+        <id>10</id>
+        <valueType>
+          <types>CatalogRef.ПоказателиРасчетаЗарплаты</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>Показатель5</name>
+        <title>
+          <key>ru</key>
+          <value>Показатель5</value>
+        </title>
+        <id>11</id>
+        <valueType>
+          <types>CatalogRef.ПоказателиРасчетаЗарплаты</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>Показатель6</name>
+        <title>
+          <key>ru</key>
+          <value>Показатель6</value>
+        </title>
+        <id>12</id>
+        <valueType>
+          <types>CatalogRef.ПоказателиРасчетаЗарплаты</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>ПредставлениеПоказателя1</name>
+        <title>
+          <key>ru</key>
+          <value>Представление показателя1</value>
+        </title>
+        <id>13</id>
+        <valueType>
+          <types>String</types>
+          <stringQualifiers/>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>ПредставлениеПоказателя2</name>
+        <title>
+          <key>ru</key>
+          <value>Представление показателя2</value>
+        </title>
+        <id>14</id>
+        <valueType>
+          <types>String</types>
+          <stringQualifiers/>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>ПредставлениеПоказателя3</name>
+        <title>
+          <key>ru</key>
+          <value>Представление показателя3</value>
+        </title>
+        <id>15</id>
+        <valueType>
+          <types>String</types>
+          <stringQualifiers/>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>ПредставлениеПоказателя4</name>
+        <title>
+          <key>ru</key>
+          <value>Представление показателя4</value>
+        </title>
+        <id>16</id>
+        <valueType>
+          <types>String</types>
+          <stringQualifiers/>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>ПредставлениеПоказателя5</name>
+        <title>
+          <key>ru</key>
+          <value>Представление показателя5</value>
+        </title>
+        <id>17</id>
+        <valueType>
+          <types>String</types>
+          <stringQualifiers/>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>ПредставлениеПоказателя6</name>
+        <title>
+          <key>ru</key>
+          <value>Представление показателя6</value>
+        </title>
+        <id>18</id>
+        <valueType>
+          <types>String</types>
+          <stringQualifiers/>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>ТочностьПоказателя1</name>
+        <title>
+          <key>ru</key>
+          <value>Точность показателя1</value>
+        </title>
+        <id>19</id>
+        <valueType>
+          <types>String</types>
+          <stringQualifiers/>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>ТочностьПоказателя2</name>
+        <title>
+          <key>ru</key>
+          <value>Точность показателя2</value>
+        </title>
+        <id>20</id>
+        <valueType>
+          <types>String</types>
+          <stringQualifiers/>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>ТочностьПоказателя3</name>
+        <title>
+          <key>ru</key>
+          <value>Точность показателя3</value>
+        </title>
+        <id>21</id>
+        <valueType>
+          <types>String</types>
+          <stringQualifiers/>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>ТочностьПоказателя4</name>
+        <title>
+          <key>ru</key>
+          <value>Точность показателя4</value>
+        </title>
+        <id>22</id>
+        <valueType>
+          <types>String</types>
+          <stringQualifiers/>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>ТочностьПоказателя5</name>
+        <title>
+          <key>ru</key>
+          <value>Точность показателя5</value>
+        </title>
+        <id>23</id>
+        <valueType>
+          <types>String</types>
+          <stringQualifiers/>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>ТочностьПоказателя6</name>
+        <title>
+          <key>ru</key>
+          <value>Точность показателя6</value>
+        </title>
+        <id>24</id>
+        <valueType>
+          <types>String</types>
+          <stringQualifiers/>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>КомандаРасшифровки1</name>
+        <title>
+          <key>ru</key>
+          <value>Команда расшифровки1</value>
+        </title>
+        <id>25</id>
+        <valueType>
+          <types>String</types>
+          <stringQualifiers>
+            <length>20</length>
+          </stringQualifiers>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>КомандаРасшифровки2</name>
+        <title>
+          <key>ru</key>
+          <value>Команда расшифровки2</value>
+        </title>
+        <id>26</id>
+        <valueType>
+          <types>String</types>
+          <stringQualifiers>
+            <length>20</length>
+          </stringQualifiers>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>КомандаРасшифровки3</name>
+        <title>
+          <key>ru</key>
+          <value>Команда расшифровки3</value>
+        </title>
+        <id>27</id>
+        <valueType>
+          <types>String</types>
+          <stringQualifiers>
+            <length>20</length>
+          </stringQualifiers>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>КомандаРасшифровки4</name>
+        <title>
+          <key>ru</key>
+          <value>Команда расшифровки4</value>
+        </title>
+        <id>28</id>
+        <valueType>
+          <types>String</types>
+          <stringQualifiers>
+            <length>20</length>
+          </stringQualifiers>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>КомандаРасшифровки5</name>
+        <title>
+          <key>ru</key>
+          <value>Команда расшифровки5</value>
+        </title>
+        <id>29</id>
+        <valueType>
+          <types>String</types>
+          <stringQualifiers>
+            <length>20</length>
+          </stringQualifiers>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>КомандаРасшифровки6</name>
+        <title>
+          <key>ru</key>
+          <value>Команда расшифровки6</value>
+        </title>
+        <id>30</id>
+        <valueType>
+          <types>String</types>
+          <stringQualifiers>
+            <length>20</length>
+          </stringQualifiers>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>ПредставлениеПериодаДействия</name>
+        <title>
+          <key>ru</key>
+          <value>Представление периода действия</value>
+        </title>
+        <id>31</id>
+        <valueType>
+          <types>String</types>
+          <stringQualifiers/>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>ПустаяСтрокаЗаголовка</name>
+        <title>
+          <key>ru</key>
+          <value>Пустая строка заголовка</value>
+        </title>
+        <id>32</id>
+        <valueType>
+          <types>String</types>
+          <stringQualifiers/>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>ФиксированнаяСумма</name>
+        <title>
+          <key>ru</key>
+          <value>Фиксированная сумма</value>
+        </title>
+        <id>33</id>
+        <valueType>
+          <types>Boolean</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>ВидыСтажаПоказателей</name>
+        <title>
+          <key>ru</key>
+          <value>Виды стажа показателей</value>
+        </title>
+        <id>34</id>
+        <valueType/>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>ДействующийВидРасчета</name>
+        <title>
+          <key>ru</key>
+          <value>Действующий вид расчета</value>
+        </title>
+        <id>35</id>
+        <valueType>
+          <types>Boolean</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>Комментарий</name>
+        <title>
+          <key>ru</key>
+          <value>Комментарий</value>
+        </title>
+        <id>36</id>
+        <valueType>
+          <types>String</types>
+          <stringQualifiers/>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>ОписаниеСтажевыхПоказателей</name>
+        <title>
+          <key>ru</key>
+          <value>Описание стажевых показателей</value>
+        </title>
+        <id>37</id>
+        <valueType>
+          <types>String</types>
+          <stringQualifiers/>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>РазмерДоРедактирования</name>
+        <title>
+          <key>ru</key>
+          <value>Размер до редактирования</value>
+        </title>
+        <id>38</id>
+        <valueType>
+          <types>Number</types>
+          <numberQualifiers>
+            <precision>15</precision>
+            <scale>2</scale>
+          </numberQualifiers>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>ТекущееЗначение1</name>
+        <id>39</id>
+        <valueType>
+          <types>DefinedType.ЗначениеПоказателяРасчетаЗарплаты</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>ТекущееЗначение2</name>
+        <id>40</id>
+        <valueType>
+          <types>DefinedType.ЗначениеПоказателяРасчетаЗарплаты</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>ТекущееЗначение3</name>
+        <id>41</id>
+        <valueType>
+          <types>DefinedType.ЗначениеПоказателяРасчетаЗарплаты</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>ТекущееЗначение4</name>
+        <id>42</id>
+        <valueType>
+          <types>DefinedType.ЗначениеПоказателяРасчетаЗарплаты</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>ТекущееЗначение5</name>
+        <id>43</id>
+        <valueType>
+          <types>DefinedType.ЗначениеПоказателяРасчетаЗарплаты</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>ТекущееЗначение6</name>
+        <id>44</id>
+        <valueType>
+          <types>DefinedType.ЗначениеПоказателяРасчетаЗарплаты</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>Значение1НеСоответствуетПозиции</name>
+        <id>45</id>
+        <valueType>
+          <types>Boolean</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>Значение2НеСоответствуетПозиции</name>
+        <id>46</id>
+        <valueType>
+          <types>Boolean</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>Значение3НеСоответствуетПозиции</name>
+        <id>47</id>
+        <valueType>
+          <types>Boolean</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>Значение4НеСоответствуетПозиции</name>
+        <id>48</id>
+        <valueType>
+          <types>Boolean</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>Значение5НеСоответствуетПозиции</name>
+        <id>49</id>
+        <valueType>
+          <types>Boolean</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>Значение6НеСоответствуетПозиции</name>
+        <id>50</id>
+        <valueType>
+          <types>Boolean</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>НачислениеНеСоответствуетПозиции</name>
+        <title>
+          <key>ru</key>
+          <value>Начисление не соответствует позиции</value>
+        </title>
+        <id>51</id>
+        <valueType>
+          <types>Boolean</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>Показатель1НеСоответствуетПозиции</name>
+        <id>52</id>
+        <valueType>
+          <types>Boolean</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>Показатель2НеСоответствуетПозиции</name>
+        <id>53</id>
+        <valueType>
+          <types>Boolean</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>Показатель3НеСоответствуетПозиции</name>
+        <id>54</id>
+        <valueType>
+          <types>Boolean</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>Показатель4НеСоответствуетПозиции</name>
+        <id>55</id>
+        <valueType>
+          <types>Boolean</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>Показатель5НеСоответствуетПозиции</name>
+        <id>56</id>
+        <valueType>
+          <types>Boolean</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>Показатель6НеСоответствуетПозиции</name>
+        <id>57</id>
+        <valueType>
+          <types>Boolean</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>ФОТНеРедактируется</name>
+        <title>
+          <key>ru</key>
+          <value>ФОТНе редактируется</value>
+        </title>
+        <id>58</id>
+        <valueType>
+          <types>Boolean</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>ДоступенВыборОснования</name>
+        <title>
+          <key>ru</key>
+          <value>Доступен выбор основания</value>
+        </title>
+        <id>59</id>
+        <valueType>
+          <types>Boolean</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>ДатаОкончанияНачисления</name>
+        <title>
+          <key>ru</key>
+          <value>Дата окончания начисления</value>
+        </title>
+        <id>60</id>
+        <valueType>
+          <types>Date</types>
+          <dateQualifiers/>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>ИспользуетсяПоОкончании</name>
+        <title>
+          <key>ru</key>
+          <value>Используется по окончании</value>
+        </title>
+        <id>61</id>
+        <valueType>
+          <types>Boolean</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>ДопускаетсяНулевоеЗначение1</name>
+        <id>62</id>
+        <valueType>
+          <types>Boolean</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>ДопускаетсяНулевоеЗначение2</name>
+        <id>63</id>
+        <valueType>
+          <types>Boolean</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>ДопускаетсяНулевоеЗначение3</name>
+        <title>
+          <key>ru</key>
+          <value>Допускается нулевое значение3</value>
+        </title>
+        <id>64</id>
+        <valueType>
+          <types>Boolean</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>ДопускаетсяНулевоеЗначение4</name>
+        <id>65</id>
+        <valueType>
+          <types>Boolean</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>ДопускаетсяНулевоеЗначение5</name>
+        <id>66</id>
+        <valueType>
+          <types>Boolean</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>ДопускаетсяНулевоеЗначение6</name>
+        <title>
+          <key>ru</key>
+          <value>Допускается нулевое значение6</value>
+        </title>
+        <id>67</id>
+        <valueType>
+          <types>Boolean</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>ЗначениеПоОкончании1</name>
+        <title>
+          <key>ru</key>
+          <value>Значение по окончании1</value>
+        </title>
+        <id>68</id>
+        <valueType>
+          <types>DefinedType.ЗначениеПоказателяРасчетаЗарплаты</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>ЗначениеПоОкончании2</name>
+        <title>
+          <key>ru</key>
+          <value>Значение по окончании1</value>
+        </title>
+        <id>69</id>
+        <valueType>
+          <types>DefinedType.ЗначениеПоказателяРасчетаЗарплаты</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>ЗначениеПоОкончании3</name>
+        <title>
+          <key>ru</key>
+          <value>Значение по окончании1</value>
+        </title>
+        <id>70</id>
+        <valueType>
+          <types>DefinedType.ЗначениеПоказателяРасчетаЗарплаты</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>ЗначениеПоОкончании4</name>
+        <title>
+          <key>ru</key>
+          <value>Значение по окончании1</value>
+        </title>
+        <id>71</id>
+        <valueType>
+          <types>DefinedType.ЗначениеПоказателяРасчетаЗарплаты</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>ЗначениеПоОкончании5</name>
+        <title>
+          <key>ru</key>
+          <value>Значение по окончании1</value>
+        </title>
+        <id>72</id>
+        <valueType>
+          <types>DefinedType.ЗначениеПоказателяРасчетаЗарплаты</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>ЗначениеПоОкончании6</name>
+        <title>
+          <key>ru</key>
+          <value>Значение по окончании1</value>
+        </title>
+        <id>73</id>
+        <valueType>
+          <types>DefinedType.ЗначениеПоказателяРасчетаЗарплаты</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>БухучетНачисления</name>
+        <title>
+          <key>ru</key>
+          <value>Бухучет начисления</value>
+        </title>
+        <id>74</id>
+        <valueType/>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>КомандаРедактированияБухучетаНачисления</name>
+        <title>
+          <key>ru</key>
+          <value>Бухучет</value>
+        </title>
+        <id>75</id>
+        <valueType>
+          <types>String</types>
+          <stringQualifiers/>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>ТекущееЗначениеБухучетНачисления</name>
+        <title>
+          <key>ru</key>
+          <value>Текущее значение бухучет начисления</value>
+        </title>
+        <id>76</id>
+        <valueType/>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>КомментарийБухучет</name>
+        <title>
+          <key>ru</key>
+          <value>Комментарий</value>
+        </title>
+        <id>77</id>
+        <valueType>
+          <types>String</types>
+          <stringQualifiers/>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+    </additionalColumns>
+    <additionalColumns>
+      <tablePath xsi:type="form:DataPath">
+        <segments>Объект.КадровыйРезерв</segments>
+      </tablePath>
+      <columns>
+        <name>ОписаниеДействия</name>
+        <title>
+          <key>ru</key>
+          <value>Описание действия</value>
+        </title>
+        <id>1</id>
+        <valueType>
+          <types>String</types>
+          <stringQualifiers/>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>ОписаниеСтатуса</name>
+        <title>
+          <key>ru</key>
+          <value>Описание статуса</value>
+        </title>
+        <id>2</id>
+        <valueType>
+          <types>String</types>
+          <stringQualifiers/>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+    </additionalColumns>
+    <additionalColumns>
+      <tablePath xsi:type="form:DataPath">
+        <segments>Объект.Показатели</segments>
+      </tablePath>
+      <columns>
+        <name>ДействующийПоказатель</name>
+        <title>
+          <key>ru</key>
+          <value>Действующий показатель</value>
+        </title>
+        <id>1</id>
+        <valueType>
+          <types>Boolean</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>Комментарий</name>
+        <title>
+          <key>ru</key>
+          <value>Комментарий</value>
+        </title>
+        <id>2</id>
+        <valueType>
+          <types>String</types>
+          <stringQualifiers/>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>ТекущееЗначение</name>
+        <title>
+          <key>ru</key>
+          <value>Текущее значение</value>
+        </title>
+        <id>3</id>
+        <valueType>
+          <types>DefinedType.ЗначениеПоказателяРасчетаЗарплаты</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>ДатаОкончанияПоказателя</name>
+        <title>
+          <key>ru</key>
+          <value>Дата окончания показателя</value>
+        </title>
+        <id>4</id>
+        <valueType>
+          <types>Date</types>
+          <dateQualifiers>
+            <dateFractions>Date</dateFractions>
+          </dateQualifiers>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>ЗначениеПоОкончании</name>
+        <title>
+          <key>ru</key>
+          <value>Значение по окончании</value>
+        </title>
+        <id>5</id>
+        <valueType>
+          <types>DefinedType.ЗначениеПоказателяРасчетаЗарплаты</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+    </additionalColumns>
+    <additionalColumns>
+      <tablePath xsi:type="form:DataPath">
+        <segments>Объект.Льготы</segments>
+      </tablePath>
+      <columns>
+        <name>Значение1</name>
+        <title>
+          <key>ru</key>
+          <value>Значение1</value>
+        </title>
+        <id>1</id>
+        <valueType>
+          <types>DefinedType.ЗначениеПоказателяРасчетаЗарплаты</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>Значение2</name>
+        <title>
+          <key>ru</key>
+          <value>Значение2</value>
+        </title>
+        <id>2</id>
+        <valueType>
+          <types>DefinedType.ЗначениеПоказателяРасчетаЗарплаты</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>Значение3</name>
+        <title>
+          <key>ru</key>
+          <value>Значение3</value>
+        </title>
+        <id>3</id>
+        <valueType>
+          <types>DefinedType.ЗначениеПоказателяРасчетаЗарплаты</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>Значение4</name>
+        <title>
+          <key>ru</key>
+          <value>Значение4</value>
+        </title>
+        <id>4</id>
+        <valueType>
+          <types>DefinedType.ЗначениеПоказателяРасчетаЗарплаты</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>Значение5</name>
+        <title>
+          <key>ru</key>
+          <value>Значение5</value>
+        </title>
+        <id>5</id>
+        <valueType>
+          <types>DefinedType.ЗначениеПоказателяРасчетаЗарплаты</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>Значение6</name>
+        <title>
+          <key>ru</key>
+          <value>Значение6</value>
+        </title>
+        <id>6</id>
+        <valueType>
+          <types>DefinedType.ЗначениеПоказателяРасчетаЗарплаты</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>Показатель1</name>
+        <title>
+          <key>ru</key>
+          <value>Показатель1</value>
+        </title>
+        <id>7</id>
+        <valueType>
+          <types>CatalogRef.ПоказателиРасчетаЗарплаты</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>Показатель2</name>
+        <title>
+          <key>ru</key>
+          <value>Показатель2</value>
+        </title>
+        <id>8</id>
+        <valueType>
+          <types>CatalogRef.ПоказателиРасчетаЗарплаты</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>Показатель3</name>
+        <title>
+          <key>ru</key>
+          <value>Показатель3</value>
+        </title>
+        <id>9</id>
+        <valueType>
+          <types>CatalogRef.ПоказателиРасчетаЗарплаты</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>Показатель4</name>
+        <title>
+          <key>ru</key>
+          <value>Показатель4</value>
+        </title>
+        <id>10</id>
+        <valueType>
+          <types>CatalogRef.ПоказателиРасчетаЗарплаты</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>Показатель5</name>
+        <title>
+          <key>ru</key>
+          <value>Показатель5</value>
+        </title>
+        <id>11</id>
+        <valueType>
+          <types>CatalogRef.ПоказателиРасчетаЗарплаты</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>Показатель6</name>
+        <title>
+          <key>ru</key>
+          <value>Показатель6</value>
+        </title>
+        <id>12</id>
+        <valueType>
+          <types>CatalogRef.ПоказателиРасчетаЗарплаты</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>ПредставлениеПоказателя1</name>
+        <title>
+          <key>ru</key>
+          <value>Представление показателя1</value>
+        </title>
+        <id>13</id>
+        <valueType>
+          <types>String</types>
+          <stringQualifiers/>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>ПредставлениеПоказателя2</name>
+        <title>
+          <key>ru</key>
+          <value>Представление показателя2</value>
+        </title>
+        <id>14</id>
+        <valueType>
+          <types>String</types>
+          <stringQualifiers/>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>ПредставлениеПоказателя3</name>
+        <title>
+          <key>ru</key>
+          <value>Представление показателя3</value>
+        </title>
+        <id>15</id>
+        <valueType>
+          <types>String</types>
+          <stringQualifiers/>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>ПредставлениеПоказателя4</name>
+        <title>
+          <key>ru</key>
+          <value>Представление показателя4</value>
+        </title>
+        <id>16</id>
+        <valueType>
+          <types>String</types>
+          <stringQualifiers/>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>ПредставлениеПоказателя5</name>
+        <title>
+          <key>ru</key>
+          <value>Представление показателя5</value>
+        </title>
+        <id>17</id>
+        <valueType>
+          <types>String</types>
+          <stringQualifiers/>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>ПредставлениеПоказателя6</name>
+        <title>
+          <key>ru</key>
+          <value>Представление показателя6</value>
+        </title>
+        <id>18</id>
+        <valueType>
+          <types>String</types>
+          <stringQualifiers/>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>ТочностьПоказателя1</name>
+        <title>
+          <key>ru</key>
+          <value>Точность показателя1</value>
+        </title>
+        <id>19</id>
+        <valueType>
+          <types>String</types>
+          <stringQualifiers/>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>ТочностьПоказателя2</name>
+        <title>
+          <key>ru</key>
+          <value>Точность показателя2</value>
+        </title>
+        <id>20</id>
+        <valueType>
+          <types>String</types>
+          <stringQualifiers/>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>ТочностьПоказателя3</name>
+        <title>
+          <key>ru</key>
+          <value>Точность показателя3</value>
+        </title>
+        <id>21</id>
+        <valueType>
+          <types>String</types>
+          <stringQualifiers/>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>ТочностьПоказателя4</name>
+        <title>
+          <key>ru</key>
+          <value>Точность показателя4</value>
+        </title>
+        <id>22</id>
+        <valueType>
+          <types>String</types>
+          <stringQualifiers/>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>ТочностьПоказателя5</name>
+        <title>
+          <key>ru</key>
+          <value>Точность показателя5</value>
+        </title>
+        <id>23</id>
+        <valueType>
+          <types>String</types>
+          <stringQualifiers/>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>ТочностьПоказателя6</name>
+        <title>
+          <key>ru</key>
+          <value>Точность показателя6</value>
+        </title>
+        <id>24</id>
+        <valueType>
+          <types>String</types>
+          <stringQualifiers/>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>КомандаРасшифровки1</name>
+        <title>
+          <key>ru</key>
+          <value>Команда расшифровки1</value>
+        </title>
+        <id>25</id>
+        <valueType>
+          <types>String</types>
+          <stringQualifiers>
+            <length>20</length>
+          </stringQualifiers>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>КомандаРасшифровки2</name>
+        <title>
+          <key>ru</key>
+          <value>Команда расшифровки2</value>
+        </title>
+        <id>26</id>
+        <valueType>
+          <types>String</types>
+          <stringQualifiers>
+            <length>20</length>
+          </stringQualifiers>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>КомандаРасшифровки3</name>
+        <title>
+          <key>ru</key>
+          <value>Команда расшифровки3</value>
+        </title>
+        <id>27</id>
+        <valueType>
+          <types>String</types>
+          <stringQualifiers>
+            <length>20</length>
+          </stringQualifiers>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>КомандаРасшифровки4</name>
+        <title>
+          <key>ru</key>
+          <value>Команда расшифровки4</value>
+        </title>
+        <id>28</id>
+        <valueType>
+          <types>String</types>
+          <stringQualifiers>
+            <length>20</length>
+          </stringQualifiers>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>КомандаРасшифровки5</name>
+        <title>
+          <key>ru</key>
+          <value>Команда расшифровки5</value>
+        </title>
+        <id>29</id>
+        <valueType>
+          <types>String</types>
+          <stringQualifiers>
+            <length>20</length>
+          </stringQualifiers>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>КомандаРасшифровки6</name>
+        <title>
+          <key>ru</key>
+          <value>Команда расшифровки6</value>
+        </title>
+        <id>30</id>
+        <valueType>
+          <types>String</types>
+          <stringQualifiers>
+            <length>20</length>
+          </stringQualifiers>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>ПредставлениеПериодаДействия</name>
+        <title>
+          <key>ru</key>
+          <value>Представление периода действия</value>
+        </title>
+        <id>31</id>
+        <valueType>
+          <types>String</types>
+          <stringQualifiers/>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>ПустаяСтрокаЗаголовка</name>
+        <title>
+          <key>ru</key>
+          <value>Пустая строка заголовка</value>
+        </title>
+        <id>32</id>
+        <valueType>
+          <types>String</types>
+          <stringQualifiers/>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>ФиксированнаяСумма</name>
+        <title>
+          <key>ru</key>
+          <value>Фиксированная сумма</value>
+        </title>
+        <id>33</id>
+        <valueType>
+          <types>Boolean</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>ВидыСтажаПоказателей</name>
+        <title>
+          <key>ru</key>
+          <value>Виды стажа показателей</value>
+        </title>
+        <id>34</id>
+        <valueType/>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>ДействующийВидРасчета</name>
+        <title>
+          <key>ru</key>
+          <value>Действующий вид расчета</value>
+        </title>
+        <id>35</id>
+        <valueType>
+          <types>Boolean</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>Комментарий</name>
+        <title>
+          <key>ru</key>
+          <value>Комментарий</value>
+        </title>
+        <id>36</id>
+        <valueType>
+          <types>String</types>
+          <stringQualifiers/>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>ОписаниеСтажевыхПоказателей</name>
+        <title>
+          <key>ru</key>
+          <value>Описание стажевых показателей</value>
+        </title>
+        <id>37</id>
+        <valueType>
+          <types>String</types>
+          <stringQualifiers/>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>РазмерДоРедактирования</name>
+        <title>
+          <key>ru</key>
+          <value>Размер до редактирования</value>
+        </title>
+        <id>38</id>
+        <valueType>
+          <types>Number</types>
+          <numberQualifiers>
+            <precision>15</precision>
+            <scale>2</scale>
+          </numberQualifiers>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>ТекущееЗначение1</name>
+        <id>39</id>
+        <valueType>
+          <types>DefinedType.ЗначениеПоказателяРасчетаЗарплаты</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>ТекущееЗначение2</name>
+        <id>40</id>
+        <valueType>
+          <types>DefinedType.ЗначениеПоказателяРасчетаЗарплаты</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>ТекущееЗначение3</name>
+        <id>41</id>
+        <valueType>
+          <types>DefinedType.ЗначениеПоказателяРасчетаЗарплаты</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>ТекущееЗначение4</name>
+        <id>42</id>
+        <valueType>
+          <types>DefinedType.ЗначениеПоказателяРасчетаЗарплаты</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>ТекущееЗначение5</name>
+        <id>43</id>
+        <valueType>
+          <types>DefinedType.ЗначениеПоказателяРасчетаЗарплаты</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>ТекущееЗначение6</name>
+        <id>44</id>
+        <valueType>
+          <types>DefinedType.ЗначениеПоказателяРасчетаЗарплаты</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>ФОТНеРедактируется</name>
+        <title>
+          <key>ru</key>
+          <value>ФОТНе редактируется</value>
+        </title>
+        <id>45</id>
+        <valueType>
+          <types>Boolean</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>ЗначениеПоОкончании1</name>
+        <title>
+          <key>ru</key>
+          <value>Значение по окончании1</value>
+        </title>
+        <id>46</id>
+        <valueType>
+          <types>DefinedType.ЗначениеПоказателяРасчетаЗарплаты</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>ЗначениеПоОкончании2</name>
+        <title>
+          <key>ru</key>
+          <value>Значение по окончании1</value>
+        </title>
+        <id>47</id>
+        <valueType>
+          <types>DefinedType.ЗначениеПоказателяРасчетаЗарплаты</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>ЗначениеПоОкончании3</name>
+        <title>
+          <key>ru</key>
+          <value>Значение по окончании1</value>
+        </title>
+        <id>48</id>
+        <valueType>
+          <types>DefinedType.ЗначениеПоказателяРасчетаЗарплаты</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>ЗначениеПоОкончании4</name>
+        <title>
+          <key>ru</key>
+          <value>Значение по окончании1</value>
+        </title>
+        <id>49</id>
+        <valueType>
+          <types>DefinedType.ЗначениеПоказателяРасчетаЗарплаты</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>ЗначениеПоОкончании5</name>
+        <title>
+          <key>ru</key>
+          <value>Значение по окончании1</value>
+        </title>
+        <id>50</id>
+        <valueType>
+          <types>DefinedType.ЗначениеПоказателяРасчетаЗарплаты</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>ЗначениеПоОкончании6</name>
+        <title>
+          <key>ru</key>
+          <value>Значение по окончании1</value>
+        </title>
+        <id>51</id>
+        <valueType>
+          <types>DefinedType.ЗначениеПоказателяРасчетаЗарплаты</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>БухучетНачисления</name>
+        <title>
+          <key>ru</key>
+          <value>Бухучет начисления</value>
+        </title>
+        <id>52</id>
+        <valueType/>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>КомандаРедактированияБухучетаНачисления</name>
+        <title>
+          <key>ru</key>
+          <value>Бухучет</value>
+        </title>
+        <id>53</id>
+        <valueType>
+          <types>String</types>
+          <stringQualifiers/>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>ТекущееЗначениеБухучетНачисления</name>
+        <title>
+          <key>ru</key>
+          <value>Текущее значение бухучет начисления</value>
+        </title>
+        <id>54</id>
+        <valueType/>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>КомментарийБухучет</name>
+        <title>
+          <key>ru</key>
+          <value>Комментарий</value>
+        </title>
+        <id>55</id>
+        <valueType>
+          <types>String</types>
+          <stringQualifiers/>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+    </additionalColumns>
+  </attributes>
   <commandInterface>
     <navigationPanel/>
     <commandBar/>
   </commandInterface>
+  <extInfo xsi:type="form:DocumentFormExtInfo">
+    <repostOnWrite>true</repostOnWrite>
+  </extInfo>
 </form:Form>
