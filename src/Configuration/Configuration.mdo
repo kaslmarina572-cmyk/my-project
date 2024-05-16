@@ -51,6 +51,8 @@
   <styleItems>StyleItem.ТекстИнформационнойНадписи</styleItems>
   <commonPictures>CommonPicture.ПротоколСОшибкой</commonPictures>
   <commonPictures>CommonPicture.ОперацияВыполненаУспешно</commonPictures>
+  <commonPictures>CommonPicture.Скрепка</commonPictures>
+  <commonPictures>CommonPicture.КоллекцияСкрепка</commonPictures>
   <roles>Role.ургюу_ОсновнаяРоль</roles>
   <roles>Role.Ургюу_Категории</roles>
   <commonModules>CommonModule.РасчетЗарплатыРасширенныйКлиент</commonModules>
@@ -64,6 +66,8 @@
   <definedTypes>DefinedType.ЗначениеПоказателяРасчетаЗарплаты</definedTypes>
   <definedTypes>DefinedType.ОснованиеПодписи</definedTypes>
   <definedTypes>DefinedType.ЗаявлениеОВеденииТрудовойКнижки</definedTypes>
+  <definedTypes>DefinedType.ВладелецПрисоединенныхФайлов</definedTypes>
+  <definedTypes>DefinedType.ОснованиеНачисления</definedTypes>
   <catalogs>Catalog.ТрудовыеФункции</catalogs>
   <catalogs>Catalog.ПодразделенияОрганизаций</catalogs>
   <catalogs>Catalog.Должности</catalogs>
@@ -89,6 +93,7 @@
   <catalogs>Catalog.КлассификаторЗанятий</catalogs>
   <catalogs>Catalog.ТерриториальныеУсловияПФР</catalogs>
   <catalogs>Catalog.ФизическиеЛица</catalogs>
+  <catalogs>Catalog.Ургюу_ПричинаПеревода</catalogs>
   <documents>Document.ПриемНаРаботу</documents>
   <documents>Document.Увольнение</documents>
   <documents>Document.КадровыйПеревод</documents>
@@ -117,6 +122,7 @@
   <enums>Enum.СпособыОплатыПоДоговоруГПХ</enums>
   <enums>Enum.СпособыРасчетовСФизическимиЛицами</enums>
   <reports>Report.Доработка_СтатистикаПерсонала</reports>
+  <informationRegisters>InformationRegister.НаличиеФайлов</informationRegisters>
   <chartsOfCharacteristicTypes>ChartOfCharacteristicTypes.дкз_Константы</chartsOfCharacteristicTypes>
   <chartsOfCharacteristicTypes>ChartOfCharacteristicTypes.ДополнительныеРеквизитыИСведения</chartsOfCharacteristicTypes>
   <chartsOfCalculationTypes>ChartOfCalculationTypes.Начисления</chartsOfCalculationTypes>

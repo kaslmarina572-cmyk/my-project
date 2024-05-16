@@ -11,6 +11,7 @@
   <objectBelonging>Adopted</objectBelonging>
   <extension xsi:type="mdclassExtension:DocumentExtension">
     <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <objectModule>Extended</objectModule>
     <numberType>Extended</numberType>
     <numberLength>Extended</numberLength>
     <numberAllowedLength>Extended</numberAllowedLength>
@@ -186,8 +187,93 @@
     </extension>
     <type/>
   </attributes>
+  <attributes uuid="646a049b-12b1-4d30-95aa-0a619c597b0d">
+    <name>Ургую_Подразделения</name>
+    <synonym>
+      <key>ru</key>
+      <value>Ургую подразделения</value>
+    </synonym>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension"/>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>1000</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue">
+      <value></value>
+    </fillValue>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="4e5cee96-9b98-4981-886c-4f44c38d7aa7" extendedConfigurationObject="13943650-1fd1-4076-a483-c01c442e28dd">
+    <name>ДолжностьРуководителяКадровойСлужбы</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>CatalogRef.Должности</type>
+        </types>
+      </typeExtension>
+    </extension>
+    <type/>
+  </attributes>
+  <attributes uuid="5aa61bd3-ec46-4c24-9fd5-50240896ea62" extendedConfigurationObject="4a8a0846-3b53-45c1-a8f8-bac781c67aec">
+    <name>Руководитель</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>CatalogRef.ФизическиеЛица</type>
+        </types>
+      </typeExtension>
+    </extension>
+    <type/>
+  </attributes>
+  <attributes uuid="18876108-65ea-4820-bc3f-f1025fcd4d8a" extendedConfigurationObject="7bb31f89-9c50-4944-a2a8-b9b0d9088ad2">
+    <name>ДолжностьРуководителя</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>CatalogRef.Должности</type>
+        </types>
+      </typeExtension>
+    </extension>
+    <type/>
+  </attributes>
+  <attributes uuid="b7b09703-5d88-42af-bbf8-a1142574142f" extendedConfigurationObject="0b747fee-0a5c-46fe-8e07-dc1724d6a07f">
+    <name>РуководительКадровойСлужбы</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>CatalogRef.ФизическиеЛица</type>
+        </types>
+      </typeExtension>
+    </extension>
+    <type/>
+  </attributes>
   <forms uuid="6049aed6-c4dc-4524-b918-99afdbcc2a90" extendedConfigurationObject="54873b91-3f25-424b-b06d-2a5585baaf9b">
     <name>ФормаДокумента</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFormExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <form>Extended</form>
+    </extension>
+  </forms>
+  <forms uuid="06e5ad2e-5547-4fc8-ae53-6f0f706d8120" extendedConfigurationObject="ff8bd510-25b9-4762-b93c-38b8a0e94df4">
+    <name>ФормаСписка</name>
     <objectBelonging>Adopted</objectBelonging>
     <extension xsi:type="mdclassExtension:BasicFormExtension">
       <extendedConfigurationObject>Checked</extendedConfigurationObject>
