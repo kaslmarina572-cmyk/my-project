@@ -94,15 +94,15 @@
   <catalogs>Catalog.ТерриториальныеУсловияПФР</catalogs>
   <catalogs>Catalog.ФизическиеЛица</catalogs>
   <catalogs>Catalog.Ургюу_ПричинаПеревода</catalogs>
-  <documents>Document.ПриемНаРаботу</documents>
-  <documents>Document.Увольнение</documents>
-  <documents>Document.КадровыйПеревод</documents>
-  <documents>Document.Отпуск</documents>
-  <documents>Document.ПрогулНеявка</documents>
   <documents>Document.ДоговорРаботыУслуги</documents>
   <documents>Document.ИзменениеШтатногоРасписания</documents>
-  <documents>Document.УтверждениеТарифнойСетки</documents>
+  <documents>Document.КадровыйПеревод</documents>
+  <documents>Document.Отпуск</documents>
+  <documents>Document.ПриемНаРаботу</documents>
+  <documents>Document.ПрогулНеявка</documents>
   <documents>Document.СведенияОТрудовойДеятельностиРаботниковСЗВ_ТД</documents>
+  <documents>Document.Увольнение</documents>
+  <documents>Document.УтверждениеТарифнойСетки</documents>
   <enums>Enum.КомпенсацияУдержаниеОтпускаПриУвольнении</enums>
   <enums>Enum.ВидыСтажаПФР2014</enums>
   <enums>Enum.ВидыФормОтчетовОРасходахИЧисленностиРаботниковГосударственныхОрганов</enums>
