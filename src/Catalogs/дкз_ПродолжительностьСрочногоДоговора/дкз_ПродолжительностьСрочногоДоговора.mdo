@@ -10,7 +10,7 @@
   <name>дкз_ПродолжительностьСрочногоДоговора</name>
   <synonym>
     <key>ru</key>
-    <value>Дкз продолжительность срочного договора</value>
+    <value>Продолжительность срочного договора</value>
   </synonym>
   <useStandardCommands>true</useStandardCommands>
   <inputByString>Catalog.дкз_ПродолжительностьСрочногоДоговора.StandardAttribute.Description</inputByString>

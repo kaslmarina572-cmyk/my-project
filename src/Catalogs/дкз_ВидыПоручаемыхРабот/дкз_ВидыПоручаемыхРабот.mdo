@@ -10,7 +10,7 @@
   <name>дкз_ВидыПоручаемыхРабот</name>
   <synonym>
     <key>ru</key>
-    <value>Дкз виды поручаемых работ</value>
+    <value>Виды поручаемых работ</value>
   </synonym>
   <useStandardCommands>true</useStandardCommands>
   <inputByString>Catalog.дкз_ВидыПоручаемыхРабот.StandardAttribute.Description</inputByString>

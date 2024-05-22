@@ -8,7 +8,7 @@
   <name>дкз_ВидСрокаТрудовогоДоговора</name>
   <synonym>
     <key>ru</key>
-    <value>Дкз вид срока трудового договора</value>
+    <value>Вид срока трудового договора</value>
   </synonym>
   <quickChoice>true</quickChoice>
   <choiceMode>BothWays</choiceMode>

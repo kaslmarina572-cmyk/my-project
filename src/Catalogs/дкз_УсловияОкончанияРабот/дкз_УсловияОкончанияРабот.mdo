@@ -10,7 +10,7 @@
   <name>дкз_УсловияОкончанияРабот</name>
   <synonym>
     <key>ru</key>
-    <value>Дкз условия окончания работ</value>
+    <value>Условия окончания работ</value>
   </synonym>
   <useStandardCommands>true</useStandardCommands>
   <inputByString>Catalog.дкз_УсловияОкончанияРабот.StandardAttribute.Description</inputByString>

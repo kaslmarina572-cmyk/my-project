@@ -10,7 +10,7 @@
   <name>дкз_ВидыДополнительныхРабот</name>
   <synonym>
     <key>ru</key>
-    <value>Дкз виды дополнительных работ</value>
+    <value>Виды дополнительных работ</value>
   </synonym>
   <useStandardCommands>true</useStandardCommands>
   <inputByString>Catalog.дкз_ВидыДополнительныхРабот.StandardAttribute.Description</inputByString>

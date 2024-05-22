@@ -10,7 +10,7 @@
   <name>дкз_ПоручениеДополнительнойРаботыДС</name>
   <synonym>
     <key>ru</key>
-    <value>Поручение дополнительной работы ДС</value>
+    <value>Поручение дополнительной работы</value>
   </synonym>
   <useStandardCommands>true</useStandardCommands>
   <inputByString>Document.дкз_ПоручениеДополнительнойРаботыДС.StandardAttribute.Number</inputByString>
@@ -53,6 +53,36 @@
     <type>
       <types>String</types>
       <stringQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="2951711b-e534-4823-95f7-212b14f21cb7">
+    <name>Руководитель</name>
+    <synonym>
+      <key>ru</key>
+      <value>Руководитель</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ФизическиеЛица</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="9e5816be-0a87-465f-bffa-acd0d4935c9c">
+    <name>ДолжностьРуководителя</name>
+    <synonym>
+      <key>ru</key>
+      <value>Должность</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Должности</types>
     </type>
     <minValue xsi:type="core:UndefinedValue"/>
     <maxValue xsi:type="core:UndefinedValue"/>
