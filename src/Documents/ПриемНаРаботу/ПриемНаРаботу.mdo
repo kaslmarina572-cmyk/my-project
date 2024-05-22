@@ -19,7 +19,7 @@
   <numberLength>11</numberLength>
   <numberAllowedLength>Variable</numberAllowedLength>
   <attributes uuid="a911f73b-e6dc-4971-8cf9-90019d1f59d5">
-    <name>Ургюу_ЗамещаемыйСотрудник</name>
+    <name>ургюу_ЗамещаемыйСотрудник</name>
     <synonym>
       <key>ru</key>
       <value>Замещаемый сотрудник</value>

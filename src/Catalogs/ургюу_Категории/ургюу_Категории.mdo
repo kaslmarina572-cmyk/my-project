@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="4fc34549-d934-4b97-89c2-5ddfe49c15b3">
+  <producedTypes>
+    <objectType typeId="7d5eacff-1e0d-4c0b-962b-c4615f6f348b" valueTypeId="ddfc7ecb-57f5-4f23-8518-e2257269e2b7"/>
+    <refType typeId="1dc5a182-0c39-4015-927d-ed975fe062f0" valueTypeId="dbe6229e-7ed6-4871-86d4-ca74ee2efe90"/>
+    <selectionType typeId="d82f97fa-1fb3-4d24-9e1a-03b60fe63307" valueTypeId="e3c59148-a4af-44b2-88f8-160766c67962"/>
+    <listType typeId="a21521fd-b2ee-4870-bec8-7473b9edf4ce" valueTypeId="f5f5a0b0-61a9-4bbf-b094-fa01a24319a4"/>
+    <managerType typeId="04682f72-1a30-4c76-a3ee-ea87d5fc9285" valueTypeId="94e0760a-fcd7-488a-87e2-7d68bb432b12"/>
+  </producedTypes>
+  <name>ургюу_Категории</name>
+  <synonym>
+    <key>ru</key>
+    <value>Категории</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.ургюу_Категории.StandardAttribute.Description</inputByString>
+  <inputByString>Catalog.ургюу_Категории.StandardAttribute.Code</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>25</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+</mdclass:Catalog>

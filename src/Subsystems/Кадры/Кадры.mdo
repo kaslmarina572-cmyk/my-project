@@ -5,8 +5,8 @@
   <extension xsi:type="mdclassExtension:SubsystemExtension">
     <extendedConfigurationObject>Checked</extendedConfigurationObject>
   </extension>
-  <content>Document.дкз_ПоручениеДополнительнойРаботыДС</content>
-  <content>Catalog.дкз_ВидыДополнительныхРабот</content>
+  <content>Document.ургюу_ПоручениеДополнительнойРаботыДС</content>
+  <content>Catalog.ургюу_ВидыДополнительныхРабот</content>
   <content>e0254bd4-401f-472e-8181-b696ede16fe7</content>
-  <content>Enum.дкз_ВидСрокаТрудовогоДоговора</content>
+  <content>Enum.ургюу_ВидСрокаТрудовогоДоговора</content>
 </mdclass:Subsystem>

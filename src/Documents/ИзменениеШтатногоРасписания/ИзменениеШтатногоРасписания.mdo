@@ -20,7 +20,7 @@
   <numberLength>11</numberLength>
   <numberAllowedLength>Variable</numberAllowedLength>
   <attributes uuid="57015c90-eb1f-45ca-a16a-eabd200d4c74">
-    <name>Ургюу_НомерПриказа</name>
+    <name>ургюу_НомерПриказа</name>
     <synonym>
       <key>ru</key>
       <value>Номер приказа</value>
@@ -42,7 +42,7 @@
     <dataHistory>Use</dataHistory>
   </attributes>
   <attributes uuid="f942f49a-fbfa-4ee1-912f-78af0e2f5bff">
-    <name>Ургюу_ДатаПриказа</name>
+    <name>ургюу_ДатаПриказа</name>
     <synonym>
       <key>ru</key>
       <value>Дата приказа</value>
@@ -62,7 +62,7 @@
     <dataHistory>Use</dataHistory>
   </attributes>
   <attributes uuid="ab9a270b-2b13-4918-8e44-79c5e6543a0a">
-    <name>Ургюу_ПричинаПриказаДляПечати</name>
+    <name>ургюу_ПричинаПриказаДляПечати</name>
     <synonym>
       <key>ru</key>
       <value>Причина приказа для печати</value>
@@ -81,7 +81,7 @@
     <dataHistory>Use</dataHistory>
   </attributes>
   <attributes uuid="f7a69d90-3517-4a1b-8ab5-2252d608aa48">
-    <name>Ургюу_ОснованиеТекст</name>
+    <name>ургюу_ОснованиеТекст</name>
     <synonym>
       <key>ru</key>
       <value>Основание текст</value>

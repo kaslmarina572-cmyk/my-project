@@ -15,7 +15,7 @@
   </extension>
   <descriptionLength>100</descriptionLength>
   <attributes uuid="e1cf19a0-9bb8-4917-a0e2-17b24fd49da5">
-    <name>Ургюу_КоличествоСтавок</name>
+    <name>ургюу_КоличествоСтавок</name>
     <synonym>
       <key>ru</key>
       <value>Количество ставок</value>
@@ -35,7 +35,7 @@
     <dataHistory>Use</dataHistory>
   </attributes>
   <attributes uuid="6dd43cdd-d317-4388-85e9-401fbcb1e1b3">
-    <name>Ургюу_Инвалид</name>
+    <name>ургюу_Инвалид</name>
     <synonym>
       <key>ru</key>
       <value>Инвалид</value>

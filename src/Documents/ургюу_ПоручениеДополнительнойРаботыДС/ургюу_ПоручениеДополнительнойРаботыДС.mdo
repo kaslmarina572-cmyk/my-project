@@ -1,0 +1,373 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="3ea3ebc2-4ae7-4fe3-a9ff-0c5ec170e20c">
+  <producedTypes>
+    <objectType typeId="3cda0c49-05d6-449e-94ad-602203ca1ec3" valueTypeId="7cffac50-48ac-4fab-8047-8c93a1306bfc"/>
+    <refType typeId="58cc6ec6-dd77-4670-82ca-35ee7e7fc709" valueTypeId="cc3bdaa8-1220-4d24-bd87-9142695c7dcf"/>
+    <selectionType typeId="2b250493-fdf5-48b7-9f81-42c12cb8cf74" valueTypeId="eab8bf15-febd-4a1f-820e-b97cdf2b900b"/>
+    <listType typeId="743b6bab-2b05-49e0-98ba-48d35f26a6c8" valueTypeId="3a470aa8-fece-40ec-984c-b268ead91619"/>
+    <managerType typeId="045e43a9-4416-41e1-9bc4-a227f871ade1" valueTypeId="9428a880-cdbc-45d9-a821-e62916bfb993"/>
+  </producedTypes>
+  <name>ургюу_ПоручениеДополнительнойРаботыДС</name>
+  <synonym>
+    <key>ru</key>
+    <value>Поручение дополнительной работы</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Document.ургюу_ПоручениеДополнительнойРаботыДС.StandardAttribute.Number</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <numberType>String</numberType>
+  <numberLength>9</numberLength>
+  <numberAllowedLength>Variable</numberAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultObjectForm>Document.ургюу_ПоручениеДополнительнойРаботыДС.Form.ФормаДокумента</defaultObjectForm>
+  <defaultListForm>Document.ургюу_ПоручениеДополнительнойРаботыДС.Form.ФормаСписка</defaultListForm>
+  <defaultChoiceForm>Document.ургюу_ПоручениеДополнительнойРаботыДС.Form.ФормаВыбора</defaultChoiceForm>
+  <postInPrivilegedMode>true</postInPrivilegedMode>
+  <unpostInPrivilegedMode>true</unpostInPrivilegedMode>
+  <attributes uuid="0f716d89-aebc-4888-ba50-e6dc731b4109">
+    <name>Ответственный</name>
+    <synonym>
+      <key>ru</key>
+      <value>Ответственный</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Пользователи</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="b7595c4c-7837-4be5-87fc-116a7678dbe4">
+    <name>Комментарий</name>
+    <synonym>
+      <key>ru</key>
+      <value>Комментарий</value>
+    </synonym>
+    <comment>Любая дополнительная информация</comment>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="2951711b-e534-4823-95f7-212b14f21cb7">
+    <name>Руководитель</name>
+    <synonym>
+      <key>ru</key>
+      <value>Руководитель</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ФизическиеЛица</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="9e5816be-0a87-465f-bffa-acd0d4935c9c">
+    <name>ДолжностьРуководителя</name>
+    <synonym>
+      <key>ru</key>
+      <value>Должность</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Должности</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <forms uuid="0341f1f8-ade3-4fa4-a404-3e83e1c3456d">
+    <name>ФормаДокумента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма документа</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="fd5691ab-3538-4ea2-94fe-e76038ad973c">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="1b2fdb23-2d6c-41aa-b8a0-9833b63c5421">
+    <name>ФормаВыбора</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма выбора</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <tabularSections uuid="74e7f7d3-cac7-480f-b44c-a54f5a71b97e">
+    <producedTypes>
+      <objectType typeId="0e1262bb-5561-4262-91af-205b6f711cb9" valueTypeId="c5521bec-4594-4558-985a-fc864aac7052"/>
+      <rowType typeId="b7438935-dfb0-4535-88f3-1d9a3eab4899" valueTypeId="710f0341-49d9-4238-8951-06dbaaaa39fa"/>
+    </producedTypes>
+    <name>Сотрудники</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сотрудники</value>
+    </synonym>
+    <attributes uuid="75ea6826-2b2b-48df-94b2-45345753e35d">
+      <name>Должность</name>
+      <synonym>
+        <key>ru</key>
+        <value>Должность по штатному расписанию по дополнительной работе</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.Должности</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="f2089a39-d4c3-42e1-9fa9-4c18a56810d7">
+      <name>Подразделение</name>
+      <synonym>
+        <key>ru</key>
+        <value>Подразделение по дополнительной работе</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.ПодразделенияОрганизаций</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="fbeaaff3-d0f0-4022-a034-6261b83d2259">
+      <name>ВидДополнительнойРаботы</name>
+      <synonym>
+        <key>ru</key>
+        <value>Вид дополнительной работы</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.ургюу_ВидыДополнительныхРабот</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="12c8fe1d-5a9f-4758-81d1-4c1250127b45">
+      <name>Сотрудник</name>
+      <synonym>
+        <key>ru</key>
+        <value>Сотрудник</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.Сотрудники</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="16a9038e-c6fb-4a0f-acda-635a11be2788">
+      <name>ВидПоручаемойРаботы</name>
+      <synonym>
+        <key>ru</key>
+        <value>Вид поручаемой работы</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.ургюу_ВидыПоручаемыхРабот</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="b18ad6cb-91af-4826-929b-f89e0ddc0aa4">
+      <name>КоличествоСтавок</name>
+      <synonym>
+        <key>ru</key>
+        <value>Количество ставок</value>
+      </synonym>
+      <type>
+        <types>Number</types>
+        <numberQualifiers>
+          <precision>10</precision>
+          <scale>2</scale>
+          <nonNegative>true</nonNegative>
+        </numberQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="76485e56-b89e-4a6f-a708-ab6234e0fdf1">
+      <name>ОбстоятельстваПорученияРаботы</name>
+      <synonym>
+        <key>ru</key>
+        <value>Обстоятельства поручения работы</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.ОснованияЗаключенияСрочныхТрудовыхДоговоров</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="332fc6c0-040a-4758-a561-f39a2b725ef0">
+      <name>УсловиеОкончания</name>
+      <synonym>
+        <key>ru</key>
+        <value>Условие окончания</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.ургюу_УсловияОкончанияРабот</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="5eeee980-67e4-46b7-8867-86118537f42d">
+      <name>ПродолжительностьПоручения</name>
+      <synonym>
+        <key>ru</key>
+        <value>Продолжительность поручения</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.ургюу_ПродолжительностьСрочногоДоговора</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="106e85e1-834f-4f3b-a3d2-4234a6a7270c">
+      <name>ЗамещениеСотрудника</name>
+      <synonym>
+        <key>ru</key>
+        <value>Замещение сотрудника</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.Сотрудники</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="18a26b00-d99f-42eb-a058-68eb361028b6">
+      <name>ДатаНачала</name>
+      <synonym>
+        <key>ru</key>
+        <value>Дата начала</value>
+      </synonym>
+      <type>
+        <types>Date</types>
+        <dateQualifiers>
+          <dateFractions>Date</dateFractions>
+        </dateQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="0a094d6e-b58d-4aac-bd69-31f0c3e01738">
+      <name>ДатаОкончания</name>
+      <synonym>
+        <key>ru</key>
+        <value>Дата окончания</value>
+      </synonym>
+      <type>
+        <types>Date</types>
+        <dateQualifiers>
+          <dateFractions>Date</dateFractions>
+        </dateQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="d8acb13b-b90c-49de-a385-eae9a7a405ef">
+      <name>ВидСрокаРаботы</name>
+      <synonym>
+        <key>ru</key>
+        <value>Вид срока работы</value>
+      </synonym>
+      <type>
+        <types>EnumRef.ургюу_ВидСрокаТрудовогоДоговора</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="8c8ebf12-59df-4377-870b-0f9c21ae2218">
+      <name>Основание</name>
+      <synonym>
+        <key>ru</key>
+        <value>Основание</value>
+      </synonym>
+      <type>
+        <types>String</types>
+        <stringQualifiers>
+          <length>500</length>
+        </stringQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="44bd67e0-ea29-41c1-808d-b67690d1f19c">
+      <name>ВидРасчета</name>
+      <synonym>
+        <key>ru</key>
+        <value>Вид расчета</value>
+      </synonym>
+      <type>
+        <types>ChartOfCalculationTypesRef.Начисления</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="c680deec-cf7c-4d95-84fe-eec139d7149d">
+      <name>Сумма</name>
+      <synonym>
+        <key>ru</key>
+        <value>Сумма</value>
+      </synonym>
+      <type>
+        <types>Number</types>
+        <numberQualifiers>
+          <precision>15</precision>
+          <scale>2</scale>
+        </numberQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+  </tabularSections>
+</mdclass:Document>

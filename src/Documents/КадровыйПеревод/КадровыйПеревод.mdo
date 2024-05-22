@@ -21,14 +21,14 @@
   <numberLength>11</numberLength>
   <numberAllowedLength>Variable</numberAllowedLength>
   <attributes uuid="631951b3-36f8-4a2e-9a61-8aeab20979c6">
-    <name>Ургюу_ПричинаПеревода</name>
+    <name>ургюу_ПричинаПеревода</name>
     <synonym>
       <key>ru</key>
       <value>Причина перевода</value>
     </synonym>
     <extension xsi:type="mdclassExtension:BasicFeatureExtension"/>
     <type>
-      <types>CatalogRef.Ургюу_ПричинаПеревода</types>
+      <types>CatalogRef.ургюу_ПричинаПеревода</types>
     </type>
     <minValue xsi:type="core:UndefinedValue"/>
     <maxValue xsi:type="core:UndefinedValue"/>
@@ -1172,7 +1172,7 @@
       <type/>
     </attributes>
     <attributes uuid="69617067-9217-4e64-8f2b-643c5831a7d6">
-      <name>Ургюу_ДатаОкончания</name>
+      <name>ургюу_ДатаОкончания</name>
       <synonym>
         <key>ru</key>
         <value>Дата окончания</value>

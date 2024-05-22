@@ -2881,7 +2881,7 @@
         <common>true</common>
       </userVisible>
       <dataPath xsi:type="form:DataPath">
-        <segments>Объект.Ургюу_НомерПриказа</segments>
+        <segments>Объект.ургюу_НомерПриказа</segments>
       </dataPath>
       <extendedTooltip>
         <name>Ургюу_НомерПриказаРасширеннаяПодсказка</name>
@@ -2936,7 +2936,7 @@
         <common>true</common>
       </userVisible>
       <dataPath xsi:type="form:DataPath">
-        <segments>Объект.Ургюу_ДатаПриказа</segments>
+        <segments>Объект.ургюу_ДатаПриказа</segments>
       </dataPath>
       <extendedTooltip>
         <name>Ургюу_ДатаПриказаРасширеннаяПодсказка</name>
@@ -3033,7 +3033,7 @@
         <common>true</common>
       </userVisible>
       <dataPath xsi:type="form:DataPath">
-        <segments>Объект.Ургюу_ПричинаПриказаДляПечати</segments>
+        <segments>Объект.ургюу_ПричинаПриказаДляПечати</segments>
       </dataPath>
       <extendedTooltip>
         <name>Ургюу_ПричинаПриказаДляПечатиРасширеннаяПодсказка</name>
@@ -3088,7 +3088,7 @@
         <common>true</common>
       </userVisible>
       <dataPath xsi:type="form:DataPath">
-        <segments>Объект.Ургюу_ОснованиеТекст</segments>
+        <segments>Объект.ургюу_ОснованиеТекст</segments>
       </dataPath>
       <extendedTooltip>
         <name>Ургюу_ОснованиеТекстРасширеннаяПодсказка</name>
