@@ -297,7 +297,7 @@
             <common>true</common>
           </userVisible>
           <dataPath xsi:type="form:DataPath">
-            <segments>Объект.Ургюу_ДатаНачалаОказанияУслуг</segments>
+            <segments>Объект.ургюу_ДатаНачалаОказанияУслуг</segments>
           </dataPath>
           <extendedTooltip>
             <name>Ургюу_ДатаНачалаОказанияУслугРасширеннаяПодсказка</name>
@@ -348,7 +348,7 @@
             <common>true</common>
           </userVisible>
           <dataPath xsi:type="form:DataPath">
-            <segments>Объект.Ургюу_ДатаОкончанияОказанияУслуг</segments>
+            <segments>Объект.ургюу_ДатаОкончанияОказанияУслуг</segments>
           </dataPath>
           <extendedTooltip>
             <name>Ургюу_ДатаОкончанияОказанияУслугРасширеннаяПодсказка</name>

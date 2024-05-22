@@ -19,7 +19,7 @@
   <numberLength>11</numberLength>
   <numberAllowedLength>Variable</numberAllowedLength>
   <attributes uuid="ce967186-5afc-4ac1-a8f3-24f495258143">
-    <name>Ургюу_ДатаНачалаОказанияУслуг</name>
+    <name>ургюу_ДатаНачалаОказанияУслуг</name>
     <synonym>
       <key>ru</key>
       <value>Дата начала оказания услуг</value>
@@ -38,7 +38,7 @@
     <dataHistory>Use</dataHistory>
   </attributes>
   <attributes uuid="7cec291c-3e2f-4e53-9851-41df3f5a41a5">
-    <name>Ургюу_ДатаОкончанияОказанияУслуг</name>
+    <name>ургюу_ДатаОкончанияОказанияУслуг</name>
     <synonym>
       <key>ru</key>
       <value>Дата окончания оказания услуг</value>

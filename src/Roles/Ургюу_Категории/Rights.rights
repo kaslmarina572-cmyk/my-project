@@ -51,7 +51,7 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.Ургюу_Категории</name>
+		<name>Catalog.ургюу_Категории</name>
 		<right>
 			<name>Read</name>
 			<value>true</value>

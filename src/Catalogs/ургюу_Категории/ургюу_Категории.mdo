@@ -7,14 +7,14 @@
     <listType typeId="a21521fd-b2ee-4870-bec8-7473b9edf4ce" valueTypeId="f5f5a0b0-61a9-4bbf-b094-fa01a24319a4"/>
     <managerType typeId="04682f72-1a30-4c76-a3ee-ea87d5fc9285" valueTypeId="94e0760a-fcd7-488a-87e2-7d68bb432b12"/>
   </producedTypes>
-  <name>Ургюу_Категории</name>
+  <name>ургюу_Категории</name>
   <synonym>
     <key>ru</key>
     <value>Категории</value>
   </synonym>
   <useStandardCommands>true</useStandardCommands>
-  <inputByString>Catalog.Ургюу_Категории.StandardAttribute.Description</inputByString>
-  <inputByString>Catalog.Ургюу_Категории.StandardAttribute.Code</inputByString>
+  <inputByString>Catalog.ургюу_Категории.StandardAttribute.Description</inputByString>
+  <inputByString>Catalog.ургюу_Категории.StandardAttribute.Code</inputByString>
   <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
   <createOnInput>Use</createOnInput>
   <dataLockControlMode>Managed</dataLockControlMode>

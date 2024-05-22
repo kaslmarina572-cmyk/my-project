@@ -6615,7 +6615,7 @@
                 <common>true</common>
               </userVisible>
               <dataPath xsi:type="form:DataPath">
-                <segments>Объект.Начисления.Ургюу_ДатаОкончания</segments>
+                <segments>Объект.Начисления.ургюу_ДатаОкончания</segments>
               </dataPath>
               <extendedTooltip>
                 <name>НачисленияУргюу_ДатаОкончанияРасширеннаяПодсказка</name>
@@ -12161,7 +12161,7 @@
               <common>true</common>
             </userVisible>
             <dataPath xsi:type="form:DataPath">
-              <segments>Объект.Ургюу_ПричинаПеревода</segments>
+              <segments>Объект.ургюу_ПричинаПеревода</segments>
             </dataPath>
             <extendedTooltip>
               <name>Ургюу_ПричинаПереводаРасширеннаяПодсказка</name>

@@ -64,7 +64,7 @@
         <common>true</common>
       </userVisible>
       <dataPath xsi:type="form:DataPath">
-        <segments>Объект.Ургюу_КоличествоСтавок</segments>
+        <segments>Объект.ургюу_КоличествоСтавок</segments>
       </dataPath>
       <extendedTooltip>
         <name>КоличествоСтавокРасширеннаяПодсказка</name>
@@ -115,7 +115,7 @@
         <common>true</common>
       </userVisible>
       <dataPath xsi:type="form:DataPath">
-        <segments>Объект.Ургюу_Инвалид</segments>
+        <segments>Объект.ургюу_Инвалид</segments>
       </dataPath>
       <extendedTooltip>
         <name>ИнвалидРасширеннаяПодсказка</name>

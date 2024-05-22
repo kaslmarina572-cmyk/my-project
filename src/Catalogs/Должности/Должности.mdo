@@ -23,7 +23,7 @@
     </synonym>
     <extension xsi:type="mdclassExtension:BasicFeatureExtension"/>
     <type>
-      <types>CatalogRef.Ургюу_Категории</types>
+      <types>CatalogRef.ургюу_Категории</types>
     </type>
     <minValue xsi:type="core:UndefinedValue"/>
     <maxValue xsi:type="core:UndefinedValue"/>
@@ -546,7 +546,7 @@
     <type/>
   </attributes>
   <attributes uuid="d5999045-4449-407b-b865-e95822065c64">
-    <name>Ургюу_КодОКВЭД</name>
+    <name>ургюу_КодОКВЭД</name>
     <synonym>
       <key>ru</key>
       <value>ОКВЭД</value>

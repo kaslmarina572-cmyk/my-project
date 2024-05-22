@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="2786b4cc-d7fb-4f33-9078-049e2d1b6a86" extendedConfigurationObject="d0a7b4ae-40c8-4914-92d5-ed292607ea67">
+  <producedTypes>
+    <objectType typeId="3ca64ad5-6eae-4601-ba99-9931ab588478" valueTypeId="6c99e87c-3852-4442-bbc7-accd84ce6c32"/>
+    <refType typeId="0174eda2-ac6e-46ee-b611-a91d122fe494" valueTypeId="5cfed38b-0865-4b4f-96c7-8cea00c5e548"/>
+    <selectionType typeId="177112a4-037f-40a4-8fba-bc9ad0de9615" valueTypeId="56b5a16f-65a2-460c-90af-75a893791898"/>
+    <listType typeId="55da48d4-837a-442b-886e-022bef85954c" valueTypeId="6472de0d-deaa-4b42-af79-19e62d2bb862"/>
+    <managerType typeId="ebc7655e-0f71-4955-90b1-ea2b85e6ca33" valueTypeId="273ad2cc-9dd8-419a-bc11-44a72449901d"/>
+  </producedTypes>
+  <name>ОснованияЗаключенияСрочныхТрудовыхДоговоров</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:CatalogExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <managerModule>Extended</managerModule>
+  </extension>
+  <attributes uuid="e73efeb1-0b70-4f25-a7f4-69dffd3b9815" extendedConfigurationObject="6ec0ee0c-2d79-4a4b-b7c7-8224105c97ef">
+    <name>ТекстОснования</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>String</type>
+        </types>
+        <stringQualifiers>
+          <length>370</length>
+        </stringQualifiers>
+      </typeExtension>
+    </extension>
+    <type/>
+  </attributes>
+</mdclass:Catalog>

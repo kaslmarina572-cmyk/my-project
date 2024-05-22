@@ -8,14 +8,14 @@
     <managerType typeId="9a99487e-7de7-47de-acad-6036abe28cff" valueTypeId="7e9dbc4b-d9b6-49b4-a768-919e9a8208ef"/>
     <containerType typeId="3147d024-8681-4cbe-801e-ccd6079f1b45" valueTypeId="4cbef61b-5495-4ae7-b546-7e0622d7823d"/>
   </producedTypes>
-  <name>дкз_Константы</name>
+  <name>ургюу_Константы</name>
   <synonym>
     <key>ru</key>
     <value>Константы</value>
   </synonym>
   <useStandardCommands>true</useStandardCommands>
-  <inputByString>ChartOfCharacteristicTypes.дкз_Константы.StandardAttribute.Description</inputByString>
-  <inputByString>ChartOfCharacteristicTypes.дкз_Константы.StandardAttribute.Code</inputByString>
+  <inputByString>ChartOfCharacteristicTypes.ургюу_Константы.StandardAttribute.Description</inputByString>
+  <inputByString>ChartOfCharacteristicTypes.ургюу_Константы.StandardAttribute.Code</inputByString>
   <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
   <standardAttributes>
     <dataHistory>Use</dataHistory>
@@ -94,9 +94,9 @@
   <createOnInput>DontUse</createOnInput>
   <dataLockControlMode>Managed</dataLockControlMode>
   <fullTextSearch>Use</fullTextSearch>
-  <characteristicExtValues>Catalog.дкз_Константы</characteristicExtValues>
+  <characteristicExtValues>Catalog.ургюу_Константы</characteristicExtValues>
   <type>
-    <types>CatalogRef.дкз_Константы</types>
+    <types>CatalogRef.ургюу_Константы</types>
   </type>
   <foldersOnTop>true</foldersOnTop>
   <codeLength>9</codeLength>
@@ -111,7 +111,7 @@
       <description>Больничный</description>
       <code>000000002</code>
       <type>
-        <types>CatalogRef.дкз_Константы</types>
+        <types>CatalogRef.ургюу_Константы</types>
       </type>
     </items>
     <items id="81516a51-f886-4987-af05-0005a941155c">
@@ -119,7 +119,7 @@
       <description>Бюджет</description>
       <code>000000003</code>
       <type>
-        <types>CatalogRef.дкз_Константы</types>
+        <types>CatalogRef.ургюу_Константы</types>
       </type>
     </items>
     <items id="f61da656-bf3f-4f1e-a6b3-4533cdc0b621">
@@ -127,7 +127,7 @@
       <description>Внебюджет</description>
       <code>000000004</code>
       <type>
-        <types>CatalogRef.дкз_Константы</types>
+        <types>CatalogRef.ургюу_Константы</types>
       </type>
     </items>
     <items id="14a670bb-4888-41e1-819f-9d6035c468b7">
@@ -135,7 +135,7 @@
       <description>Начисление оклад</description>
       <code>000000007</code>
       <type>
-        <types>CatalogRef.дкз_Константы</types>
+        <types>CatalogRef.ургюу_Константы</types>
       </type>
     </items>
     <items id="5acd1f38-b091-44ab-ab79-bc741296ad6b">
@@ -143,7 +143,7 @@
       <description>Начисление районка</description>
       <code>000000008</code>
       <type>
-        <types>CatalogRef.дкз_Константы</types>
+        <types>CatalogRef.ургюу_Константы</types>
       </type>
     </items>
     <items id="5489be8e-dd79-4618-a79f-42e43715ae2a">
@@ -151,7 +151,7 @@
       <description>Оклад</description>
       <code>000000009</code>
       <type>
-        <types>CatalogRef.дкз_Константы</types>
+        <types>CatalogRef.ургюу_Константы</types>
       </type>
     </items>
     <items id="36f94beb-bd2a-4a3c-b239-f55127e3ec52">
@@ -159,7 +159,7 @@
       <description>Отпуск основной</description>
       <code>000000001</code>
       <type>
-        <types>CatalogRef.дкз_Константы</types>
+        <types>CatalogRef.ургюу_Константы</types>
       </type>
     </items>
     <items id="88b35c4e-f98c-45fc-9d96-be29772e8832">
@@ -167,7 +167,7 @@
       <description>Показатель оклад</description>
       <code>000000005</code>
       <type>
-        <types>CatalogRef.дкз_Константы</types>
+        <types>CatalogRef.ургюу_Константы</types>
       </type>
     </items>
     <items id="12339684-ead9-41e4-8c87-817df1fc930b">
@@ -175,7 +175,7 @@
       <description>Показатель районка</description>
       <code>000000006</code>
       <type>
-        <types>CatalogRef.дкз_Константы</types>
+        <types>CatalogRef.ургюу_Константы</types>
       </type>
     </items>
     <items id="b890e980-0c29-4bc4-9b15-47a1a384b453">
@@ -183,7 +183,7 @@
       <description>Районка</description>
       <code>000000010</code>
       <type>
-        <types>CatalogRef.дкз_Константы</types>
+        <types>CatalogRef.ургюу_Константы</types>
       </type>
     </items>
   </predefined>
@@ -196,7 +196,7 @@
       <value>Значение</value>
     </synonym>
     <type>
-      <types>CatalogRef.дкз_Константы</types>
+      <types>CatalogRef.ургюу_Константы</types>
     </type>
     <minValue xsi:type="core:UndefinedValue"/>
     <maxValue xsi:type="core:UndefinedValue"/>

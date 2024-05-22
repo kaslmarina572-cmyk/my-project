@@ -1,20 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="51974142-e827-4f4b-ab5a-5e4821a674b1">
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="69ae93a5-5ce9-41c2-844e-a65d5030d24d">
   <producedTypes>
-    <objectType typeId="31638a0b-586b-44b0-8b13-a517a5d48d03" valueTypeId="e46fa012-c3c6-4330-b969-3d20f2a10490"/>
-    <refType typeId="e05f8619-958b-414b-8347-6e65deba2645" valueTypeId="8746af72-5a44-486a-bc00-aeadbc76171f"/>
-    <selectionType typeId="8ff52abc-7c7d-430a-b58b-495308010860" valueTypeId="2f11425c-61e1-4a30-9947-cded084cb2c5"/>
-    <listType typeId="d5f54c6b-8d01-4111-8d35-5ac3fa762d84" valueTypeId="b992ae71-cfb3-4d31-a1c5-72e7d061283d"/>
-    <managerType typeId="67907d34-1a86-4b38-887e-6c2618484048" valueTypeId="a38664ab-6745-46a5-b81c-8123f24e0ab7"/>
+    <objectType typeId="409bab66-8284-49a9-95f7-3fa98ddb53f2" valueTypeId="41dda39e-f139-49d0-8157-05cb6b993118"/>
+    <refType typeId="eaee5d81-644a-4068-863f-291d64054b1a" valueTypeId="7f5f05ed-0cb4-46a4-b6a9-9998bc4bbaec"/>
+    <selectionType typeId="71c10492-b0c1-48d9-91c6-294822037112" valueTypeId="ebb596b2-d9db-49b1-9d34-892c0ec10c78"/>
+    <listType typeId="10f05579-7f55-4ddf-9858-86fd85797705" valueTypeId="ca7af773-6fe0-4f38-ad93-8c8367d57267"/>
+    <managerType typeId="6b72ecec-dd1c-4904-8de0-fddc18b1c096" valueTypeId="96e14f8f-7378-4f83-98a0-4857aba92268"/>
   </producedTypes>
-  <name>дкз_Константы</name>
+  <name>ургюу_УсловияОкончанияРабот</name>
   <synonym>
     <key>ru</key>
-    <value>Константы</value>
+    <value>Условия окончания работ</value>
   </synonym>
   <useStandardCommands>true</useStandardCommands>
-  <inputByString>Catalog.дкз_Константы.StandardAttribute.Description</inputByString>
-  <inputByString>Catalog.дкз_Константы.StandardAttribute.Code</inputByString>
+  <inputByString>Catalog.ургюу_УсловияОкончанияРабот.StandardAttribute.Description</inputByString>
+  <inputByString>Catalog.ургюу_УсловияОкончанияРабот.StandardAttribute.Code</inputByString>
   <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
   <standardAttributes>
     <dataHistory>Use</dataHistory>
@@ -97,7 +97,6 @@
   <fullTextSearch>Use</fullTextSearch>
   <levelCount>2</levelCount>
   <foldersOnTop>true</foldersOnTop>
-  <owners>ChartOfCharacteristicTypes.дкз_Константы</owners>
   <codeLength>9</codeLength>
   <descriptionLength>150</descriptionLength>
   <codeType>String</codeType>
@@ -107,26 +106,4 @@
   <defaultPresentation>AsDescription</defaultPresentation>
   <editType>InDialog</editType>
   <choiceMode>BothWays</choiceMode>
-  <attributes uuid="c17bbc7e-0eb8-44c4-aadc-b38949574f03">
-    <name>Значение</name>
-    <synonym>
-      <key>ru</key>
-      <value>Значение</value>
-    </synonym>
-    <type>
-      <types>CatalogRef.Сотрудники</types>
-      <types>CatalogRef.ПоказателиРасчетаЗарплаты</types>
-      <types>CatalogRef.СтатьиФинансированияЗарплата</types>
-      <types>ChartOfCalculationTypesRef.Начисления</types>
-      <types>String</types>
-      <stringQualifiers>
-        <length>50</length>
-      </stringQualifiers>
-    </type>
-    <minValue xsi:type="core:UndefinedValue"/>
-    <maxValue xsi:type="core:UndefinedValue"/>
-    <fillValue xsi:type="core:UndefinedValue"/>
-    <fullTextSearch>Use</fullTextSearch>
-    <dataHistory>Use</dataHistory>
-  </attributes>
 </mdclass:Catalog>

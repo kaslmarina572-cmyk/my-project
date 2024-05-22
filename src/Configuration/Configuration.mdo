@@ -40,6 +40,7 @@
     </extension>
     <languageCode>ru</languageCode>
   </languages>
+  <subsystems>Subsystem.Кадры</subsystems>
   <styleItems>StyleItem.ПоясняющийТекст</styleItems>
   <styleItems>StyleItem.ОбъединенныеЭлементыФормыФон</styleItems>
   <styleItems>StyleItem.ФонУправляющегоПоля</styleItems>
@@ -54,13 +55,13 @@
   <commonPictures>CommonPicture.Скрепка</commonPictures>
   <commonPictures>CommonPicture.КоллекцияСкрепка</commonPictures>
   <roles>Role.ургюу_ОсновнаяРоль</roles>
-  <roles>Role.Ургюу_Категории</roles>
+  <roles>Role.ургюу_Категории</roles>
   <commonModules>CommonModule.РасчетЗарплатыРасширенныйКлиент</commonModules>
   <commonModules>CommonModule.ЭлектронныеТрудовыеКнижки</commonModules>
   <commonModules>CommonModule.ЭлектронныеТрудовыеКнижкиБазовый</commonModules>
   <commonModules>CommonModule.УчетПособийСоциальногоСтрахования</commonModules>
   <commonModules>CommonModule.СтатистикаПерсоналаРасширенный</commonModules>
-  <commonModules>CommonModule.дкз_КонстантыПовтИсп</commonModules>
+  <commonModules>CommonModule.ургюу_КонстантыПовтИсп</commonModules>
   <commonModules>CommonModule.КадровыйУчет</commonModules>
   <commonModules>CommonModule.ургюу_Печать</commonModules>
   <definedTypes>DefinedType.ЗначениеПоказателяРасчетаЗарплаты</definedTypes>
@@ -72,10 +73,10 @@
   <catalogs>Catalog.ПодразделенияОрганизаций</catalogs>
   <catalogs>Catalog.Должности</catalogs>
   <catalogs>Catalog.Сотрудники</catalogs>
-  <catalogs>Catalog.дкз_Константы</catalogs>
+  <catalogs>Catalog.ургюу_Константы</catalogs>
   <catalogs>Catalog.СтатьиФинансированияЗарплата</catalogs>
   <catalogs>Catalog.ПоказателиРасчетаЗарплаты</catalogs>
-  <catalogs>Catalog.Ургюу_Категории</catalogs>
+  <catalogs>Catalog.ургюу_Категории</catalogs>
   <catalogs>Catalog.КлассификаторСпециальностейПоОбразованию</catalogs>
   <catalogs>Catalog.ОсобыеУсловияТрудаПФР</catalogs>
   <catalogs>Catalog.ОснованияДосрочногоНазначенияПенсии</catalogs>
@@ -93,7 +94,12 @@
   <catalogs>Catalog.КлассификаторЗанятий</catalogs>
   <catalogs>Catalog.ТерриториальныеУсловияПФР</catalogs>
   <catalogs>Catalog.ФизическиеЛица</catalogs>
-  <catalogs>Catalog.Ургюу_ПричинаПеревода</catalogs>
+  <catalogs>Catalog.ургюу_ПричинаПеревода</catalogs>
+  <catalogs>Catalog.ургюу_ВидыДополнительныхРабот</catalogs>
+  <catalogs>Catalog.ургюу_ВидыПоручаемыхРабот</catalogs>
+  <catalogs>Catalog.ургюу_УсловияОкончанияРабот</catalogs>
+  <catalogs>Catalog.ургюу_ПродолжительностьСрочногоДоговора</catalogs>
+  <catalogs>Catalog.ОснованияЗаключенияСрочныхТрудовыхДоговоров</catalogs>
   <documents>Document.ДоговорРаботыУслуги</documents>
   <documents>Document.ИзменениеШтатногоРасписания</documents>
   <documents>Document.КадровыйПеревод</documents>
@@ -103,6 +109,7 @@
   <documents>Document.СведенияОТрудовойДеятельностиРаботниковСЗВ_ТД</documents>
   <documents>Document.Увольнение</documents>
   <documents>Document.УтверждениеТарифнойСетки</documents>
+  <documents>Document.ургюу_ПоручениеДополнительнойРаботыДС</documents>
   <enums>Enum.КомпенсацияУдержаниеОтпускаПриУвольнении</enums>
   <enums>Enum.ВидыСтажаПФР2014</enums>
   <enums>Enum.ВидыФормОтчетовОРасходахИЧисленностиРаботниковГосударственныхОрганов</enums>
@@ -121,9 +128,10 @@
   <enums>Enum.ОтношениеКЕНВДЗатратНаЗарплату</enums>
   <enums>Enum.СпособыОплатыПоДоговоруГПХ</enums>
   <enums>Enum.СпособыРасчетовСФизическимиЛицами</enums>
+  <enums>Enum.ургюу_ВидСрокаТрудовогоДоговора</enums>
   <reports>Report.Доработка_СтатистикаПерсонала</reports>
   <informationRegisters>InformationRegister.НаличиеФайлов</informationRegisters>
-  <chartsOfCharacteristicTypes>ChartOfCharacteristicTypes.дкз_Константы</chartsOfCharacteristicTypes>
+  <chartsOfCharacteristicTypes>ChartOfCharacteristicTypes.ургюу_Константы</chartsOfCharacteristicTypes>
   <chartsOfCharacteristicTypes>ChartOfCharacteristicTypes.ДополнительныеРеквизитыИСведения</chartsOfCharacteristicTypes>
   <chartsOfCalculationTypes>ChartOfCalculationTypes.Начисления</chartsOfCalculationTypes>
 </mdclass:Configuration>
