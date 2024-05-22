@@ -95,12 +95,12 @@
   <catalogs>Catalog.КлассификаторЗанятий</catalogs>
   <catalogs>Catalog.ТерриториальныеУсловияПФР</catalogs>
   <catalogs>Catalog.ФизическиеЛица</catalogs>
+  <catalogs>Catalog.Ургюу_ПричинаПеревода</catalogs>
   <catalogs>Catalog.дкз_ВидыДополнительныхРабот</catalogs>
   <catalogs>Catalog.дкз_ВидыПоручаемыхРабот</catalogs>
   <catalogs>Catalog.дкз_УсловияОкончанияРабот</catalogs>
   <catalogs>Catalog.дкз_ПродолжительностьСрочногоДоговора</catalogs>
   <catalogs>Catalog.ОснованияЗаключенияСрочныхТрудовыхДоговоров</catalogs>
-  <catalogs>Catalog.Ургюу_ПричинаПеревода</catalogs>
   <documents>Document.ДоговорРаботыУслуги</documents>
   <documents>Document.ИзменениеШтатногоРасписания</documents>
   <documents>Document.КадровыйПеревод</documents>
@@ -108,9 +108,9 @@
   <documents>Document.ПриемНаРаботу</documents>
   <documents>Document.ПрогулНеявка</documents>
   <documents>Document.СведенияОТрудовойДеятельностиРаботниковСЗВ_ТД</documents>
-  <documents>Document.дкз_ПоручениеДополнительнойРаботыДС</documents>
   <documents>Document.Увольнение</documents>
   <documents>Document.УтверждениеТарифнойСетки</documents>
+  <documents>Document.дкз_ПоручениеДополнительнойРаботыДС</documents>
   <enums>Enum.КомпенсацияУдержаниеОтпускаПриУвольнении</enums>
   <enums>Enum.ВидыСтажаПФР2014</enums>
   <enums>Enum.ВидыФормОтчетовОРасходахИЧисленностиРаботниковГосударственныхОрганов</enums>
