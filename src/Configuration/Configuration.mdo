@@ -52,6 +52,8 @@
   <styleItems>StyleItem.ТекстИнформационнойНадписи</styleItems>
   <commonPictures>CommonPicture.ПротоколСОшибкой</commonPictures>
   <commonPictures>CommonPicture.ОперацияВыполненаУспешно</commonPictures>
+  <commonPictures>CommonPicture.Скрепка</commonPictures>
+  <commonPictures>CommonPicture.КоллекцияСкрепка</commonPictures>
   <roles>Role.ургюу_ОсновнаяРоль</roles>
   <roles>Role.Ургюу_Категории</roles>
   <commonModules>CommonModule.РасчетЗарплатыРасширенныйКлиент</commonModules>
@@ -66,6 +68,8 @@
   <definedTypes>DefinedType.ЗначениеПоказателяРасчетаЗарплаты</definedTypes>
   <definedTypes>DefinedType.ОснованиеПодписи</definedTypes>
   <definedTypes>DefinedType.ЗаявлениеОВеденииТрудовойКнижки</definedTypes>
+  <definedTypes>DefinedType.ВладелецПрисоединенныхФайлов</definedTypes>
+  <definedTypes>DefinedType.ОснованиеНачисления</definedTypes>
   <catalogs>Catalog.ТрудовыеФункции</catalogs>
   <catalogs>Catalog.ПодразделенияОрганизаций</catalogs>
   <catalogs>Catalog.Должности</catalogs>
@@ -96,16 +100,17 @@
   <catalogs>Catalog.дкз_УсловияОкончанияРабот</catalogs>
   <catalogs>Catalog.дкз_ПродолжительностьСрочногоДоговора</catalogs>
   <catalogs>Catalog.ОснованияЗаключенияСрочныхТрудовыхДоговоров</catalogs>
-  <documents>Document.ПриемНаРаботу</documents>
-  <documents>Document.Увольнение</documents>
-  <documents>Document.КадровыйПеревод</documents>
-  <documents>Document.Отпуск</documents>
-  <documents>Document.ПрогулНеявка</documents>
+  <catalogs>Catalog.Ургюу_ПричинаПеревода</catalogs>
   <documents>Document.ДоговорРаботыУслуги</documents>
   <documents>Document.ИзменениеШтатногоРасписания</documents>
-  <documents>Document.УтверждениеТарифнойСетки</documents>
+  <documents>Document.КадровыйПеревод</documents>
+  <documents>Document.Отпуск</documents>
+  <documents>Document.ПриемНаРаботу</documents>
+  <documents>Document.ПрогулНеявка</documents>
   <documents>Document.СведенияОТрудовойДеятельностиРаботниковСЗВ_ТД</documents>
   <documents>Document.дкз_ПоручениеДополнительнойРаботыДС</documents>
+  <documents>Document.Увольнение</documents>
+  <documents>Document.УтверждениеТарифнойСетки</documents>
   <enums>Enum.КомпенсацияУдержаниеОтпускаПриУвольнении</enums>
   <enums>Enum.ВидыСтажаПФР2014</enums>
   <enums>Enum.ВидыФормОтчетовОРасходахИЧисленностиРаботниковГосударственныхОрганов</enums>
@@ -126,6 +131,7 @@
   <enums>Enum.СпособыРасчетовСФизическимиЛицами</enums>
   <enums>Enum.дкз_ВидСрокаТрудовогоДоговора</enums>
   <reports>Report.Доработка_СтатистикаПерсонала</reports>
+  <informationRegisters>InformationRegister.НаличиеФайлов</informationRegisters>
   <chartsOfCharacteristicTypes>ChartOfCharacteristicTypes.дкз_Константы</chartsOfCharacteristicTypes>
   <chartsOfCharacteristicTypes>ChartOfCharacteristicTypes.ДополнительныеРеквизитыИСведения</chartsOfCharacteristicTypes>
   <chartsOfCalculationTypes>ChartOfCalculationTypes.Начисления</chartsOfCalculationTypes>

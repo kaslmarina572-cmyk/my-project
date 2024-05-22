@@ -5,6 +5,7 @@
     <key>ru</key>
     <value>Дкз константы повт исп</value>
   </synonym>
+  <clientManagedApplication>true</clientManagedApplication>
   <server>true</server>
   <serverCall>true</serverCall>
 </mdclass:CommonModule>

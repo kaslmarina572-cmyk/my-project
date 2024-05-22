@@ -267,6 +267,14 @@
       <form>Extended</form>
     </extension>
   </forms>
+  <forms uuid="d08adc1c-747a-429f-a375-8001a5a1117d" extendedConfigurationObject="888554bf-13c8-490a-8a1c-fb19ffff36d2">
+    <name>ФормаРедактированияМероприятий</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFormExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <form>Extended</form>
+    </extension>
+  </forms>
   <tabularSections uuid="bad158bf-cdea-471e-89b4-913ee4cc25c3" extendedConfigurationObject="fae1e3ba-ebf0-4f69-a5c0-63106f264197">
     <producedTypes>
       <objectType typeId="ded0a644-a980-4ddc-ba75-97e97795f01a" valueTypeId="7df3978f-fd95-42ed-9515-188e4f61a398"/>
