@@ -1,0 +1,26 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.16">
+	<Enum uuid="946ca2b9-05ea-4941-af12-bda7f261ee6d">
+		<InternalInfo>
+			<xr:GeneratedType name="EnumRef.ВидыТарифныхСтавок" category="Ref">
+				<xr:TypeId>d8cc3ea6-38a2-411e-92ad-c94fce1580c8</xr:TypeId>
+				<xr:ValueId>0d58db7a-55b3-404e-aba0-c7bef72206e6</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumManager.ВидыТарифныхСтавок" category="Manager">
+				<xr:TypeId>a09f28a0-edb1-4371-b881-1383ef3ed315</xr:TypeId>
+				<xr:ValueId>104e7ebb-e951-47fc-b697-fc813c2e77d6</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumList.ВидыТарифныхСтавок" category="List">
+				<xr:TypeId>562f6757-4eee-4042-a17c-cedab5628f13</xr:TypeId>
+				<xr:ValueId>8218eb53-c351-4fb4-9f5d-9925a4bae3e1</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ВидыТарифныхСтавок</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>17228a49-ce45-48d8-95e6-efbaa0d3dcc2</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects/>
+	</Enum>
+</MetaDataObject>

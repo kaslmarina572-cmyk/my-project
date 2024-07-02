@@ -1,0 +1,26 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.16">
+	<Enum uuid="95d8369c-af7f-46fe-970b-bb08814bd533">
+		<InternalInfo>
+			<xr:GeneratedType name="EnumRef.СпособыРасчетовСФизическимиЛицами" category="Ref">
+				<xr:TypeId>e33f2610-1a39-4d4b-9446-5e903d45f666</xr:TypeId>
+				<xr:ValueId>2c063f82-0fae-4168-afd5-3ae132e3363e</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumManager.СпособыРасчетовСФизическимиЛицами" category="Manager">
+				<xr:TypeId>18cb1c7d-d1b7-4456-a673-b61d1ae8ddcc</xr:TypeId>
+				<xr:ValueId>a9bed4b5-644a-4684-9af6-e9e2700935cc</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumList.СпособыРасчетовСФизическимиЛицами" category="List">
+				<xr:TypeId>fa0e5e78-0a8d-43e6-acfa-e2c6ddc12e21</xr:TypeId>
+				<xr:ValueId>d70fd840-bdaf-485a-bb4e-907b86964048</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>СпособыРасчетовСФизическимиЛицами</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>17827428-a71c-4e7d-a940-f2259466c3c1</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects/>
+	</Enum>
+</MetaDataObject>

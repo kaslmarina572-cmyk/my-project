@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.16">
+	<Catalog uuid="ff488487-244d-4bd1-8b17-289b76638456">
+		<InternalInfo>
+			<xr:GeneratedType name="CatalogObject.ТерриторииВыполненияРабот" category="Object">
+				<xr:TypeId>432f64d4-98e3-4316-a309-c1e8dc3fe680</xr:TypeId>
+				<xr:ValueId>744db7b9-eebd-43f3-b9a2-4bf959cc39db</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogRef.ТерриторииВыполненияРабот" category="Ref">
+				<xr:TypeId>1aac3e15-f365-4591-b7c0-bf0b29e2a295</xr:TypeId>
+				<xr:ValueId>2fcbfb02-f5ad-4801-a40a-07b3f411faf2</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogSelection.ТерриторииВыполненияРабот" category="Selection">
+				<xr:TypeId>0b786348-f42c-4e43-b146-1681a26cfb16</xr:TypeId>
+				<xr:ValueId>738431ea-c8a8-4ce8-90fb-acb438ffa2a1</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogList.ТерриторииВыполненияРабот" category="List">
+				<xr:TypeId>f9694b62-61a5-4f0e-a17e-ae240f5efbbd</xr:TypeId>
+				<xr:ValueId>359dbd8e-4739-478e-9314-eb2635575a1e</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogManager.ТерриторииВыполненияРабот" category="Manager">
+				<xr:TypeId>51b2df5c-10f6-40f1-826d-20c4553df51e</xr:TypeId>
+				<xr:ValueId>e1459a47-2f4e-4822-8e80-f40d224a0147</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ТерриторииВыполненияРабот</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>1672da78-07a3-4118-a088-00f089f3c0ca</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects/>
+	</Catalog>
+</MetaDataObject>

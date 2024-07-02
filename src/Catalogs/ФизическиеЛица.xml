@@ -1,0 +1,449 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.16">
+	<Catalog uuid="57286d37-3974-4e47-8192-0e2bbd8c5057">
+		<InternalInfo>
+			<xr:GeneratedType name="CatalogObject.ФизическиеЛица" category="Object">
+				<xr:TypeId>6007b333-c1d5-416e-80e6-669e79e6d21a</xr:TypeId>
+				<xr:ValueId>4439aee0-b9bd-4733-9351-fb200b4bd2de</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogRef.ФизическиеЛица" category="Ref">
+				<xr:TypeId>bf2b219f-decb-4fe3-bd8c-cc6408837952</xr:TypeId>
+				<xr:ValueId>153d8d09-8d56-4c41-ac2c-14bcb30f7efd</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogSelection.ФизическиеЛица" category="Selection">
+				<xr:TypeId>111a99a6-25be-4d82-aca9-89ce7049f54e</xr:TypeId>
+				<xr:ValueId>0ba01849-7ce2-4c77-a05c-eb10bd5f5598</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogList.ФизическиеЛица" category="List">
+				<xr:TypeId>fc5830b1-45b8-4768-be74-40823cb5fe80</xr:TypeId>
+				<xr:ValueId>8b53bc0a-6a37-4c51-800e-cb6944bc6c35</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogManager.ФизическиеЛица" category="Manager">
+				<xr:TypeId>cf95f07c-f967-4d30-b607-734a6a18a3aa</xr:TypeId>
+				<xr:ValueId>846e4c3e-b203-4c2f-9962-13e6b76212b6</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ФизическиеЛица</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>33e0072d-7d5b-4298-ae77-31a7cb358f5d</ExtendedConfigurationObject>
+			<CodeLength>10</CodeLength>
+			<DescriptionLength>100</DescriptionLength>
+			<CodeType>String</CodeType>
+			<CodeAllowedLength>Variable</CodeAllowedLength>
+		</Properties>
+		<ChildObjects>
+			<Attribute uuid="1e966d61-c936-4413-8a4c-0d1e69b26bf5">
+				<Properties>
+					<Name>ургюу_СогласиеНаОПД</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Согласие на обработку персональных данных</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>1</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Nonnegative</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+					<PasswordMode>false</PasswordMode>
+					<Format/>
+					<EditFormat/>
+					<ToolTip/>
+					<MarkNegatives>false</MarkNegatives>
+					<Mask/>
+					<MultiLine>false</MultiLine>
+					<ExtendedEdit>false</ExtendedEdit>
+					<MinValue xsi:nil="true"/>
+					<MaxValue xsi:nil="true"/>
+					<FillFromFillingValue>false</FillFromFillingValue>
+					<FillValue xsi:nil="true"/>
+					<FillChecking>DontCheck</FillChecking>
+					<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
+					<ChoiceParameterLinks/>
+					<ChoiceParameters/>
+					<QuickChoice>Auto</QuickChoice>
+					<CreateOnInput>Auto</CreateOnInput>
+					<ChoiceForm/>
+					<LinkByType/>
+					<ChoiceHistoryOnInput>Auto</ChoiceHistoryOnInput>
+					<Use>ForItem</Use>
+					<Indexing>DontIndex</Indexing>
+					<FullTextSearch>Use</FullTextSearch>
+					<DataHistory>Use</DataHistory>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="d0b61fa2-e149-462b-872d-349019ae135b">
+				<Properties>
+					<Name>ургюу_СогласиеНаИИ</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Согласие на использование изображения</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>1</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Nonnegative</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+					<PasswordMode>false</PasswordMode>
+					<Format/>
+					<EditFormat/>
+					<ToolTip/>
+					<MarkNegatives>false</MarkNegatives>
+					<Mask/>
+					<MultiLine>false</MultiLine>
+					<ExtendedEdit>false</ExtendedEdit>
+					<MinValue xsi:nil="true"/>
+					<MaxValue xsi:nil="true"/>
+					<FillFromFillingValue>false</FillFromFillingValue>
+					<FillValue xsi:nil="true"/>
+					<FillChecking>DontCheck</FillChecking>
+					<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
+					<ChoiceParameterLinks/>
+					<ChoiceParameters/>
+					<QuickChoice>Auto</QuickChoice>
+					<CreateOnInput>Auto</CreateOnInput>
+					<ChoiceForm/>
+					<LinkByType/>
+					<ChoiceHistoryOnInput>Auto</ChoiceHistoryOnInput>
+					<Use>ForItem</Use>
+					<Indexing>DontIndex</Indexing>
+					<FullTextSearch>Use</FullTextSearch>
+					<DataHistory>Use</DataHistory>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="da042fe5-bb36-4049-9e33-8d137b72e7ad">
+				<Properties>
+					<Name>ургюу_СогласиеНаОИ</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Согласие на обнародование изображения</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>1</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Nonnegative</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+					<PasswordMode>false</PasswordMode>
+					<Format/>
+					<EditFormat/>
+					<ToolTip/>
+					<MarkNegatives>false</MarkNegatives>
+					<Mask/>
+					<MultiLine>false</MultiLine>
+					<ExtendedEdit>false</ExtendedEdit>
+					<MinValue xsi:nil="true"/>
+					<MaxValue xsi:nil="true"/>
+					<FillFromFillingValue>false</FillFromFillingValue>
+					<FillValue xsi:nil="true"/>
+					<FillChecking>DontCheck</FillChecking>
+					<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
+					<ChoiceParameterLinks/>
+					<ChoiceParameters/>
+					<QuickChoice>Auto</QuickChoice>
+					<CreateOnInput>Auto</CreateOnInput>
+					<ChoiceForm/>
+					<LinkByType/>
+					<ChoiceHistoryOnInput>Auto</ChoiceHistoryOnInput>
+					<Use>ForItem</Use>
+					<Indexing>DontIndex</Indexing>
+					<FullTextSearch>Use</FullTextSearch>
+					<DataHistory>Use</DataHistory>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="42fc37e2-3145-4b03-8ab2-514b3c99d116">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ФИО</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>f20201ce-88a2-4584-a9c7-ac67fe446cbc</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>100</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="771f1b29-1f94-4c64-bc66-a0921724e6da">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ГруппаДоступа</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>7ab78d29-6c6c-4386-aa50-7c79135099c6</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:CatalogRef.ГруппыДоступаФизическихЛиц</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="b553be75-b480-4ab7-af3c-1aa056e984f5">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>СтраховойНомерПФР</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>8accddff-65fa-4075-98d0-0526bb454d14</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>14</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="86670c0e-e7cf-4161-b134-c74f254b6b1a">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ДатаРождения</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>1051c0c7-1058-427c-8bf5-5e30b8fbfb54</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:dateTime</v8:Type>
+						<v8:DateQualifiers>
+							<v8:DateFractions>Date</v8:DateFractions>
+						</v8:DateQualifiers>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="64d2b734-c107-4f14-88c7-3d840449173e">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Пол</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>b27688c3-6682-45e1-a03f-0d2e8b1214e4</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:EnumRef.ПолФизическогоЛица</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="172af149-fc7b-4475-ac95-53e1a94d8888">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ИНН</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>d51a45d1-6705-4cb5-bbd1-a0af3ac1c3a3</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>12</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="b460bf98-3406-4b2f-9ad1-f0e9a33f12da">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>УточнениеНаименования</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>3f0c489a-46a7-4681-bbb7-c4601e7e4c25</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>40</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Properties>
+			</Attribute>
+			<TabularSection uuid="62514de8-d1e6-4e84-b214-adccebceb597">
+				<InternalInfo>
+					<xr:GeneratedType name="CatalogTabularSection.ФизическиеЛица.УдалитьОбразование" category="TabularSection">
+						<xr:TypeId>79b2145f-7f0e-4067-9620-f2e18ec2904f</xr:TypeId>
+						<xr:ValueId>8fa7e632-aa73-48f1-8dd8-6093c691b4ca</xr:ValueId>
+					</xr:GeneratedType>
+					<xr:GeneratedType name="CatalogTabularSectionRow.ФизическиеЛица.УдалитьОбразование" category="TabularSectionRow">
+						<xr:TypeId>a390acaf-2197-4b3a-9c4c-11adfe4c6157</xr:TypeId>
+						<xr:ValueId>0badb6cf-5aa7-4626-8a19-88fff01bde43</xr:ValueId>
+					</xr:GeneratedType>
+				</InternalInfo>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>УдалитьОбразование</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>5a75d200-9ec3-4490-aed6-3855b5a7af2b</ExtendedConfigurationObject>
+				</Properties>
+				<ChildObjects/>
+			</TabularSection>
+			<TabularSection uuid="9af4c6b5-8e3b-42f7-9a6a-bfaee53c6f9f">
+				<InternalInfo>
+					<xr:GeneratedType name="CatalogTabularSection.ФизическиеЛица.УдалитьСтажи" category="TabularSection">
+						<xr:TypeId>b6eab821-6cb1-48a6-9553-ed6d55671971</xr:TypeId>
+						<xr:ValueId>067b6ef6-8ad8-41d6-8bce-7136ec7392b7</xr:ValueId>
+					</xr:GeneratedType>
+					<xr:GeneratedType name="CatalogTabularSectionRow.ФизическиеЛица.УдалитьСтажи" category="TabularSectionRow">
+						<xr:TypeId>68817ab5-ac13-4160-a30d-fa7e27426b02</xr:TypeId>
+						<xr:ValueId>f98aaf14-b23c-40f6-83ed-08daf1430751</xr:ValueId>
+					</xr:GeneratedType>
+				</InternalInfo>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>УдалитьСтажи</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>2b09e1fa-d05a-42e9-805f-a441c06fbd25</ExtendedConfigurationObject>
+				</Properties>
+				<ChildObjects/>
+			</TabularSection>
+			<TabularSection uuid="1dd096f2-bfc9-4f42-96f6-0cba31dfa689">
+				<InternalInfo>
+					<xr:GeneratedType name="CatalogTabularSection.ФизическиеЛица.УдалитьПрофессии" category="TabularSection">
+						<xr:TypeId>775b33c8-c7a0-4980-a81e-073a005ddb72</xr:TypeId>
+						<xr:ValueId>fb09db2d-4c22-4074-8b05-07293aec3fb4</xr:ValueId>
+					</xr:GeneratedType>
+					<xr:GeneratedType name="CatalogTabularSectionRow.ФизическиеЛица.УдалитьПрофессии" category="TabularSectionRow">
+						<xr:TypeId>e6b1fee2-fcb9-4464-84d7-6531c77f6739</xr:TypeId>
+						<xr:ValueId>fa311eed-0885-4deb-952e-af40d2fee67e</xr:ValueId>
+					</xr:GeneratedType>
+				</InternalInfo>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>УдалитьПрофессии</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>c4dba6ca-3513-489d-86c4-0814ed6fbc8b</ExtendedConfigurationObject>
+				</Properties>
+				<ChildObjects/>
+			</TabularSection>
+			<TabularSection uuid="f8f0dbd4-4e0c-42c4-aa22-50d53867c933">
+				<InternalInfo>
+					<xr:GeneratedType name="CatalogTabularSection.ФизическиеЛица.УдалитьУченыеЗвания" category="TabularSection">
+						<xr:TypeId>583fbd66-06a2-4f88-8ede-51b2585191ab</xr:TypeId>
+						<xr:ValueId>247eaa4b-ec1b-4793-93f9-22002dc13132</xr:ValueId>
+					</xr:GeneratedType>
+					<xr:GeneratedType name="CatalogTabularSectionRow.ФизическиеЛица.УдалитьУченыеЗвания" category="TabularSectionRow">
+						<xr:TypeId>630eda29-e758-42fe-b0b9-180dc6e6509a</xr:TypeId>
+						<xr:ValueId>c11138f7-5e10-4b08-9b3a-441ac99713b4</xr:ValueId>
+					</xr:GeneratedType>
+				</InternalInfo>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>УдалитьУченыеЗвания</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>a93c344f-679d-4b15-b4a4-b9b2eb440808</ExtendedConfigurationObject>
+				</Properties>
+				<ChildObjects/>
+			</TabularSection>
+			<TabularSection uuid="555c4e1e-f51f-4699-80f7-c0cc26ef05a1">
+				<InternalInfo>
+					<xr:GeneratedType name="CatalogTabularSection.ФизическиеЛица.УдалитьНаграды" category="TabularSection">
+						<xr:TypeId>2fdd3f2c-7507-46e7-b090-c2c80ffd7b37</xr:TypeId>
+						<xr:ValueId>d62224cb-a3dc-4ca1-9e04-79c431900499</xr:ValueId>
+					</xr:GeneratedType>
+					<xr:GeneratedType name="CatalogTabularSectionRow.ФизическиеЛица.УдалитьНаграды" category="TabularSectionRow">
+						<xr:TypeId>45d78406-78b7-4547-9c27-267285c48e52</xr:TypeId>
+						<xr:ValueId>e5eea92d-d7e8-47c8-be1b-f62db967176b</xr:ValueId>
+					</xr:GeneratedType>
+				</InternalInfo>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>УдалитьНаграды</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>62e145df-0b2d-4b8e-99ca-cf9fd9d4117e</ExtendedConfigurationObject>
+				</Properties>
+				<ChildObjects/>
+			</TabularSection>
+			<TabularSection uuid="9fc15b40-0347-4f34-825f-2cea44d27d99">
+				<InternalInfo>
+					<xr:GeneratedType name="CatalogTabularSection.ФизическиеЛица.УдалитьЗнаниеЯзыков" category="TabularSection">
+						<xr:TypeId>60c9b7a2-49bf-468f-a158-7f0673a68244</xr:TypeId>
+						<xr:ValueId>f96ead3d-38b1-4de1-92d3-deb263a4d816</xr:ValueId>
+					</xr:GeneratedType>
+					<xr:GeneratedType name="CatalogTabularSectionRow.ФизическиеЛица.УдалитьЗнаниеЯзыков" category="TabularSectionRow">
+						<xr:TypeId>eca9647c-c0c7-4c52-9de6-5387eb5dd7ae</xr:TypeId>
+						<xr:ValueId>15969967-45a0-4050-b4e5-3e10d9aa863f</xr:ValueId>
+					</xr:GeneratedType>
+				</InternalInfo>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>УдалитьЗнаниеЯзыков</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>937cbddc-9439-4c29-9ecc-96f8cfec28c8</ExtendedConfigurationObject>
+				</Properties>
+				<ChildObjects/>
+			</TabularSection>
+			<TabularSection uuid="6db13f25-39ff-42f3-adfb-1d6be452888a">
+				<InternalInfo>
+					<xr:GeneratedType name="CatalogTabularSection.ФизическиеЛица.УдалитьТрудоваяДеятельность" category="TabularSection">
+						<xr:TypeId>6545e010-7774-4f41-ac7e-4160d71ca9e8</xr:TypeId>
+						<xr:ValueId>fe15505a-13bf-45e6-bfae-7ea869f500da</xr:ValueId>
+					</xr:GeneratedType>
+					<xr:GeneratedType name="CatalogTabularSectionRow.ФизическиеЛица.УдалитьТрудоваяДеятельность" category="TabularSectionRow">
+						<xr:TypeId>58e2854b-4775-49cc-b266-f58c1cc25ee2</xr:TypeId>
+						<xr:ValueId>5707a1df-670a-44c8-9845-1d55fcf6c288</xr:ValueId>
+					</xr:GeneratedType>
+				</InternalInfo>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>УдалитьТрудоваяДеятельность</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>dd9d1f7f-6987-477e-9f5f-660accc0ab7f</ExtendedConfigurationObject>
+				</Properties>
+				<ChildObjects/>
+			</TabularSection>
+			<TabularSection uuid="e82d496b-3fb2-44b2-bbe1-c1059a83317b">
+				<InternalInfo>
+					<xr:GeneratedType name="CatalogTabularSection.ФизическиеЛица.УдалитьУченыеСтепени" category="TabularSection">
+						<xr:TypeId>fa1e6cf3-ceea-4f73-943a-382f96c62be5</xr:TypeId>
+						<xr:ValueId>a790c9cf-96be-4cef-8247-f214e9918715</xr:ValueId>
+					</xr:GeneratedType>
+					<xr:GeneratedType name="CatalogTabularSectionRow.ФизическиеЛица.УдалитьУченыеСтепени" category="TabularSectionRow">
+						<xr:TypeId>67ee3332-4666-4b2c-bc2f-e00781277676</xr:TypeId>
+						<xr:ValueId>ef5e53af-fad9-4f19-8dcb-ea2672b1dd5e</xr:ValueId>
+					</xr:GeneratedType>
+				</InternalInfo>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>УдалитьУченыеСтепени</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>eeb1380c-89c4-49fb-94ff-3e89b452971b</ExtendedConfigurationObject>
+				</Properties>
+				<ChildObjects/>
+			</TabularSection>
+			<TabularSection uuid="f492a893-ef82-47dc-a384-d660457754a8">
+				<InternalInfo>
+					<xr:GeneratedType name="CatalogTabularSection.ФизическиеЛица.УдалитьСоставСемьи" category="TabularSection">
+						<xr:TypeId>98a8b76f-3322-4ff0-bef6-a1ad83b1a3db</xr:TypeId>
+						<xr:ValueId>16f3e8ae-0b1f-4e35-87ee-886f928f8868</xr:ValueId>
+					</xr:GeneratedType>
+					<xr:GeneratedType name="CatalogTabularSectionRow.ФизическиеЛица.УдалитьСоставСемьи" category="TabularSectionRow">
+						<xr:TypeId>19132354-9442-4c42-90a4-b017e614071f</xr:TypeId>
+						<xr:ValueId>77fab9a7-1798-46f6-bd3a-61c073698a6a</xr:ValueId>
+					</xr:GeneratedType>
+				</InternalInfo>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>УдалитьСоставСемьи</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>f4786c82-ddee-4568-b75a-9c271f57866e</ExtendedConfigurationObject>
+				</Properties>
+				<ChildObjects/>
+			</TabularSection>
+			<Form>ФормаЭлемента</Form>
+		</ChildObjects>
+	</Catalog>
+</MetaDataObject>

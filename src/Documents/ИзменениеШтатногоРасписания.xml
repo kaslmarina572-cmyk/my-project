@@ -1,0 +1,604 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.16">
+	<Document uuid="bfd75f51-e916-45aa-b7a2-a58c4c78b9a4">
+		<InternalInfo>
+			<xr:GeneratedType name="DocumentObject.ИзменениеШтатногоРасписания" category="Object">
+				<xr:TypeId>18dfa617-e91e-42a2-9e14-2062a88b5644</xr:TypeId>
+				<xr:ValueId>20630bb7-cce5-45c2-8cb6-6f56d6e7f38e</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentRef.ИзменениеШтатногоРасписания" category="Ref">
+				<xr:TypeId>83d967b6-b867-4b30-9cc2-4d0757eae703</xr:TypeId>
+				<xr:ValueId>0af177ce-0346-4f24-ad4d-eae8a91d50e5</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentSelection.ИзменениеШтатногоРасписания" category="Selection">
+				<xr:TypeId>0d0696a4-8958-4294-9148-4587ff9026a5</xr:TypeId>
+				<xr:ValueId>f1e6948b-c758-48fa-bd86-3c4f5b8caa8b</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentList.ИзменениеШтатногоРасписания" category="List">
+				<xr:TypeId>d0bcab05-c2e4-40be-aa9a-8684627032f2</xr:TypeId>
+				<xr:ValueId>f110e407-6f83-4a49-8fcb-6453b8e7714c</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentManager.ИзменениеШтатногоРасписания" category="Manager">
+				<xr:TypeId>d7daaa0b-455e-4b14-8f20-901a1a2b1bc7</xr:TypeId>
+				<xr:ValueId>3fb9acaa-708a-4d96-9853-70be351b9daf</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ИзменениеШтатногоРасписания</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>90d31026-2475-4e63-9df1-1f1fa836fabf</ExtendedConfigurationObject>
+			<NumberType>String</NumberType>
+			<NumberLength>11</NumberLength>
+			<NumberAllowedLength>Variable</NumberAllowedLength>
+			<RegisterRecords/>
+		</Properties>
+		<ChildObjects>
+			<Attribute uuid="57015c90-eb1f-45ca-a16a-eabd200d4c74">
+				<Properties>
+					<Name>ургюу_НомерПриказа</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Номер приказа</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>20</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+					<PasswordMode>false</PasswordMode>
+					<Format/>
+					<EditFormat/>
+					<ToolTip/>
+					<MarkNegatives>false</MarkNegatives>
+					<Mask/>
+					<MultiLine>false</MultiLine>
+					<ExtendedEdit>false</ExtendedEdit>
+					<MinValue xsi:nil="true"/>
+					<MaxValue xsi:nil="true"/>
+					<FillFromFillingValue>false</FillFromFillingValue>
+					<FillValue xsi:type="xs:string"/>
+					<FillChecking>DontCheck</FillChecking>
+					<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
+					<ChoiceParameterLinks/>
+					<ChoiceParameters/>
+					<QuickChoice>Auto</QuickChoice>
+					<CreateOnInput>Auto</CreateOnInput>
+					<ChoiceForm/>
+					<LinkByType/>
+					<ChoiceHistoryOnInput>Auto</ChoiceHistoryOnInput>
+					<Indexing>Index</Indexing>
+					<FullTextSearch>Use</FullTextSearch>
+					<DataHistory>Use</DataHistory>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="f942f49a-fbfa-4ee1-912f-78af0e2f5bff">
+				<Properties>
+					<Name>ургюу_ДатаПриказа</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Дата приказа</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+					<Type>
+						<v8:Type>xs:dateTime</v8:Type>
+						<v8:DateQualifiers>
+							<v8:DateFractions>Date</v8:DateFractions>
+						</v8:DateQualifiers>
+					</Type>
+					<PasswordMode>false</PasswordMode>
+					<Format/>
+					<EditFormat/>
+					<ToolTip/>
+					<MarkNegatives>false</MarkNegatives>
+					<Mask/>
+					<MultiLine>false</MultiLine>
+					<ExtendedEdit>false</ExtendedEdit>
+					<MinValue xsi:nil="true"/>
+					<MaxValue xsi:nil="true"/>
+					<FillFromFillingValue>false</FillFromFillingValue>
+					<FillValue xsi:nil="true"/>
+					<FillChecking>DontCheck</FillChecking>
+					<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
+					<ChoiceParameterLinks/>
+					<ChoiceParameters/>
+					<QuickChoice>Auto</QuickChoice>
+					<CreateOnInput>Auto</CreateOnInput>
+					<ChoiceForm/>
+					<LinkByType/>
+					<ChoiceHistoryOnInput>Auto</ChoiceHistoryOnInput>
+					<Indexing>Index</Indexing>
+					<FullTextSearch>Use</FullTextSearch>
+					<DataHistory>Use</DataHistory>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="ab9a270b-2b13-4918-8e44-79c5e6543a0a">
+				<Properties>
+					<Name>ургюу_ПричинаПриказаДляПечати</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Причина приказа для печати</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+					<PasswordMode>false</PasswordMode>
+					<Format/>
+					<EditFormat/>
+					<ToolTip/>
+					<MarkNegatives>false</MarkNegatives>
+					<Mask/>
+					<MultiLine>false</MultiLine>
+					<ExtendedEdit>false</ExtendedEdit>
+					<MinValue xsi:nil="true"/>
+					<MaxValue xsi:nil="true"/>
+					<FillFromFillingValue>false</FillFromFillingValue>
+					<FillValue xsi:type="xs:string"/>
+					<FillChecking>DontCheck</FillChecking>
+					<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
+					<ChoiceParameterLinks/>
+					<ChoiceParameters/>
+					<QuickChoice>Auto</QuickChoice>
+					<CreateOnInput>Auto</CreateOnInput>
+					<ChoiceForm/>
+					<LinkByType/>
+					<ChoiceHistoryOnInput>Auto</ChoiceHistoryOnInput>
+					<Indexing>DontIndex</Indexing>
+					<FullTextSearch>Use</FullTextSearch>
+					<DataHistory>Use</DataHistory>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="f7a69d90-3517-4a1b-8ab5-2252d608aa48">
+				<Properties>
+					<Name>ургюу_ОснованиеТекст</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Основание текст</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+					<PasswordMode>false</PasswordMode>
+					<Format/>
+					<EditFormat/>
+					<ToolTip/>
+					<MarkNegatives>false</MarkNegatives>
+					<Mask/>
+					<MultiLine>false</MultiLine>
+					<ExtendedEdit>false</ExtendedEdit>
+					<MinValue xsi:nil="true"/>
+					<MaxValue xsi:nil="true"/>
+					<FillFromFillingValue>false</FillFromFillingValue>
+					<FillValue xsi:type="xs:string"/>
+					<FillChecking>DontCheck</FillChecking>
+					<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
+					<ChoiceParameterLinks/>
+					<ChoiceParameters/>
+					<QuickChoice>Auto</QuickChoice>
+					<CreateOnInput>Auto</CreateOnInput>
+					<ChoiceForm/>
+					<LinkByType/>
+					<ChoiceHistoryOnInput>Auto</ChoiceHistoryOnInput>
+					<Indexing>DontIndex</Indexing>
+					<FullTextSearch>Use</FullTextSearch>
+					<DataHistory>Use</DataHistory>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="e62a6b1f-4548-430c-ae1d-5591b09be527">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Ответственный</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>66a3dca6-a5be-4f51-a40a-fc5a8e3cbe6d</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:CatalogRef.Пользователи</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="be9e25a9-b476-4d18-87a3-42aca22509c5">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Организация</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>8881922c-5cbf-43b6-9407-4e849712ffd1</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:CatalogRef.Организации</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="f18f9f7d-918e-43e1-b277-ba0cd284c7b9">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ДатаВступленияВСилу</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>c110468f-bb52-4070-9e6b-1f97041a1f9a</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:dateTime</v8:Type>
+						<v8:DateQualifiers>
+							<v8:DateFractions>Date</v8:DateFractions>
+						</v8:DateQualifiers>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="924191c5-c0b7-43aa-8010-f1e634e64556">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Подразделение</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>1fe3730b-623d-4fc7-ae5b-5df62fa60103</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:CatalogRef.ПодразделенияОрганизаций</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="50ca6fb8-6fdb-48c7-b4e0-ba14aec5db71">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Основание</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>298aecf1-e455-4c1e-878d-9d8c7677eadf</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:DocumentRef.УтверждениеТарифнойСетки</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="3732c7b2-4459-4ea6-abf7-dc37ebdb449a">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Комментарий</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>93307a8d-0449-4482-aca7-b78da41cc07f</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="646a049b-12b1-4d30-95aa-0a619c597b0d">
+				<Properties>
+					<Name>Ургую_Подразделения</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Ургую подразделения</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>1000</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+					<PasswordMode>false</PasswordMode>
+					<Format/>
+					<EditFormat/>
+					<ToolTip/>
+					<MarkNegatives>false</MarkNegatives>
+					<Mask/>
+					<MultiLine>false</MultiLine>
+					<ExtendedEdit>false</ExtendedEdit>
+					<MinValue xsi:nil="true"/>
+					<MaxValue xsi:nil="true"/>
+					<FillFromFillingValue>false</FillFromFillingValue>
+					<FillValue xsi:type="xs:string"/>
+					<FillChecking>DontCheck</FillChecking>
+					<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
+					<ChoiceParameterLinks/>
+					<ChoiceParameters/>
+					<QuickChoice>Auto</QuickChoice>
+					<CreateOnInput>Auto</CreateOnInput>
+					<ChoiceForm/>
+					<LinkByType/>
+					<ChoiceHistoryOnInput>Auto</ChoiceHistoryOnInput>
+					<Indexing>DontIndex</Indexing>
+					<FullTextSearch>Use</FullTextSearch>
+					<DataHistory>Use</DataHistory>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="4e5cee96-9b98-4981-886c-4f44c38d7aa7">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ДолжностьРуководителяКадровойСлужбы</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>13943650-1fd1-4076-a483-c01c442e28dd</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:CatalogRef.Должности</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="5aa61bd3-ec46-4c24-9fd5-50240896ea62">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Руководитель</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>4a8a0846-3b53-45c1-a8f8-bac781c67aec</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:CatalogRef.ФизическиеЛица</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="18876108-65ea-4820-bc3f-f1025fcd4d8a">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ДолжностьРуководителя</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>7bb31f89-9c50-4944-a2a8-b9b0d9088ad2</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:CatalogRef.Должности</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="b7b09703-5d88-42af-bbf8-a1142574142f">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>РуководительКадровойСлужбы</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>0b747fee-0a5c-46fe-8e07-dc1724d6a07f</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:CatalogRef.ФизическиеЛица</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Form>ФормаДокумента</Form>
+			<Form>ФормаСписка</Form>
+			<TabularSection uuid="7e587d30-5f7e-400e-89df-030b3e38e24f">
+				<InternalInfo>
+					<xr:GeneratedType name="DocumentTabularSection.ИзменениеШтатногоРасписания.Позиции" category="TabularSection">
+						<xr:TypeId>dbe732a1-bb01-4067-aaac-359ec7fba617</xr:TypeId>
+						<xr:ValueId>43526e7f-aa0a-4bb7-9d2f-9f5e8b9e0bcb</xr:ValueId>
+					</xr:GeneratedType>
+					<xr:GeneratedType name="DocumentTabularSectionRow.ИзменениеШтатногоРасписания.Позиции" category="TabularSectionRow">
+						<xr:TypeId>bbda91f1-5023-4f6f-927a-a3ec2309bfeb</xr:TypeId>
+						<xr:ValueId>3f32fe4a-9b04-4c1b-972e-93cd7102fab4</xr:ValueId>
+					</xr:GeneratedType>
+				</InternalInfo>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Позиции</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>6c13f174-abd3-445f-9f1d-164ab4be9095</ExtendedConfigurationObject>
+				</Properties>
+				<ChildObjects>
+					<Attribute uuid="9d71b019-fd3b-4c13-a0c0-e171b0b4f723">
+						<InternalInfo/>
+						<Properties>
+							<ObjectBelonging>Adopted</ObjectBelonging>
+							<Name>КоличествоСтавок</Name>
+							<Comment/>
+							<ExtendedConfigurationObject>a57f2ed1-1a15-40a6-90c8-9fdc0177e3d3</ExtendedConfigurationObject>
+							<Type>
+								<v8:Type>xs:decimal</v8:Type>
+								<v8:NumberQualifiers>
+									<v8:Digits>7</v8:Digits>
+									<v8:FractionDigits>2</v8:FractionDigits>
+									<v8:AllowedSign>Nonnegative</v8:AllowedSign>
+								</v8:NumberQualifiers>
+							</Type>
+						</Properties>
+					</Attribute>
+					<Attribute uuid="f578b957-3f78-42a3-a132-49b10321171c">
+						<InternalInfo/>
+						<Properties>
+							<ObjectBelonging>Adopted</ObjectBelonging>
+							<Name>СтатьяФинансирования</Name>
+							<Comment/>
+							<ExtendedConfigurationObject>762c8b00-48e4-4be7-8060-55119ad29904</ExtendedConfigurationObject>
+							<Type>
+								<v8:Type>cfg:CatalogRef.СтатьиФинансированияЗарплата</v8:Type>
+							</Type>
+						</Properties>
+					</Attribute>
+					<Attribute uuid="01b94338-8475-40d3-80de-224bcb03d186">
+						<InternalInfo/>
+						<Properties>
+							<ObjectBelonging>Adopted</ObjectBelonging>
+							<Name>Подразделение</Name>
+							<Comment/>
+							<ExtendedConfigurationObject>22d1998f-c7e3-493c-85e9-315a28218e48</ExtendedConfigurationObject>
+							<Type>
+								<v8:Type>cfg:CatalogRef.ПодразделенияОрганизаций</v8:Type>
+							</Type>
+						</Properties>
+					</Attribute>
+					<Attribute uuid="f53faeb4-e739-4c3f-83d1-a1e616a1ee12">
+						<InternalInfo/>
+						<Properties>
+							<ObjectBelonging>Adopted</ObjectBelonging>
+							<Name>РазрядКатегория</Name>
+							<Comment/>
+							<ExtendedConfigurationObject>cf867271-ab20-4e7f-859d-a60bfeda61b3</ExtendedConfigurationObject>
+							<Type>
+								<v8:Type>cfg:CatalogRef.РазрядыКатегорииДолжностей</v8:Type>
+							</Type>
+						</Properties>
+					</Attribute>
+					<Attribute uuid="3041f013-6fc1-480d-aa98-e3182bfa9bab">
+						<InternalInfo/>
+						<Properties>
+							<ObjectBelonging>Adopted</ObjectBelonging>
+							<Name>РазрядКатегорияНадбавки</Name>
+							<Comment/>
+							<ExtendedConfigurationObject>9a916536-1034-4099-9dc7-6c540dddaad6</ExtendedConfigurationObject>
+							<Type>
+								<v8:Type>cfg:CatalogRef.РазрядыКатегорииДолжностей</v8:Type>
+							</Type>
+						</Properties>
+					</Attribute>
+					<Attribute uuid="fe7bc456-a4b1-40dc-96a4-2251220ec836">
+						<InternalInfo/>
+						<Properties>
+							<ObjectBelonging>Adopted</ObjectBelonging>
+							<Name>Должность</Name>
+							<Comment/>
+							<ExtendedConfigurationObject>b19178b6-61c5-455e-96e1-998f45759b0c</ExtendedConfigurationObject>
+							<Type>
+								<v8:Type>cfg:CatalogRef.Должности</v8:Type>
+							</Type>
+						</Properties>
+					</Attribute>
+					<Attribute uuid="aa1aa6d7-91a6-4734-8b47-a562360b310f">
+						<InternalInfo/>
+						<Properties>
+							<ObjectBelonging>Adopted</ObjectBelonging>
+							<Name>ТарифнаяСетка</Name>
+							<Comment/>
+							<ExtendedConfigurationObject>e39197cc-245e-47e7-bfbd-fe984a4b400d</ExtendedConfigurationObject>
+							<Type>
+								<v8:Type>cfg:CatalogRef.ТарифныеСетки</v8:Type>
+							</Type>
+						</Properties>
+					</Attribute>
+					<Attribute uuid="1984f03f-afc0-47b4-98eb-d93cf67b0fea">
+						<InternalInfo/>
+						<Properties>
+							<ObjectBelonging>Adopted</ObjectBelonging>
+							<Name>ТарифнаяСеткаНадбавки</Name>
+							<Comment/>
+							<ExtendedConfigurationObject>7c1b2dd5-558b-48d0-bd60-b5271d3f413b</ExtendedConfigurationObject>
+							<Type>
+								<v8:Type>cfg:CatalogRef.ТарифныеСетки</v8:Type>
+							</Type>
+						</Properties>
+					</Attribute>
+					<Attribute uuid="445a7654-6241-4e45-b10b-2ad1b5007f84">
+						<InternalInfo/>
+						<Properties>
+							<ObjectBelonging>Adopted</ObjectBelonging>
+							<Name>ОкладТариф</Name>
+							<Comment/>
+							<ExtendedConfigurationObject>711fc717-a3c8-4200-b6d7-72b832494d0e</ExtendedConfigurationObject>
+							<Type>
+								<v8:Type>xs:decimal</v8:Type>
+								<v8:NumberQualifiers>
+									<v8:Digits>15</v8:Digits>
+									<v8:FractionDigits>3</v8:FractionDigits>
+									<v8:AllowedSign>Any</v8:AllowedSign>
+								</v8:NumberQualifiers>
+							</Type>
+						</Properties>
+					</Attribute>
+					<Attribute uuid="900dc498-aa44-45d1-9ec0-5e170b84c4d7">
+						<InternalInfo/>
+						<Properties>
+							<ObjectBelonging>Adopted</ObjectBelonging>
+							<Name>ОкладТарифМин</Name>
+							<Comment/>
+							<ExtendedConfigurationObject>daf1b7e0-9bc4-43d1-bfb4-16725dfa5c4e</ExtendedConfigurationObject>
+							<Type>
+								<v8:Type>xs:decimal</v8:Type>
+								<v8:NumberQualifiers>
+									<v8:Digits>15</v8:Digits>
+									<v8:FractionDigits>3</v8:FractionDigits>
+									<v8:AllowedSign>Any</v8:AllowedSign>
+								</v8:NumberQualifiers>
+							</Type>
+						</Properties>
+					</Attribute>
+					<Attribute uuid="49d8af85-ca77-4736-8744-13d4ba195121">
+						<InternalInfo/>
+						<Properties>
+							<ObjectBelonging>Adopted</ObjectBelonging>
+							<Name>ОкладТарифМакс</Name>
+							<Comment/>
+							<ExtendedConfigurationObject>7e3ac1fc-b650-4ff1-ba8b-4f0b69ce361f</ExtendedConfigurationObject>
+							<Type>
+								<v8:Type>xs:decimal</v8:Type>
+								<v8:NumberQualifiers>
+									<v8:Digits>15</v8:Digits>
+									<v8:FractionDigits>3</v8:FractionDigits>
+									<v8:AllowedSign>Any</v8:AllowedSign>
+								</v8:NumberQualifiers>
+							</Type>
+						</Properties>
+					</Attribute>
+					<Attribute uuid="b8c454e9-c8c9-49cc-9372-8967e789eb6b">
+						<InternalInfo/>
+						<Properties>
+							<ObjectBelonging>Adopted</ObjectBelonging>
+							<Name>ГрафикРаботыСотрудников</Name>
+							<Comment/>
+							<ExtendedConfigurationObject>7b4cf807-1868-46d7-aae3-e3675fe5027d</ExtendedConfigurationObject>
+							<Type>
+								<v8:TypeSet>cfg:AnyRef</v8:TypeSet>
+							</Type>
+						</Properties>
+					</Attribute>
+				</ChildObjects>
+			</TabularSection>
+			<TabularSection uuid="33673c43-bbb6-45df-b091-f85de0df2e31">
+				<InternalInfo>
+					<xr:GeneratedType name="DocumentTabularSection.ИзменениеШтатногоРасписания.Начисления" category="TabularSection">
+						<xr:TypeId>a585025d-b08b-44d5-be9b-38300bc88a7c</xr:TypeId>
+						<xr:ValueId>be9714bd-2e54-4553-8805-638bfee507f1</xr:ValueId>
+					</xr:GeneratedType>
+					<xr:GeneratedType name="DocumentTabularSectionRow.ИзменениеШтатногоРасписания.Начисления" category="TabularSectionRow">
+						<xr:TypeId>6d0f59ce-51d6-45f2-a6b3-6907fe3a3af9</xr:TypeId>
+						<xr:ValueId>dd3dbca1-af6b-45de-b019-b5b60bad0dae</xr:ValueId>
+					</xr:GeneratedType>
+				</InternalInfo>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Начисления</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>4d28e430-2663-4177-b888-a96e9008aa58</ExtendedConfigurationObject>
+				</Properties>
+				<ChildObjects/>
+			</TabularSection>
+			<TabularSection uuid="c714c910-974b-4771-8bd8-d92352b2df75">
+				<InternalInfo>
+					<xr:GeneratedType name="DocumentTabularSection.ИзменениеШтатногоРасписания.ЕжегодныеОтпуска" category="TabularSection">
+						<xr:TypeId>0d421635-d1e0-4bce-b755-84e7c196cd25</xr:TypeId>
+						<xr:ValueId>29704df7-af62-44f3-9b84-98153c84532c</xr:ValueId>
+					</xr:GeneratedType>
+					<xr:GeneratedType name="DocumentTabularSectionRow.ИзменениеШтатногоРасписания.ЕжегодныеОтпуска" category="TabularSectionRow">
+						<xr:TypeId>f544226a-2be1-4319-9a7a-5cf6698033f3</xr:TypeId>
+						<xr:ValueId>ba38e04d-7226-4889-83e5-2cc5f8650e43</xr:ValueId>
+					</xr:GeneratedType>
+				</InternalInfo>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ЕжегодныеОтпуска</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>3d1dbc3e-32e5-45a4-8a0f-78bc775f36d3</ExtendedConfigurationObject>
+				</Properties>
+				<ChildObjects/>
+			</TabularSection>
+		</ChildObjects>
+	</Document>
+</MetaDataObject>

@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.16">
+	<Catalog uuid="b0118384-769a-4712-8df8-1d54a104f4b0">
+		<InternalInfo>
+			<xr:GeneratedType name="CatalogObject.ГруппыДоступаФизическихЛиц" category="Object">
+				<xr:TypeId>4ada0deb-2d43-4523-8813-40c5b9dfcf98</xr:TypeId>
+				<xr:ValueId>154931b7-2b86-42d2-8e79-3792b02173be</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogRef.ГруппыДоступаФизическихЛиц" category="Ref">
+				<xr:TypeId>e6ebcbc3-1718-4c75-bd11-d7565c1143d8</xr:TypeId>
+				<xr:ValueId>33dec03e-d4fc-4123-9cec-e07976877aa2</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogSelection.ГруппыДоступаФизическихЛиц" category="Selection">
+				<xr:TypeId>e1d9b77f-a53c-4833-b173-56e032807841</xr:TypeId>
+				<xr:ValueId>e72a7399-ee9e-41b9-9fda-1f19cfd8079d</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogList.ГруппыДоступаФизическихЛиц" category="List">
+				<xr:TypeId>19eeeeb6-8783-4994-b44d-642f300ed7be</xr:TypeId>
+				<xr:ValueId>c5810c1c-a138-4731-b178-b27e608edea9</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogManager.ГруппыДоступаФизическихЛиц" category="Manager">
+				<xr:TypeId>cdbbf3eb-9133-41fa-8c0e-292b593842a8</xr:TypeId>
+				<xr:ValueId>a68931cf-3def-4ff1-9d65-da18faf41556</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ГруппыДоступаФизическихЛиц</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>c10a84d2-0e50-4515-a38d-7c8e11e76fcb</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects/>
+	</Catalog>
+</MetaDataObject>

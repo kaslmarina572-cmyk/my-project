@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.16">
+	<Catalog uuid="88ea284e-0ad8-48e9-b3db-a1de315368ed">
+		<InternalInfo>
+			<xr:GeneratedType name="CatalogObject.ОснованияДосрочногоНазначенияПенсии" category="Object">
+				<xr:TypeId>e5dbd045-e529-4745-a962-ac3fdf6aacf5</xr:TypeId>
+				<xr:ValueId>11b93bca-6c37-4f01-aa2d-5e81962dcea2</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogRef.ОснованияДосрочногоНазначенияПенсии" category="Ref">
+				<xr:TypeId>ba5933b8-eb89-4643-b2ec-d2fd1b6305da</xr:TypeId>
+				<xr:ValueId>b0ea2c63-fe58-4682-af40-37c1aed00d35</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogSelection.ОснованияДосрочногоНазначенияПенсии" category="Selection">
+				<xr:TypeId>a68cf4a7-55ec-41df-ac7a-a6909336b2c2</xr:TypeId>
+				<xr:ValueId>7bef7998-a74f-45bf-83a3-bc752dd98bd2</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogList.ОснованияДосрочногоНазначенияПенсии" category="List">
+				<xr:TypeId>93444000-a313-4e92-b300-e7fafbea0390</xr:TypeId>
+				<xr:ValueId>3064725c-d30c-4f80-bac3-2f8b58de1afc</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogManager.ОснованияДосрочногоНазначенияПенсии" category="Manager">
+				<xr:TypeId>a33828ef-3ad7-440b-ad08-0d64b6f18569</xr:TypeId>
+				<xr:ValueId>1ea78f43-de90-4243-953c-bcecbdfb212d</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ОснованияДосрочногоНазначенияПенсии</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>53653d93-3098-4caa-b6ef-ccd9cf5cfa73</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects/>
+	</Catalog>
+</MetaDataObject>

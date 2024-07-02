@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.16">
+	<Document uuid="4b740822-0786-4158-92a3-e01617712d14">
+		<InternalInfo>
+			<xr:GeneratedType name="DocumentObject.ПрогулНеявка" category="Object">
+				<xr:TypeId>f582fb46-5d1c-4282-b45a-557c602a4ea3</xr:TypeId>
+				<xr:ValueId>ac647f05-dc47-4f29-a3d0-065080305789</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentRef.ПрогулНеявка" category="Ref">
+				<xr:TypeId>a2884db8-0e78-4769-b04f-8b679747bd0f</xr:TypeId>
+				<xr:ValueId>984aa2e2-54a6-417c-b7a9-1dffccf7ff9b</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentSelection.ПрогулНеявка" category="Selection">
+				<xr:TypeId>217ee676-a3e1-4e05-bdc6-e73c39847274</xr:TypeId>
+				<xr:ValueId>4fdce022-f78a-4fac-9892-40f9ea8907c6</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentList.ПрогулНеявка" category="List">
+				<xr:TypeId>04692bf3-a3cf-4824-ac42-c0db3bde5cfd</xr:TypeId>
+				<xr:ValueId>6223aa5c-69ea-482f-806b-4bb023ea74ba</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentManager.ПрогулНеявка" category="Manager">
+				<xr:TypeId>e8a21e43-c37f-4dc1-b372-3d2efd0d1dd0</xr:TypeId>
+				<xr:ValueId>2a36ffaa-6f40-42bd-ac33-8196295315a4</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ПрогулНеявка</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>1d477447-74f3-468d-bd21-44202b705ef7</ExtendedConfigurationObject>
+			<RegisterRecords/>
+		</Properties>
+		<ChildObjects/>
+	</Document>
+</MetaDataObject>

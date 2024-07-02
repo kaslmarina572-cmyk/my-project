@@ -1,0 +1,63 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.16">
+	<InformationRegister uuid="3a5946b6-dea7-4069-af6b-4bf1adbba0ae">
+		<InternalInfo>
+			<xr:GeneratedType name="InformationRegisterRecord.МинимальнаяОплатаТрудаРФ" category="Record">
+				<xr:TypeId>ac044503-7435-428c-a0dd-34d6d52504b4</xr:TypeId>
+				<xr:ValueId>42bfce41-aa34-49e9-bd38-aabe9e4d8a04</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterManager.МинимальнаяОплатаТрудаРФ" category="Manager">
+				<xr:TypeId>519d9d99-486e-4495-890d-e1997b4ea5db</xr:TypeId>
+				<xr:ValueId>5c1b6570-6a2c-4ddc-bd1e-a4484aafa224</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterSelection.МинимальнаяОплатаТрудаРФ" category="Selection">
+				<xr:TypeId>f89aef04-1395-42ef-b10f-accff0fba5e1</xr:TypeId>
+				<xr:ValueId>5304a6cc-2629-4347-a4b4-d6c702f2d4a4</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterList.МинимальнаяОплатаТрудаРФ" category="List">
+				<xr:TypeId>628631c6-d835-4d83-91ca-b9bd53301ddb</xr:TypeId>
+				<xr:ValueId>aedd29af-7133-48c0-bc9c-63182ac2a42e</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordSet.МинимальнаяОплатаТрудаРФ" category="RecordSet">
+				<xr:TypeId>f5ab6377-a986-48ab-9357-31de11f1344b</xr:TypeId>
+				<xr:ValueId>2f52fc79-b01d-4203-aa51-89d75eea0c74</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordKey.МинимальнаяОплатаТрудаРФ" category="RecordKey">
+				<xr:TypeId>2e5ce3c2-87c4-4f5f-8e8e-3d74db4321b2</xr:TypeId>
+				<xr:ValueId>208f1c8d-5005-4a81-96f7-d200afd30647</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordManager.МинимальнаяОплатаТрудаРФ" category="RecordManager">
+				<xr:TypeId>e5639bd3-b6b8-4e72-a1be-53193eb80756</xr:TypeId>
+				<xr:ValueId>d1696ba6-7f7e-4bec-9a27-76763a9c58bc</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>МинимальнаяОплатаТрудаРФ</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>3b013f23-25f4-4131-be66-2113cf0195bd</ExtendedConfigurationObject>
+			<InformationRegisterPeriodicity>Month</InformationRegisterPeriodicity>
+			<WriteMode>Independent</WriteMode>
+		</Properties>
+		<ChildObjects>
+			<Resource uuid="e1763487-d930-4146-8658-f9d90b4ca227">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Размер</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>3cba465b-4d44-4c57-ada5-0fde2e4c732f</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Nonnegative</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Properties>
+			</Resource>
+			<Form>ФормаЗаписи</Form>
+		</ChildObjects>
+	</InformationRegister>
+</MetaDataObject>

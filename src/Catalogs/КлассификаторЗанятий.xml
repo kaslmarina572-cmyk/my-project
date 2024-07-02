@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.16">
+	<Catalog uuid="34da3fc6-1775-485d-9d11-6524403c53e9">
+		<InternalInfo>
+			<xr:GeneratedType name="CatalogObject.КлассификаторЗанятий" category="Object">
+				<xr:TypeId>e7c96b31-389b-4420-bf04-f7eb6bae5c8c</xr:TypeId>
+				<xr:ValueId>53ef3511-5016-4ecd-aea1-0f0c0eec6036</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogRef.КлассификаторЗанятий" category="Ref">
+				<xr:TypeId>c1d0066b-5eec-4a02-bec2-c1edbc9508b6</xr:TypeId>
+				<xr:ValueId>45027ee3-d02f-4840-812a-9ce3af6d4a00</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogSelection.КлассификаторЗанятий" category="Selection">
+				<xr:TypeId>aec4baa2-ec7c-4e88-8fae-26a8c81aca6b</xr:TypeId>
+				<xr:ValueId>f889d81f-3db4-4f7b-b8be-78b52dfdeb18</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogList.КлассификаторЗанятий" category="List">
+				<xr:TypeId>1c219bbd-ddd3-4f23-8f28-bec21420b745</xr:TypeId>
+				<xr:ValueId>cb7dede6-fc07-4510-b990-d106c7b9c8af</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogManager.КлассификаторЗанятий" category="Manager">
+				<xr:TypeId>b3a14cfb-c8a6-4731-9cca-96ebf96fef88</xr:TypeId>
+				<xr:ValueId>f7adb6f3-5fc9-46cf-82f3-5446c0bf0fe6</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>КлассификаторЗанятий</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>62b473a7-e397-4fdd-b37b-65f5f47b3326</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects/>
+	</Catalog>
+</MetaDataObject>

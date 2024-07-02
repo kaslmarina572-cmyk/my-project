@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.16">
+	<Catalog uuid="9b1074a5-3fab-4563-ad6c-7eae717e37d6">
+		<InternalInfo>
+			<xr:GeneratedType name="CatalogObject.КлассификаторСпециальностейПоОбразованию" category="Object">
+				<xr:TypeId>45a9aeb4-85eb-4733-840a-deda06cc70a6</xr:TypeId>
+				<xr:ValueId>18c3a94b-dc4d-4732-9bcb-b7c504350c76</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogRef.КлассификаторСпециальностейПоОбразованию" category="Ref">
+				<xr:TypeId>07047578-baaa-4f7d-8522-1c7c9f67506b</xr:TypeId>
+				<xr:ValueId>327795ce-ab8f-4d0c-bed4-16b2759e4a78</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogSelection.КлассификаторСпециальностейПоОбразованию" category="Selection">
+				<xr:TypeId>8f2370d1-9a1a-40f9-bd97-b13feeae789b</xr:TypeId>
+				<xr:ValueId>f0b69377-ce62-43fd-9da0-790422aa8a80</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogList.КлассификаторСпециальностейПоОбразованию" category="List">
+				<xr:TypeId>2ea20fd9-886b-41a4-972c-ec16d1841973</xr:TypeId>
+				<xr:ValueId>f09cdd26-c045-4398-aca1-1642aa6570c3</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogManager.КлассификаторСпециальностейПоОбразованию" category="Manager">
+				<xr:TypeId>197987a4-d135-46cd-a153-19bd5fb627f9</xr:TypeId>
+				<xr:ValueId>710821d6-b626-4e80-941a-09429a1a2228</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>КлассификаторСпециальностейПоОбразованию</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>c61fbdf4-4876-4a75-82ed-f6c758578b66</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects/>
+	</Catalog>
+</MetaDataObject>

@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.16">
+	<Catalog uuid="70198cc5-308f-4e2b-ba0d-785a21a2309a">
+		<InternalInfo>
+			<xr:GeneratedType name="CatalogObject.ОбразованиеФизическихЛиц" category="Object">
+				<xr:TypeId>ff337ce9-538a-4447-9307-e89aa87b7429</xr:TypeId>
+				<xr:ValueId>bb1acdc3-332a-45b3-8154-4bc9edb4ba6f</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogRef.ОбразованиеФизическихЛиц" category="Ref">
+				<xr:TypeId>72292495-b0dd-41d7-a6e4-65d5fc099ed2</xr:TypeId>
+				<xr:ValueId>530054a8-816a-4ae2-bf6a-93ec096179a2</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogSelection.ОбразованиеФизическихЛиц" category="Selection">
+				<xr:TypeId>434b7543-0892-4160-a8c1-9d64ec7a3929</xr:TypeId>
+				<xr:ValueId>b45a3b30-a836-4e47-b2c2-48fb02ce9bd1</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogList.ОбразованиеФизическихЛиц" category="List">
+				<xr:TypeId>9157b5e1-99e0-4e7e-8730-8690f601fc3f</xr:TypeId>
+				<xr:ValueId>777ef8e0-bb45-4178-9a87-914e3d57060c</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogManager.ОбразованиеФизическихЛиц" category="Manager">
+				<xr:TypeId>6803c224-5877-45c0-b583-9374f9e38acc</xr:TypeId>
+				<xr:ValueId>215dd463-f1c4-4fb0-a791-c1e2bdf16be3</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ОбразованиеФизическихЛиц</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>93b30f47-6b97-47f5-a24b-4a1707ae9919</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects/>
+	</Catalog>
+</MetaDataObject>

@@ -1,0 +1,1138 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.16">
+	<AutoTime>CurrentOrLast</AutoTime>
+	<UsePostingMode>Auto</UsePostingMode>
+	<RepostOnWrite>true</RepostOnWrite>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="OnOpen">ПриОткрытии</Event>
+	</Events>
+	<ChildItems>
+		<InputField name="Номер" id="1">
+			<DataPath>Объект.Number</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="НомерКонтекстноеМеню" id="2"/>
+			<ExtendedTooltip name="НомерРасширеннаяПодсказка" id="3"/>
+		</InputField>
+		<InputField name="Дата" id="4">
+			<DataPath>Объект.Date</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="ДатаКонтекстноеМеню" id="5"/>
+			<ExtendedTooltip name="ДатаРасширеннаяПодсказка" id="6"/>
+		</InputField>
+		<InputField name="ДвиженияПоРегистрам" id="7">
+			<DataPath>Объект.ДвиженияПоРегистрам</DataPath>
+			<ReadOnly>true</ReadOnly>
+			<EditMode>EnterOnInput</EditMode>
+			<AutoMaxWidth>false</AutoMaxWidth>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="ДвиженияПоРегистрамКонтекстноеМеню" id="8"/>
+			<ExtendedTooltip name="ДвиженияПоРегистрамРасширеннаяПодсказка" id="9"/>
+		</InputField>
+		<Pages name="Страницы" id="13">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Страницы</v8:content>
+				</v8:item>
+			</Title>
+			<ExtendedTooltip name="СтраницыРасширеннаяПодсказка" id="14"/>
+			<ChildItems>
+				<Page name="ГруппаПорядокПодразделенийОрганизаций" id="15">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Порядок подразделений организаций</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="ГруппаПорядокПодразделенийОрганизацийРасширеннаяПодсказка" id="16"/>
+					<ChildItems>
+						<Table name="ПорядокПодразделенийОрганизаций" id="17">
+							<Representation>List</Representation>
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<DataPath>Объект.ПорядокПодразделенийОрганизаций</DataPath>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="ПорядокПодразделенийОрганизацийКонтекстноеМеню" id="18"/>
+							<AutoCommandBar name="ПорядокПодразделенийОрганизацийКоманднаяПанель" id="19"/>
+							<ExtendedTooltip name="ПорядокПодразделенийОрганизацийРасширеннаяПодсказка" id="20"/>
+							<SearchStringAddition name="ПорядокПодразделенийОрганизацийСтрокаПоиска" id="21">
+								<AdditionSource>
+									<Item>ПорядокПодразделенийОрганизаций</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ПорядокПодразделенийОрганизацийСтрокаПоискаКонтекстноеМеню" id="22"/>
+								<ExtendedTooltip name="ПорядокПодразделенийОрганизацийСтрокаПоискаРасширеннаяПодсказка" id="23"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="ПорядокПодразделенийОрганизацийСостояниеПросмотра" id="24">
+								<AdditionSource>
+									<Item>ПорядокПодразделенийОрганизаций</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ПорядокПодразделенийОрганизацийСостояниеПросмотраКонтекстноеМеню" id="25"/>
+								<ExtendedTooltip name="ПорядокПодразделенийОрганизацийСостояниеПросмотраРасширеннаяПодсказка" id="26"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="ПорядокПодразделенийОрганизацийУправлениеПоиском" id="27">
+								<AdditionSource>
+									<Item>ПорядокПодразделенийОрганизаций</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="ПорядокПодразделенийОрганизацийУправлениеПоискомКонтекстноеМеню" id="28"/>
+								<ExtendedTooltip name="ПорядокПодразделенийОрганизацийУправлениеПоискомРасширеннаяПодсказка" id="29"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<LabelField name="ПорядокПодразделенийОрганизацийНомерСтроки" id="30">
+									<DataPath>Объект.ПорядокПодразделенийОрганизаций.LineNumber</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ПорядокПодразделенийОрганизацийНомерСтрокиКонтекстноеМеню" id="31"/>
+									<ExtendedTooltip name="ПорядокПодразделенийОрганизацийНомерСтрокиРасширеннаяПодсказка" id="32"/>
+								</LabelField>
+								<InputField name="ПорядокПодразделенийОрганизацийОрганизация" id="33">
+									<DataPath>Объект.ПорядокПодразделенийОрганизаций.Организация</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ПорядокПодразделенийОрганизацийОрганизацияКонтекстноеМеню" id="34"/>
+									<ExtendedTooltip name="ПорядокПодразделенийОрганизацийОрганизацияРасширеннаяПодсказка" id="35"/>
+								</InputField>
+								<InputField name="ПорядокПодразделенийОрганизацийПодразделениеОрганизации" id="36">
+									<DataPath>Объект.ПорядокПодразделенийОрганизаций.ПодразделениеОрганизации</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ПорядокПодразделенийОрганизацийПодразделениеОрганизацииКонтекстноеМеню" id="37"/>
+									<ExtendedTooltip name="ПорядокПодразделенийОрганизацийПодразделениеОрганизацииРасширеннаяПодсказка" id="38"/>
+								</InputField>
+								<InputField name="ПорядокПодразделенийОрганизацийПорядок" id="39">
+									<DataPath>Объект.ПорядокПодразделенийОрганизаций.Порядок</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ПорядокПодразделенийОрганизацийПорядокКонтекстноеМеню" id="40"/>
+									<ExtendedTooltip name="ПорядокПодразделенийОрганизацийПорядокРасширеннаяПодсказка" id="41"/>
+								</InputField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+				<Page name="ГруппаСостояниеРаботниковОрганизаций" id="42">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Состояние работников организаций</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="ГруппаСостояниеРаботниковОрганизацийРасширеннаяПодсказка" id="43"/>
+					<ChildItems>
+						<Table name="СостояниеРаботниковОрганизаций" id="44">
+							<Representation>List</Representation>
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<DataPath>Объект.СостояниеРаботниковОрганизаций</DataPath>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="СостояниеРаботниковОрганизацийКонтекстноеМеню" id="45"/>
+							<AutoCommandBar name="СостояниеРаботниковОрганизацийКоманднаяПанель" id="46"/>
+							<ExtendedTooltip name="СостояниеРаботниковОрганизацийРасширеннаяПодсказка" id="47"/>
+							<SearchStringAddition name="СостояниеРаботниковОрганизацийСтрокаПоиска" id="48">
+								<AdditionSource>
+									<Item>СостояниеРаботниковОрганизаций</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="СостояниеРаботниковОрганизацийСтрокаПоискаКонтекстноеМеню" id="49"/>
+								<ExtendedTooltip name="СостояниеРаботниковОрганизацийСтрокаПоискаРасширеннаяПодсказка" id="50"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="СостояниеРаботниковОрганизацийСостояниеПросмотра" id="51">
+								<AdditionSource>
+									<Item>СостояниеРаботниковОрганизаций</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="СостояниеРаботниковОрганизацийСостояниеПросмотраКонтекстноеМеню" id="52"/>
+								<ExtendedTooltip name="СостояниеРаботниковОрганизацийСостояниеПросмотраРасширеннаяПодсказка" id="53"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="СостояниеРаботниковОрганизацийУправлениеПоиском" id="54">
+								<AdditionSource>
+									<Item>СостояниеРаботниковОрганизаций</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="СостояниеРаботниковОрганизацийУправлениеПоискомКонтекстноеМеню" id="55"/>
+								<ExtendedTooltip name="СостояниеРаботниковОрганизацийУправлениеПоискомРасширеннаяПодсказка" id="56"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<LabelField name="СостояниеРаботниковОрганизацийНомерСтроки" id="57">
+									<DataPath>Объект.СостояниеРаботниковОрганизаций.LineNumber</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="СостояниеРаботниковОрганизацийНомерСтрокиКонтекстноеМеню" id="58"/>
+									<ExtendedTooltip name="СостояниеРаботниковОрганизацийНомерСтрокиРасширеннаяПодсказка" id="59"/>
+								</LabelField>
+								<InputField name="СостояниеРаботниковОрганизацийОрганизация" id="60">
+									<DataPath>Объект.СостояниеРаботниковОрганизаций.Организация</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="СостояниеРаботниковОрганизацийОрганизацияКонтекстноеМеню" id="61"/>
+									<ExtendedTooltip name="СостояниеРаботниковОрганизацийОрганизацияРасширеннаяПодсказка" id="62"/>
+								</InputField>
+								<InputField name="СостояниеРаботниковОрганизацийСотрудник" id="63">
+									<DataPath>Объект.СостояниеРаботниковОрганизаций.Сотрудник</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="СостояниеРаботниковОрганизацийСотрудникКонтекстноеМеню" id="64"/>
+									<ExtendedTooltip name="СостояниеРаботниковОрганизацийСотрудникРасширеннаяПодсказка" id="65"/>
+								</InputField>
+								<InputField name="СостояниеРаботниковОрганизацийПериодНачала" id="66">
+									<DataPath>Объект.СостояниеРаботниковОрганизаций.ПериодНачала</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="СостояниеРаботниковОрганизацийПериодНачалаКонтекстноеМеню" id="67"/>
+									<ExtendedTooltip name="СостояниеРаботниковОрганизацийПериодНачалаРасширеннаяПодсказка" id="68"/>
+								</InputField>
+								<InputField name="СостояниеРаботниковОрганизацийСостояние" id="69">
+									<DataPath>Объект.СостояниеРаботниковОрганизаций.Состояние</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="СостояниеРаботниковОрганизацийСостояниеКонтекстноеМеню" id="70"/>
+									<ExtendedTooltip name="СостояниеРаботниковОрганизацийСостояниеРасширеннаяПодсказка" id="71"/>
+								</InputField>
+								<InputField name="СостояниеРаботниковОрганизацийСостояниеЗавершения" id="72">
+									<DataPath>Объект.СостояниеРаботниковОрганизаций.СостояниеЗавершения</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="СостояниеРаботниковОрганизацийСостояниеЗавершенияКонтекстноеМеню" id="73"/>
+									<ExtendedTooltip name="СостояниеРаботниковОрганизацийСостояниеЗавершенияРасширеннаяПодсказка" id="74"/>
+								</InputField>
+								<InputField name="СостояниеРаботниковОрганизацийПериодЗавершения" id="75">
+									<DataPath>Объект.СостояниеРаботниковОрганизаций.ПериодЗавершения</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="СостояниеРаботниковОрганизацийПериодЗавершенияКонтекстноеМеню" id="76"/>
+									<ExtendedTooltip name="СостояниеРаботниковОрганизацийПериодЗавершенияРасширеннаяПодсказка" id="77"/>
+								</InputField>
+								<InputField name="СостояниеРаботниковОрганизацийСостояниеПорядок" id="78">
+									<DataPath>Объект.СостояниеРаботниковОрганизаций.СостояниеПорядок</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="СостояниеРаботниковОрганизацийСостояниеПорядокКонтекстноеМеню" id="79"/>
+									<ExtendedTooltip name="СостояниеРаботниковОрганизацийСостояниеПорядокРасширеннаяПодсказка" id="80"/>
+								</InputField>
+								<InputField name="СостояниеРаботниковОрганизацийПериод" id="81">
+									<DataPath>Объект.СостояниеРаботниковОрганизаций.Период</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="СостояниеРаботниковОрганизацийПериодКонтекстноеМеню" id="82"/>
+									<ExtendedTooltip name="СостояниеРаботниковОрганизацийПериодРасширеннаяПодсказка" id="83"/>
+								</InputField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+				<Page name="ГруппаСотрудникиОсвободившиеСтавкиВОрганизациях" id="84">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Сотрудники освободившие ставки в организациях (УРГЮУ)</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="ГруппаСотрудникиОсвободившиеСтавкиВОрганизацияхРасширеннаяПодсказка" id="85"/>
+					<ChildItems>
+						<Table name="СотрудникиОсвободившиеСтавкиВОрганизациях" id="86">
+							<Representation>List</Representation>
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<DataPath>Объект.СотрудникиОсвободившиеСтавкиВОрганизациях</DataPath>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="СотрудникиОсвободившиеСтавкиВОрганизацияхКонтекстноеМеню" id="87"/>
+							<AutoCommandBar name="СотрудникиОсвободившиеСтавкиВОрганизацияхКоманднаяПанель" id="88"/>
+							<ExtendedTooltip name="СотрудникиОсвободившиеСтавкиВОрганизацияхРасширеннаяПодсказка" id="89"/>
+							<SearchStringAddition name="СотрудникиОсвободившиеСтавкиВОрганизацияхСтрокаПоиска" id="90">
+								<AdditionSource>
+									<Item>СотрудникиОсвободившиеСтавкиВОрганизациях</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="СотрудникиОсвободившиеСтавкиВОрганизацияхСтрокаПоискаКонтекстноеМеню" id="91"/>
+								<ExtendedTooltip name="СотрудникиОсвободившиеСтавкиВОрганизацияхСтрокаПоискаРасширеннаяПодсказка" id="92"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="СотрудникиОсвободившиеСтавкиВОрганизацияхСостояниеПросмотра" id="93">
+								<AdditionSource>
+									<Item>СотрудникиОсвободившиеСтавкиВОрганизациях</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="СотрудникиОсвободившиеСтавкиВОрганизацияхСостояниеПросмотраКонтекстноеМеню" id="94"/>
+								<ExtendedTooltip name="СотрудникиОсвободившиеСтавкиВОрганизацияхСостояниеПросмотраРасширеннаяПодсказка" id="95"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="СотрудникиОсвободившиеСтавкиВОрганизацияхУправлениеПоиском" id="96">
+								<AdditionSource>
+									<Item>СотрудникиОсвободившиеСтавкиВОрганизациях</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="СотрудникиОсвободившиеСтавкиВОрганизацияхУправлениеПоискомКонтекстноеМеню" id="97"/>
+								<ExtendedTooltip name="СотрудникиОсвободившиеСтавкиВОрганизацияхУправлениеПоискомРасширеннаяПодсказка" id="98"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<LabelField name="СотрудникиОсвободившиеСтавкиВОрганизацияхНомерСтроки" id="99">
+									<DataPath>Объект.СотрудникиОсвободившиеСтавкиВОрганизациях.LineNumber</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="СотрудникиОсвободившиеСтавкиВОрганизацияхНомерСтрокиКонтекстноеМеню" id="100"/>
+									<ExtendedTooltip name="СотрудникиОсвободившиеСтавкиВОрганизацияхНомерСтрокиРасширеннаяПодсказка" id="101"/>
+								</LabelField>
+								<InputField name="СотрудникиОсвободившиеСтавкиВОрганизацияхОрганизация" id="102">
+									<DataPath>Объект.СотрудникиОсвободившиеСтавкиВОрганизациях.Организация</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="СотрудникиОсвободившиеСтавкиВОрганизацияхОрганизацияКонтекстноеМеню" id="103"/>
+									<ExtendedTooltip name="СотрудникиОсвободившиеСтавкиВОрганизацияхОрганизацияРасширеннаяПодсказка" id="104"/>
+								</InputField>
+								<InputField name="СотрудникиОсвободившиеСтавкиВОрганизацияхСотрудник" id="105">
+									<DataPath>Объект.СотрудникиОсвободившиеСтавкиВОрганизациях.Сотрудник</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="СотрудникиОсвободившиеСтавкиВОрганизацияхСотрудникКонтекстноеМеню" id="106"/>
+									<ExtendedTooltip name="СотрудникиОсвободившиеСтавкиВОрганизацияхСотрудникРасширеннаяПодсказка" id="107"/>
+								</InputField>
+								<InputField name="СотрудникиОсвободившиеСтавкиВОрганизацияхПериодНачала" id="108">
+									<DataPath>Объект.СотрудникиОсвободившиеСтавкиВОрганизациях.ПериодНачала</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="СотрудникиОсвободившиеСтавкиВОрганизацияхПериодНачалаКонтекстноеМеню" id="109"/>
+									<ExtendedTooltip name="СотрудникиОсвободившиеСтавкиВОрганизацияхПериодНачалаРасширеннаяПодсказка" id="110"/>
+								</InputField>
+								<CheckBoxField name="СотрудникиОсвободившиеСтавкиВОрганизацияхОсвобождатьСтавку" id="111">
+									<DataPath>Объект.СотрудникиОсвободившиеСтавкиВОрганизациях.ОсвобождатьСтавку</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="СотрудникиОсвободившиеСтавкиВОрганизацияхОсвобождатьСтавкуКонтекстноеМеню" id="112"/>
+									<ExtendedTooltip name="СотрудникиОсвободившиеСтавкиВОрганизацияхОсвобождатьСтавкуРасширеннаяПодсказка" id="113"/>
+								</CheckBoxField>
+								<InputField name="СотрудникиОсвободившиеСтавкиВОрганизацияхПериодЗавершения" id="114">
+									<DataPath>Объект.СотрудникиОсвободившиеСтавкиВОрганизациях.ПериодЗавершения</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="СотрудникиОсвободившиеСтавкиВОрганизацияхПериодЗавершенияКонтекстноеМеню" id="115"/>
+									<ExtendedTooltip name="СотрудникиОсвободившиеСтавкиВОрганизацияхПериодЗавершенияРасширеннаяПодсказка" id="116"/>
+								</InputField>
+								<CheckBoxField name="СотрудникиОсвободившиеСтавкиВОрганизацияхОсвобождатьСтавкуЗавершения" id="117">
+									<DataPath>Объект.СотрудникиОсвободившиеСтавкиВОрганизациях.ОсвобождатьСтавкуЗавершения</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="СотрудникиОсвободившиеСтавкиВОрганизацияхОсвобождатьСтавкуЗавершенияКонтекстноеМеню" id="118"/>
+									<ExtendedTooltip name="СотрудникиОсвободившиеСтавкиВОрганизацияхОсвобождатьСтавкуЗавершенияРасширеннаяПодсказка" id="119"/>
+								</CheckBoxField>
+								<InputField name="СотрудникиОсвободившиеСтавкиВОрганизацияхПериод" id="120">
+									<DataPath>Объект.СотрудникиОсвободившиеСтавкиВОрганизациях.Период</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="СотрудникиОсвободившиеСтавкиВОрганизацияхПериодКонтекстноеМеню" id="121"/>
+									<ExtendedTooltip name="СотрудникиОсвободившиеСтавкиВОрганизацияхПериодРасширеннаяПодсказка" id="122"/>
+								</InputField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+				<Page name="ГруппаШтатноеРасписаниеОрганизаций" id="123">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Штатное расписание организаций (УРГЮУ)</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="ГруппаШтатноеРасписаниеОрганизацийРасширеннаяПодсказка" id="124"/>
+					<ChildItems>
+						<Table name="ШтатноеРасписаниеОрганизаций" id="125">
+							<Representation>List</Representation>
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<DataPath>Объект.ШтатноеРасписаниеОрганизаций</DataPath>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="ШтатноеРасписаниеОрганизацийКонтекстноеМеню" id="126"/>
+							<AutoCommandBar name="ШтатноеРасписаниеОрганизацийКоманднаяПанель" id="127"/>
+							<ExtendedTooltip name="ШтатноеРасписаниеОрганизацийРасширеннаяПодсказка" id="128"/>
+							<SearchStringAddition name="ШтатноеРасписаниеОрганизацийСтрокаПоиска" id="129">
+								<AdditionSource>
+									<Item>ШтатноеРасписаниеОрганизаций</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ШтатноеРасписаниеОрганизацийСтрокаПоискаКонтекстноеМеню" id="130"/>
+								<ExtendedTooltip name="ШтатноеРасписаниеОрганизацийСтрокаПоискаРасширеннаяПодсказка" id="131"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="ШтатноеРасписаниеОрганизацийСостояниеПросмотра" id="132">
+								<AdditionSource>
+									<Item>ШтатноеРасписаниеОрганизаций</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ШтатноеРасписаниеОрганизацийСостояниеПросмотраКонтекстноеМеню" id="133"/>
+								<ExtendedTooltip name="ШтатноеРасписаниеОрганизацийСостояниеПросмотраРасширеннаяПодсказка" id="134"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="ШтатноеРасписаниеОрганизацийУправлениеПоиском" id="135">
+								<AdditionSource>
+									<Item>ШтатноеРасписаниеОрганизаций</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="ШтатноеРасписаниеОрганизацийУправлениеПоискомКонтекстноеМеню" id="136"/>
+								<ExtendedTooltip name="ШтатноеРасписаниеОрганизацийУправлениеПоискомРасширеннаяПодсказка" id="137"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<LabelField name="ШтатноеРасписаниеОрганизацийНомерСтроки" id="138">
+									<DataPath>Объект.ШтатноеРасписаниеОрганизаций.LineNumber</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ШтатноеРасписаниеОрганизацийНомерСтрокиКонтекстноеМеню" id="139"/>
+									<ExtendedTooltip name="ШтатноеРасписаниеОрганизацийНомерСтрокиРасширеннаяПодсказка" id="140"/>
+								</LabelField>
+								<InputField name="ШтатноеРасписаниеОрганизацийПодразделениеОрганизации" id="141">
+									<DataPath>Объект.ШтатноеРасписаниеОрганизаций.ПодразделениеОрганизации</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ШтатноеРасписаниеОрганизацийПодразделениеОрганизацииКонтекстноеМеню" id="142"/>
+									<ExtendedTooltip name="ШтатноеРасписаниеОрганизацийПодразделениеОрганизацииРасширеннаяПодсказка" id="143"/>
+								</InputField>
+								<InputField name="ШтатноеРасписаниеОрганизацийДолжность" id="144">
+									<DataPath>Объект.ШтатноеРасписаниеОрганизаций.Должность</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ШтатноеРасписаниеОрганизацийДолжностьКонтекстноеМеню" id="145"/>
+									<ExtendedTooltip name="ШтатноеРасписаниеОрганизацийДолжностьРасширеннаяПодсказка" id="146"/>
+								</InputField>
+								<InputField name="ШтатноеРасписаниеОрганизацийКоличествоСтавокБюджет" id="147">
+									<DataPath>Объект.ШтатноеРасписаниеОрганизаций.КоличествоСтавокБюджет</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ШтатноеРасписаниеОрганизацийКоличествоСтавокБюджетКонтекстноеМеню" id="148"/>
+									<ExtendedTooltip name="ШтатноеРасписаниеОрганизацийКоличествоСтавокБюджетРасширеннаяПодсказка" id="149"/>
+								</InputField>
+								<InputField name="ШтатноеРасписаниеОрганизацийКоличествоСтавокВнебюджет" id="150">
+									<DataPath>Объект.ШтатноеРасписаниеОрганизаций.КоличествоСтавокВнебюджет</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ШтатноеРасписаниеОрганизацийКоличествоСтавокВнебюджетКонтекстноеМеню" id="151"/>
+									<ExtendedTooltip name="ШтатноеРасписаниеОрганизацийКоличествоСтавокВнебюджетРасширеннаяПодсказка" id="152"/>
+								</InputField>
+								<InputField name="ШтатноеРасписаниеОрганизацийКоличествоСтавокИныеЦели" id="153">
+									<DataPath>Объект.ШтатноеРасписаниеОрганизаций.КоличествоСтавокИныеЦели</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ШтатноеРасписаниеОрганизацийКоличествоСтавокИныеЦелиКонтекстноеМеню" id="154"/>
+									<ExtendedTooltip name="ШтатноеРасписаниеОрганизацийКоличествоСтавокИныеЦелиРасширеннаяПодсказка" id="155"/>
+								</InputField>
+								<InputField name="ШтатноеРасписаниеОрганизацийМесячнаяСтавка" id="156">
+									<DataPath>Объект.ШтатноеРасписаниеОрганизаций.МесячнаяСтавка</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ШтатноеРасписаниеОрганизацийМесячнаяСтавкаКонтекстноеМеню" id="157"/>
+									<ExtendedTooltip name="ШтатноеРасписаниеОрганизацийМесячнаяСтавкаРасширеннаяПодсказка" id="158"/>
+								</InputField>
+								<InputField name="ШтатноеРасписаниеОрганизацийНадбавкаКФО" id="159">
+									<DataPath>Объект.ШтатноеРасписаниеОрганизаций.НадбавкаКФО</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ШтатноеРасписаниеОрганизацийНадбавкаКФОКонтекстноеМеню" id="160"/>
+									<ExtendedTooltip name="ШтатноеРасписаниеОрганизацийНадбавкаКФОРасширеннаяПодсказка" id="161"/>
+								</InputField>
+								<InputField name="ШтатноеРасписаниеОрганизацийПорядок" id="162">
+									<DataPath>Объект.ШтатноеРасписаниеОрганизаций.Порядок</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ШтатноеРасписаниеОрганизацийПорядокКонтекстноеМеню" id="163"/>
+									<ExtendedTooltip name="ШтатноеРасписаниеОрганизацийПорядокРасширеннаяПодсказка" id="164"/>
+								</InputField>
+								<InputField name="ШтатноеРасписаниеОрганизацийПорядокПодразделение" id="165">
+									<DataPath>Объект.ШтатноеРасписаниеОрганизаций.ПорядокПодразделение</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ШтатноеРасписаниеОрганизацийПорядокПодразделениеКонтекстноеМеню" id="166"/>
+									<ExtendedTooltip name="ШтатноеРасписаниеОрганизацийПорядокПодразделениеРасширеннаяПодсказка" id="167"/>
+								</InputField>
+								<InputField name="ШтатноеРасписаниеОрганизацийКФОПорядок" id="168">
+									<DataPath>Объект.ШтатноеРасписаниеОрганизаций.КФОПорядок</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ШтатноеРасписаниеОрганизацийКФОПорядокКонтекстноеМеню" id="169"/>
+									<ExtendedTooltip name="ШтатноеРасписаниеОрганизацийКФОПорядокРасширеннаяПодсказка" id="170"/>
+								</InputField>
+								<InputField name="ШтатноеРасписаниеОрганизацийПериод" id="171">
+									<DataPath>Объект.ШтатноеРасписаниеОрганизаций.Период</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ШтатноеРасписаниеОрганизацийПериодКонтекстноеМеню" id="172"/>
+									<ExtendedTooltip name="ШтатноеРасписаниеОрганизацийПериодРасширеннаяПодсказка" id="173"/>
+								</InputField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+				<Page name="ГруппаПлановыеНачисленияРаботниковОрганизаций" id="174">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Плановые начисления работников организаций (УРГЮУ)</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="ГруппаПлановыеНачисленияРаботниковОрганизацийРасширеннаяПодсказка" id="175"/>
+					<ChildItems>
+						<Table name="ПлановыеНачисленияРаботниковОрганизаций" id="176">
+							<Representation>List</Representation>
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<DataPath>Объект.ПлановыеНачисленияРаботниковОрганизаций</DataPath>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="ПлановыеНачисленияРаботниковОрганизацийКонтекстноеМеню" id="177"/>
+							<AutoCommandBar name="ПлановыеНачисленияРаботниковОрганизацийКоманднаяПанель" id="178"/>
+							<ExtendedTooltip name="ПлановыеНачисленияРаботниковОрганизацийРасширеннаяПодсказка" id="179"/>
+							<SearchStringAddition name="ПлановыеНачисленияРаботниковОрганизацийСтрокаПоиска" id="180">
+								<AdditionSource>
+									<Item>ПлановыеНачисленияРаботниковОрганизаций</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ПлановыеНачисленияРаботниковОрганизацийСтрокаПоискаКонтекстноеМеню" id="181"/>
+								<ExtendedTooltip name="ПлановыеНачисленияРаботниковОрганизацийСтрокаПоискаРасширеннаяПодсказка" id="182"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="ПлановыеНачисленияРаботниковОрганизацийСостояниеПросмотра" id="183">
+								<AdditionSource>
+									<Item>ПлановыеНачисленияРаботниковОрганизаций</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ПлановыеНачисленияРаботниковОрганизацийСостояниеПросмотраКонтекстноеМеню" id="184"/>
+								<ExtendedTooltip name="ПлановыеНачисленияРаботниковОрганизацийСостояниеПросмотраРасширеннаяПодсказка" id="185"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="ПлановыеНачисленияРаботниковОрганизацийУправлениеПоиском" id="186">
+								<AdditionSource>
+									<Item>ПлановыеНачисленияРаботниковОрганизаций</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="ПлановыеНачисленияРаботниковОрганизацийУправлениеПоискомКонтекстноеМеню" id="187"/>
+								<ExtendedTooltip name="ПлановыеНачисленияРаботниковОрганизацийУправлениеПоискомРасширеннаяПодсказка" id="188"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<LabelField name="ПлановыеНачисленияРаботниковОрганизацийНомерСтроки" id="189">
+									<DataPath>Объект.ПлановыеНачисленияРаботниковОрганизаций.LineNumber</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ПлановыеНачисленияРаботниковОрганизацийНомерСтрокиКонтекстноеМеню" id="190"/>
+									<ExtendedTooltip name="ПлановыеНачисленияРаботниковОрганизацийНомерСтрокиРасширеннаяПодсказка" id="191"/>
+								</LabelField>
+								<InputField name="ПлановыеНачисленияРаботниковОрганизацийПериод" id="258">
+									<DataPath>Объект.ПлановыеНачисленияРаботниковОрганизаций.Период</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ПлановыеНачисленияРаботниковОрганизацийПериодКонтекстноеМеню" id="259"/>
+									<ExtendedTooltip name="ПлановыеНачисленияРаботниковОрганизацийПериодРасширеннаяПодсказка" id="260"/>
+								</InputField>
+								<InputField name="ПлановыеНачисленияРаботниковОрганизацийОрганизация" id="192">
+									<DataPath>Объект.ПлановыеНачисленияРаботниковОрганизаций.Организация</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ПлановыеНачисленияРаботниковОрганизацийОрганизацияКонтекстноеМеню" id="193"/>
+									<ExtendedTooltip name="ПлановыеНачисленияРаботниковОрганизацийОрганизацияРасширеннаяПодсказка" id="194"/>
+								</InputField>
+								<InputField name="ПлановыеНачисленияРаботниковОрганизацийСотрудник" id="195">
+									<DataPath>Объект.ПлановыеНачисленияРаботниковОрганизаций.Сотрудник</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ПлановыеНачисленияРаботниковОрганизацийСотрудникКонтекстноеМеню" id="196"/>
+									<ExtendedTooltip name="ПлановыеНачисленияРаботниковОрганизацийСотрудникРасширеннаяПодсказка" id="197"/>
+								</InputField>
+								<InputField name="ПлановыеНачисленияРаботниковОрганизацийВидРасчетаИзмерение" id="423">
+									<DataPath>Объект.ПлановыеНачисленияРаботниковОрганизаций.ВидРасчетаИзмерение</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ПлановыеНачисленияРаботниковОрганизацийВидРасчетаИзмерениеКонтекстноеМеню" id="424"/>
+									<ExtendedTooltip name="ПлановыеНачисленияРаботниковОрганизацийВидРасчетаИзмерениеРасширеннаяПодсказка" id="425"/>
+								</InputField>
+								<InputField name="ПлановыеНачисленияРаботниковОрганизацийДокументОснование" id="426">
+									<DataPath>Объект.ПлановыеНачисленияРаботниковОрганизаций.ДокументОснование</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ПлановыеНачисленияРаботниковОрганизацийДокументОснованиеКонтекстноеМеню" id="427"/>
+									<ExtendedTooltip name="ПлановыеНачисленияРаботниковОрганизацийДокументОснованиеРасширеннаяПодсказка" id="428"/>
+								</InputField>
+								<InputField name="ПлановыеНачисленияРаботниковОрганизацийДокумент" id="207">
+									<DataPath>Объект.ПлановыеНачисленияРаботниковОрганизаций.Документ</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ПлановыеНачисленияРаботниковОрганизацийДокументКонтекстноеМеню" id="208"/>
+									<ExtendedTooltip name="ПлановыеНачисленияРаботниковОрганизацийДокументРасширеннаяПодсказка" id="209"/>
+								</InputField>
+								<CheckBoxField name="ПлановыеНачисленияРаботниковОрганизацийДополнительнаяРабота" id="204">
+									<DataPath>Объект.ПлановыеНачисленияРаботниковОрганизаций.ДополнительнаяРабота</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="ПлановыеНачисленияРаботниковОрганизацийДополнительнаяРаботаКонтекстноеМеню" id="205"/>
+									<ExtendedTooltip name="ПлановыеНачисленияРаботниковОрганизацийДополнительнаяРаботаРасширеннаяПодсказка" id="206"/>
+								</CheckBoxField>
+								<InputField name="ПлановыеНачисленияРаботниковОрганизацийКФО" id="201">
+									<DataPath>Объект.ПлановыеНачисленияРаботниковОрганизаций.КФО</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ПлановыеНачисленияРаботниковОрганизацийКФОКонтекстноеМеню" id="202"/>
+									<ExtendedTooltip name="ПлановыеНачисленияРаботниковОрганизацийКФОРасширеннаяПодсказка" id="203"/>
+								</InputField>
+								<InputField name="ПлановыеНачисленияРаботниковОрганизацийДоговор" id="198">
+									<DataPath>Объект.ПлановыеНачисленияРаботниковОрганизаций.Договор</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ПлановыеНачисленияРаботниковОрганизацийДоговорКонтекстноеМеню" id="199"/>
+									<ExtendedTooltip name="ПлановыеНачисленияРаботниковОрганизацийДоговорРасширеннаяПодсказка" id="200"/>
+								</InputField>
+								<InputField name="ПлановыеНачисленияРаботниковОрганизацийВидРасчета" id="210">
+									<DataPath>Объект.ПлановыеНачисленияРаботниковОрганизаций.ВидРасчета</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ПлановыеНачисленияРаботниковОрганизацийВидРасчетаКонтекстноеМеню" id="211"/>
+									<ExtendedTooltip name="ПлановыеНачисленияРаботниковОрганизацийВидРасчетаРасширеннаяПодсказка" id="212"/>
+								</InputField>
+								<InputField name="ПлановыеНачисленияРаботниковОрганизацийДатаДокумента" id="213">
+									<DataPath>Объект.ПлановыеНачисленияРаботниковОрганизаций.ДатаДокумента</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ПлановыеНачисленияРаботниковОрганизацийДатаДокументаКонтекстноеМеню" id="214"/>
+									<ExtendedTooltip name="ПлановыеНачисленияРаботниковОрганизацийДатаДокументаРасширеннаяПодсказка" id="215"/>
+								</InputField>
+								<InputField name="ПлановыеНачисленияРаботниковОрганизацийПоказатель1" id="216">
+									<DataPath>Объект.ПлановыеНачисленияРаботниковОрганизаций.Показатель1</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ПлановыеНачисленияРаботниковОрганизацийПоказатель1КонтекстноеМеню" id="217"/>
+									<ExtendedTooltip name="ПлановыеНачисленияРаботниковОрганизацийПоказатель1РасширеннаяПодсказка" id="218"/>
+								</InputField>
+								<InputField name="ПлановыеНачисленияРаботниковОрганизацийПериодЗавершения" id="219">
+									<DataPath>Объект.ПлановыеНачисленияРаботниковОрганизаций.ПериодЗавершения</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ПлановыеНачисленияРаботниковОрганизацийПериодЗавершенияКонтекстноеМеню" id="220"/>
+									<ExtendedTooltip name="ПлановыеНачисленияРаботниковОрганизацийПериодЗавершенияРасширеннаяПодсказка" id="221"/>
+								</InputField>
+								<InputField name="ПлановыеНачисленияРаботниковОрганизацийДействие" id="222">
+									<DataPath>Объект.ПлановыеНачисленияРаботниковОрганизаций.Действие</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ПлановыеНачисленияРаботниковОрганизацийДействиеКонтекстноеМеню" id="223"/>
+									<ExtendedTooltip name="ПлановыеНачисленияРаботниковОрганизацийДействиеРасширеннаяПодсказка" id="224"/>
+								</InputField>
+								<InputField name="ПлановыеНачисленияРаботниковОрганизацийДействиеЗавершения" id="225">
+									<DataPath>Объект.ПлановыеНачисленияРаботниковОрганизаций.ДействиеЗавершения</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ПлановыеНачисленияРаботниковОрганизацийДействиеЗавершенияКонтекстноеМеню" id="226"/>
+									<ExtendedTooltip name="ПлановыеНачисленияРаботниковОрганизацийДействиеЗавершенияРасширеннаяПодсказка" id="227"/>
+								</InputField>
+								<InputField name="ПлановыеНачисленияРаботниковОрганизацийСпособРасчета" id="228">
+									<DataPath>Объект.ПлановыеНачисленияРаботниковОрганизаций.СпособРасчета</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ПлановыеНачисленияРаботниковОрганизацийСпособРасчетаКонтекстноеМеню" id="229"/>
+									<ExtendedTooltip name="ПлановыеНачисленияРаботниковОрганизацийСпособРасчетаРасширеннаяПодсказка" id="230"/>
+								</InputField>
+								<InputField name="ПлановыеНачисленияРаботниковОрганизацийПунктПоложения" id="231">
+									<DataPath>Объект.ПлановыеНачисленияРаботниковОрганизаций.ПунктПоложения</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ПлановыеНачисленияРаботниковОрганизацийПунктПоложенияКонтекстноеМеню" id="232"/>
+									<ExtendedTooltip name="ПлановыеНачисленияРаботниковОрганизацийПунктПоложенияРасширеннаяПодсказка" id="233"/>
+								</InputField>
+								<InputField name="ПлановыеНачисленияРаботниковОрганизацийНадбавкаВидРасчетаКФО" id="234">
+									<DataPath>Объект.ПлановыеНачисленияРаботниковОрганизаций.НадбавкаВидРасчетаКФО</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ПлановыеНачисленияРаботниковОрганизацийНадбавкаВидРасчетаКФОКонтекстноеМеню" id="235"/>
+									<ExtendedTooltip name="ПлановыеНачисленияРаботниковОрганизацийНадбавкаВидРасчетаКФОРасширеннаяПодсказка" id="236"/>
+								</InputField>
+								<InputField name="ПлановыеНачисленияРаботниковОрганизацийНадбавкаВидРасчетаПредставление" id="237">
+									<DataPath>Объект.ПлановыеНачисленияРаботниковОрганизаций.НадбавкаВидРасчетаПредставление</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ПлановыеНачисленияРаботниковОрганизацийНадбавкаВидРасчетаПредставлениеКонтекстноеМеню" id="238"/>
+									<ExtendedTooltip name="ПлановыеНачисленияРаботниковОрганизацийНадбавкаВидРасчетаПредставлениеРасширеннаяПодсказка" id="239"/>
+								</InputField>
+								<InputField name="ПлановыеНачисленияРаботниковОрганизацийНадбавкаВидРасчетаКод" id="240">
+									<DataPath>Объект.ПлановыеНачисленияРаботниковОрганизаций.НадбавкаВидРасчетаКод</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ПлановыеНачисленияРаботниковОрганизацийНадбавкаВидРасчетаКодКонтекстноеМеню" id="241"/>
+									<ExtendedTooltip name="ПлановыеНачисленияРаботниковОрганизацийНадбавкаВидРасчетаКодРасширеннаяПодсказка" id="242"/>
+								</InputField>
+								<InputField name="ПлановыеНачисленияРаботниковОрганизацийНадбавкаВидРасчетаПорядок" id="243">
+									<DataPath>Объект.ПлановыеНачисленияРаботниковОрганизаций.НадбавкаВидРасчетаПорядок</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ПлановыеНачисленияРаботниковОрганизацийНадбавкаВидРасчетаПорядокКонтекстноеМеню" id="244"/>
+									<ExtendedTooltip name="ПлановыеНачисленияРаботниковОрганизацийНадбавкаВидРасчетаПорядокРасширеннаяПодсказка" id="245"/>
+								</InputField>
+								<InputField name="ПлановыеНачисленияРаботниковОрганизацийНадбавкаВидРасчетаПунктПоложения" id="246">
+									<DataPath>Объект.ПлановыеНачисленияРаботниковОрганизаций.НадбавкаВидРасчетаПунктПоложения</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ПлановыеНачисленияРаботниковОрганизацийНадбавкаВидРасчетаПунктПоложенияКонтекстноеМеню" id="247"/>
+									<ExtendedTooltip name="ПлановыеНачисленияРаботниковОрганизацийНадбавкаВидРасчетаПунктПоложенияРасширеннаяПодсказка" id="248"/>
+								</InputField>
+								<InputField name="ПлановыеНачисленияРаботниковОрганизацийНадбавкаВидРасчетаПунктПоложенияПредставление" id="249">
+									<DataPath>Объект.ПлановыеНачисленияРаботниковОрганизаций.НадбавкаВидРасчетаПунктПоложенияПредставление</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ПлановыеНачисленияРаботниковОрганизацийНадбавкаВидРасчетаПунктПоложенияПредставлениеКонтекстноеМеню" id="250"/>
+									<ExtendedTooltip name="ПлановыеНачисленияРаботниковОрганизацийНадбавкаВидРасчетаПунктПоложенияПредставлениеРасширеннаяПодсказка" id="251"/>
+								</InputField>
+								<InputField name="ПлановыеНачисленияРаботниковОрганизацийНадбавкаВидРасчетаХарактерВыплаты" id="252">
+									<DataPath>Объект.ПлановыеНачисленияРаботниковОрганизаций.НадбавкаВидРасчетаХарактерВыплаты</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ПлановыеНачисленияРаботниковОрганизацийНадбавкаВидРасчетаХарактерВыплатыКонтекстноеМеню" id="253"/>
+									<ExtendedTooltip name="ПлановыеНачисленияРаботниковОрганизацийНадбавкаВидРасчетаХарактерВыплатыРасширеннаяПодсказка" id="254"/>
+								</InputField>
+								<InputField name="ПлановыеНачисленияРаботниковОрганизацийНадбавкаКФОПорядок" id="255">
+									<DataPath>Объект.ПлановыеНачисленияРаботниковОрганизаций.НадбавкаКФОПорядок</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ПлановыеНачисленияРаботниковОрганизацийНадбавкаКФОПорядокКонтекстноеМеню" id="256"/>
+									<ExtendedTooltip name="ПлановыеНачисленияРаботниковОрганизацийНадбавкаКФОПорядокРасширеннаяПодсказка" id="257"/>
+								</InputField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+				<Page name="ГруппаРаботникиОрганизаций" id="261">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Работники организаций (УРГЮУ)</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="ГруппаРаботникиОрганизацийРасширеннаяПодсказка" id="262"/>
+					<ChildItems>
+						<Table name="РаботникиОрганизаций" id="263">
+							<Representation>List</Representation>
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<DataPath>Объект.РаботникиОрганизаций</DataPath>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="РаботникиОрганизацийКонтекстноеМеню" id="264"/>
+							<AutoCommandBar name="РаботникиОрганизацийКоманднаяПанель" id="265"/>
+							<ExtendedTooltip name="РаботникиОрганизацийРасширеннаяПодсказка" id="266"/>
+							<SearchStringAddition name="РаботникиОрганизацийСтрокаПоиска" id="267">
+								<AdditionSource>
+									<Item>РаботникиОрганизаций</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="РаботникиОрганизацийСтрокаПоискаКонтекстноеМеню" id="268"/>
+								<ExtendedTooltip name="РаботникиОрганизацийСтрокаПоискаРасширеннаяПодсказка" id="269"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="РаботникиОрганизацийСостояниеПросмотра" id="270">
+								<AdditionSource>
+									<Item>РаботникиОрганизаций</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="РаботникиОрганизацийСостояниеПросмотраКонтекстноеМеню" id="271"/>
+								<ExtendedTooltip name="РаботникиОрганизацийСостояниеПросмотраРасширеннаяПодсказка" id="272"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="РаботникиОрганизацийУправлениеПоиском" id="273">
+								<AdditionSource>
+									<Item>РаботникиОрганизаций</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="РаботникиОрганизацийУправлениеПоискомКонтекстноеМеню" id="274"/>
+								<ExtendedTooltip name="РаботникиОрганизацийУправлениеПоискомРасширеннаяПодсказка" id="275"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<LabelField name="РаботникиОрганизацийНомерСтроки" id="276">
+									<DataPath>Объект.РаботникиОрганизаций.LineNumber</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="РаботникиОрганизацийНомерСтрокиКонтекстноеМеню" id="277"/>
+									<ExtendedTooltip name="РаботникиОрганизацийНомерСтрокиРасширеннаяПодсказка" id="278"/>
+								</LabelField>
+								<InputField name="РаботникиОрганизацийОрганизация" id="279">
+									<DataPath>Объект.РаботникиОрганизаций.Организация</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="РаботникиОрганизацийОрганизацияКонтекстноеМеню" id="280"/>
+									<ExtendedTooltip name="РаботникиОрганизацийОрганизацияРасширеннаяПодсказка" id="281"/>
+								</InputField>
+								<InputField name="РаботникиОрганизацийСотрудник" id="282">
+									<DataPath>Объект.РаботникиОрганизаций.Сотрудник</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="РаботникиОрганизацийСотрудникКонтекстноеМеню" id="283"/>
+									<ExtendedTooltip name="РаботникиОрганизацийСотрудникРасширеннаяПодсказка" id="284"/>
+								</InputField>
+								<InputField name="РаботникиОрганизацийУченаяСтепень" id="432">
+									<DataPath>Объект.РаботникиОрганизаций.УченаяСтепень</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="РаботникиОрганизацийУченаяСтепеньКонтекстноеМеню" id="433"/>
+									<ExtendedTooltip name="РаботникиОрганизацийУченаяСтепеньРасширеннаяПодсказка" id="434"/>
+								</InputField>
+								<InputField name="РаботникиОрганизацийУченоеЗвание" id="435">
+									<DataPath>Объект.РаботникиОрганизаций.УченоеЗвание</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="РаботникиОрганизацийУченоеЗваниеКонтекстноеМеню" id="436"/>
+									<ExtendedTooltip name="РаботникиОрганизацийУченоеЗваниеРасширеннаяПодсказка" id="437"/>
+								</InputField>
+								<InputField name="РаботникиОрганизацийДоговор" id="285">
+									<DataPath>Объект.РаботникиОрганизаций.Договор</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="РаботникиОрганизацийДоговорКонтекстноеМеню" id="286"/>
+									<ExtendedTooltip name="РаботникиОрганизацийДоговорРасширеннаяПодсказка" id="287"/>
+								</InputField>
+								<InputField name="РаботникиОрганизацийДатаДокумента" id="288">
+									<DataPath>Объект.РаботникиОрганизаций.ДатаДокумента</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="РаботникиОрганизацийДатаДокументаКонтекстноеМеню" id="289"/>
+									<ExtendedTooltip name="РаботникиОрганизацийДатаДокументаРасширеннаяПодсказка" id="290"/>
+								</InputField>
+								<InputField name="РаботникиОрганизацийПериодЗавершения" id="291">
+									<DataPath>Объект.РаботникиОрганизаций.ПериодЗавершения</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="РаботникиОрганизацийПериодЗавершенияКонтекстноеМеню" id="292"/>
+									<ExtendedTooltip name="РаботникиОрганизацийПериодЗавершенияРасширеннаяПодсказка" id="293"/>
+								</InputField>
+								<InputField name="РаботникиОрганизацийПодразделениеОрганизации" id="294">
+									<DataPath>Объект.РаботникиОрганизаций.ПодразделениеОрганизации</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="РаботникиОрганизацийПодразделениеОрганизацииКонтекстноеМеню" id="295"/>
+									<ExtendedTooltip name="РаботникиОрганизацийПодразделениеОрганизацииРасширеннаяПодсказка" id="296"/>
+								</InputField>
+								<InputField name="РаботникиОрганизацийПодразделениеОрганизацииЗавершения" id="297">
+									<DataPath>Объект.РаботникиОрганизаций.ПодразделениеОрганизацииЗавершения</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="РаботникиОрганизацийПодразделениеОрганизацииЗавершенияКонтекстноеМеню" id="298"/>
+									<ExtendedTooltip name="РаботникиОрганизацийПодразделениеОрганизацииЗавершенияРасширеннаяПодсказка" id="299"/>
+								</InputField>
+								<InputField name="РаботникиОрганизацийДолжность" id="300">
+									<DataPath>Объект.РаботникиОрганизаций.Должность</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="РаботникиОрганизацийДолжностьКонтекстноеМеню" id="301"/>
+									<ExtendedTooltip name="РаботникиОрганизацийДолжностьРасширеннаяПодсказка" id="302"/>
+								</InputField>
+								<InputField name="РаботникиОрганизацийДолжностьЗавершения" id="303">
+									<DataPath>Объект.РаботникиОрганизаций.ДолжностьЗавершения</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="РаботникиОрганизацийДолжностьЗавершенияКонтекстноеМеню" id="304"/>
+									<ExtendedTooltip name="РаботникиОрганизацийДолжностьЗавершенияРасширеннаяПодсказка" id="305"/>
+								</InputField>
+								<InputField name="РаботникиОрганизацийКФО" id="306">
+									<DataPath>Объект.РаботникиОрганизаций.КФО</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="РаботникиОрганизацийКФОКонтекстноеМеню" id="307"/>
+									<ExtendedTooltip name="РаботникиОрганизацийКФОРасширеннаяПодсказка" id="308"/>
+								</InputField>
+								<InputField name="РаботникиОрганизацийКФОЗавершения" id="309">
+									<DataPath>Объект.РаботникиОрганизаций.КФОЗавершения</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="РаботникиОрганизацийКФОЗавершенияКонтекстноеМеню" id="310"/>
+									<ExtendedTooltip name="РаботникиОрганизацийКФОЗавершенияРасширеннаяПодсказка" id="311"/>
+								</InputField>
+								<InputField name="РаботникиОрганизацийВидЗанятости" id="312">
+									<DataPath>Объект.РаботникиОрганизаций.ВидЗанятости</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="РаботникиОрганизацийВидЗанятостиКонтекстноеМеню" id="313"/>
+									<ExtendedTooltip name="РаботникиОрганизацийВидЗанятостиРасширеннаяПодсказка" id="314"/>
+								</InputField>
+								<InputField name="РаботникиОрганизацийВидЗанятостиЗавершения" id="315">
+									<DataPath>Объект.РаботникиОрганизаций.ВидЗанятостиЗавершения</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="РаботникиОрганизацийВидЗанятостиЗавершенияКонтекстноеМеню" id="316"/>
+									<ExtendedTooltip name="РаботникиОрганизацийВидЗанятостиЗавершенияРасширеннаяПодсказка" id="317"/>
+								</InputField>
+								<InputField name="РаботникиОрганизацийЗамещениеСотрудникаПеревода" id="318">
+									<DataPath>Объект.РаботникиОрганизаций.ЗамещениеСотрудникаПеревода</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="РаботникиОрганизацийЗамещениеСотрудникаПереводаКонтекстноеМеню" id="319"/>
+									<ExtendedTooltip name="РаботникиОрганизацийЗамещениеСотрудникаПереводаРасширеннаяПодсказка" id="320"/>
+								</InputField>
+								<InputField name="РаботникиОрганизацийЗамещениеСотрудникаПереводаЗавершения" id="321">
+									<DataPath>Объект.РаботникиОрганизаций.ЗамещениеСотрудникаПереводаЗавершения</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="РаботникиОрганизацийЗамещениеСотрудникаПереводаЗавершенияКонтекстноеМеню" id="322"/>
+									<ExtendedTooltip name="РаботникиОрганизацийЗамещениеСотрудникаПереводаЗавершенияРасширеннаяПодсказка" id="323"/>
+								</InputField>
+								<InputField name="РаботникиОрганизацийЗамещениеСотрудника" id="324">
+									<DataPath>Объект.РаботникиОрганизаций.ЗамещениеСотрудника</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="РаботникиОрганизацийЗамещениеСотрудникаКонтекстноеМеню" id="325"/>
+									<ExtendedTooltip name="РаботникиОрганизацийЗамещениеСотрудникаРасширеннаяПодсказка" id="326"/>
+								</InputField>
+								<InputField name="РаботникиОрганизацийЗамещениеСотрудникаЗавершения" id="327">
+									<DataPath>Объект.РаботникиОрганизаций.ЗамещениеСотрудникаЗавершения</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="РаботникиОрганизацийЗамещениеСотрудникаЗавершенияКонтекстноеМеню" id="328"/>
+									<ExtendedTooltip name="РаботникиОрганизацийЗамещениеСотрудникаЗавершенияРасширеннаяПодсказка" id="329"/>
+								</InputField>
+								<InputField name="РаботникиОрганизацийФизлицо" id="330">
+									<DataPath>Объект.РаботникиОрганизаций.Физлицо</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="РаботникиОрганизацийФизлицоКонтекстноеМеню" id="331"/>
+									<ExtendedTooltip name="РаботникиОрганизацийФизлицоРасширеннаяПодсказка" id="332"/>
+								</InputField>
+								<InputField name="РаботникиОрганизацийЗанимаемыхСтавок" id="333">
+									<DataPath>Объект.РаботникиОрганизаций.ЗанимаемыхСтавок</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="РаботникиОрганизацийЗанимаемыхСтавокКонтекстноеМеню" id="334"/>
+									<ExtendedTooltip name="РаботникиОрганизацийЗанимаемыхСтавокРасширеннаяПодсказка" id="335"/>
+								</InputField>
+								<InputField name="РаботникиОрганизацийЗанимаемыхСтавокЗавершения" id="336">
+									<DataPath>Объект.РаботникиОрганизаций.ЗанимаемыхСтавокЗавершения</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="РаботникиОрганизацийЗанимаемыхСтавокЗавершенияКонтекстноеМеню" id="337"/>
+									<ExtendedTooltip name="РаботникиОрганизацийЗанимаемыхСтавокЗавершенияРасширеннаяПодсказка" id="338"/>
+								</InputField>
+								<InputField name="РаботникиОрганизацийГрафикРаботы" id="339">
+									<DataPath>Объект.РаботникиОрганизаций.ГрафикРаботы</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="РаботникиОрганизацийГрафикРаботыКонтекстноеМеню" id="340"/>
+									<ExtendedTooltip name="РаботникиОрганизацийГрафикРаботыРасширеннаяПодсказка" id="341"/>
+								</InputField>
+								<InputField name="РаботникиОрганизацийГрафикРаботыЗавершения" id="342">
+									<DataPath>Объект.РаботникиОрганизаций.ГрафикРаботыЗавершения</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="РаботникиОрганизацийГрафикРаботыЗавершенияКонтекстноеМеню" id="343"/>
+									<ExtendedTooltip name="РаботникиОрганизацийГрафикРаботыЗавершенияРасширеннаяПодсказка" id="344"/>
+								</InputField>
+								<InputField name="РаботникиОрганизацийПричинаИзмененияСостояния" id="345">
+									<DataPath>Объект.РаботникиОрганизаций.ПричинаИзмененияСостояния</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="РаботникиОрганизацийПричинаИзмененияСостоянияКонтекстноеМеню" id="346"/>
+									<ExtendedTooltip name="РаботникиОрганизацийПричинаИзмененияСостоянияРасширеннаяПодсказка" id="347"/>
+								</InputField>
+								<InputField name="РаботникиОрганизацийПричинаИзмененияСостоянияЗавершения" id="348">
+									<DataPath>Объект.РаботникиОрганизаций.ПричинаИзмененияСостоянияЗавершения</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="РаботникиОрганизацийПричинаИзмененияСостоянияЗавершенияКонтекстноеМеню" id="349"/>
+									<ExtendedTooltip name="РаботникиОрганизацийПричинаИзмененияСостоянияЗавершенияРасширеннаяПодсказка" id="350"/>
+								</InputField>
+								<InputField name="РаботникиОрганизацийПредставлениеСсылкиДоговор" id="351">
+									<DataPath>Объект.РаботникиОрганизаций.ПредставлениеСсылкиДоговор</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="РаботникиОрганизацийПредставлениеСсылкиДоговорКонтекстноеМеню" id="352"/>
+									<ExtendedTooltip name="РаботникиОрганизацийПредставлениеСсылкиДоговорРасширеннаяПодсказка" id="353"/>
+								</InputField>
+								<InputField name="РаботникиОрганизацийДоговорПредставление" id="354">
+									<DataPath>Объект.РаботникиОрганизаций.ДоговорПредставление</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="РаботникиОрганизацийДоговорПредставлениеКонтекстноеМеню" id="355"/>
+									<ExtendedTooltip name="РаботникиОрганизацийДоговорПредставлениеРасширеннаяПодсказка" id="356"/>
+								</InputField>
+								<InputField name="РаботникиОрганизацийДатаУвольненияСотрудника" id="357">
+									<DataPath>Объект.РаботникиОрганизаций.ДатаУвольненияСотрудника</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="РаботникиОрганизацийДатаУвольненияСотрудникаКонтекстноеМеню" id="358"/>
+									<ExtendedTooltip name="РаботникиОрганизацийДатаУвольненияСотрудникаРасширеннаяПодсказка" id="359"/>
+								</InputField>
+								<InputField name="РаботникиОрганизацийДолжностьПредставление" id="360">
+									<DataPath>Объект.РаботникиОрганизаций.ДолжностьПредставление</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="РаботникиОрганизацийДолжностьПредставлениеКонтекстноеМеню" id="361"/>
+									<ExtendedTooltip name="РаботникиОрганизацийДолжностьПредставлениеРасширеннаяПодсказка" id="362"/>
+								</InputField>
+								<InputField name="РаботникиОрганизацийДолжностьКатегорияДолжности" id="363">
+									<DataPath>Объект.РаботникиОрганизаций.ДолжностьКатегорияДолжности</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="РаботникиОрганизацийДолжностьКатегорияДолжностиКонтекстноеМеню" id="364"/>
+									<ExtendedTooltip name="РаботникиОрганизацийДолжностьКатегорияДолжностиРасширеннаяПодсказка" id="365"/>
+								</InputField>
+								<InputField name="РаботникиОрганизацийКФОПорядок" id="366">
+									<DataPath>Объект.РаботникиОрганизаций.КФОПорядок</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="РаботникиОрганизацийКФОПорядокКонтекстноеМеню" id="367"/>
+									<ExtendedTooltip name="РаботникиОрганизацийКФОПорядокРасширеннаяПодсказка" id="368"/>
+								</InputField>
+								<InputField name="РаботникиОрганизацийПКГКУ" id="369">
+									<DataPath>Объект.РаботникиОрганизаций.ПКГКУ</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="РаботникиОрганизацийПКГКУКонтекстноеМеню" id="370"/>
+									<ExtendedTooltip name="РаботникиОрганизацийПКГКУРасширеннаяПодсказка" id="371"/>
+								</InputField>
+								<InputField name="РаботникиОрганизацийПериод" id="372">
+									<DataPath>Объект.РаботникиОрганизаций.Период</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="РаботникиОрганизацийПериодКонтекстноеМеню" id="373"/>
+									<ExtendedTooltip name="РаботникиОрганизацийПериодРасширеннаяПодсказка" id="374"/>
+								</InputField>
+								<InputField name="РаботникиОрганизацийДокумент" id="420">
+									<DataPath>Объект.РаботникиОрганизаций.Документ</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="РаботникиОрганизацийДокументКонтекстноеМеню" id="421"/>
+									<ExtendedTooltip name="РаботникиОрганизацийДокументРасширеннаяПодсказка" id="422"/>
+								</InputField>
+								<CheckBoxField name="РаботникиОрганизацийРаботаетПоГрафикуНеполнойРабочейНедели" id="429">
+									<DataPath>Объект.РаботникиОрганизаций.РаботаетПоГрафикуНеполнойРабочейНедели</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="РаботникиОрганизацийРаботаетПоГрафикуНеполнойРабочейНеделиКонтекстноеМеню" id="430"/>
+									<ExtendedTooltip name="РаботникиОрганизацийРаботаетПоГрафикуНеполнойРабочейНеделиРасширеннаяПодсказка" id="431"/>
+								</CheckBoxField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+				<Page name="ГруппаБронированиеШтатныхЕдиницОрганизаций" id="375">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Бронирование штатных единиц организаций</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="ГруппаБронированиеШтатныхЕдиницОрганизацийРасширеннаяПодсказка" id="376"/>
+					<ChildItems>
+						<Table name="БронированиеШтатныхЕдиницОрганизаций" id="377">
+							<Representation>List</Representation>
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<DataPath>Объект.БронированиеШтатныхЕдиницОрганизаций</DataPath>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="БронированиеШтатныхЕдиницОрганизацийКонтекстноеМеню" id="378"/>
+							<AutoCommandBar name="БронированиеШтатныхЕдиницОрганизацийКоманднаяПанель" id="379"/>
+							<ExtendedTooltip name="БронированиеШтатныхЕдиницОрганизацийРасширеннаяПодсказка" id="380"/>
+							<SearchStringAddition name="БронированиеШтатныхЕдиницОрганизацийСтрокаПоиска" id="381">
+								<AdditionSource>
+									<Item>БронированиеШтатныхЕдиницОрганизаций</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="БронированиеШтатныхЕдиницОрганизацийСтрокаПоискаКонтекстноеМеню" id="382"/>
+								<ExtendedTooltip name="БронированиеШтатныхЕдиницОрганизацийСтрокаПоискаРасширеннаяПодсказка" id="383"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="БронированиеШтатныхЕдиницОрганизацийСостояниеПросмотра" id="384">
+								<AdditionSource>
+									<Item>БронированиеШтатныхЕдиницОрганизаций</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="БронированиеШтатныхЕдиницОрганизацийСостояниеПросмотраКонтекстноеМеню" id="385"/>
+								<ExtendedTooltip name="БронированиеШтатныхЕдиницОрганизацийСостояниеПросмотраРасширеннаяПодсказка" id="386"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="БронированиеШтатныхЕдиницОрганизацийУправлениеПоиском" id="387">
+								<AdditionSource>
+									<Item>БронированиеШтатныхЕдиницОрганизаций</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="БронированиеШтатныхЕдиницОрганизацийУправлениеПоискомКонтекстноеМеню" id="388"/>
+								<ExtendedTooltip name="БронированиеШтатныхЕдиницОрганизацийУправлениеПоискомРасширеннаяПодсказка" id="389"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<LabelField name="БронированиеШтатныхЕдиницОрганизацийНомерСтроки" id="390">
+									<DataPath>Объект.БронированиеШтатныхЕдиницОрганизаций.LineNumber</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="БронированиеШтатныхЕдиницОрганизацийНомерСтрокиКонтекстноеМеню" id="391"/>
+									<ExtendedTooltip name="БронированиеШтатныхЕдиницОрганизацийНомерСтрокиРасширеннаяПодсказка" id="392"/>
+								</LabelField>
+								<InputField name="БронированиеШтатныхЕдиницОрганизацийВидДвижения" id="417">
+									<DataPath>Объект.БронированиеШтатныхЕдиницОрганизаций.ВидДвижения</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="БронированиеШтатныхЕдиницОрганизацийВидДвиженияКонтекстноеМеню" id="418"/>
+									<ExtendedTooltip name="БронированиеШтатныхЕдиницОрганизацийВидДвиженияРасширеннаяПодсказка" id="419"/>
+								</InputField>
+								<InputField name="БронированиеШтатныхЕдиницОрганизацийПодразделениеОрганизации" id="393">
+									<DataPath>Объект.БронированиеШтатныхЕдиницОрганизаций.ПодразделениеОрганизации</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="БронированиеШтатныхЕдиницОрганизацийПодразделениеОрганизацииКонтекстноеМеню" id="394"/>
+									<ExtendedTooltip name="БронированиеШтатныхЕдиницОрганизацийПодразделениеОрганизацииРасширеннаяПодсказка" id="395"/>
+								</InputField>
+								<InputField name="БронированиеШтатныхЕдиницОрганизацийДолжность" id="396">
+									<DataPath>Объект.БронированиеШтатныхЕдиницОрганизаций.Должность</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="БронированиеШтатныхЕдиницОрганизацийДолжностьКонтекстноеМеню" id="397"/>
+									<ExtendedTooltip name="БронированиеШтатныхЕдиницОрганизацийДолжностьРасширеннаяПодсказка" id="398"/>
+								</InputField>
+								<InputField name="БронированиеШтатныхЕдиницОрганизацийФизЛицо" id="399">
+									<DataPath>Объект.БронированиеШтатныхЕдиницОрганизаций.ФизЛицо</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="БронированиеШтатныхЕдиницОрганизацийФизЛицоКонтекстноеМеню" id="400"/>
+									<ExtendedTooltip name="БронированиеШтатныхЕдиницОрганизацийФизЛицоРасширеннаяПодсказка" id="401"/>
+								</InputField>
+								<InputField name="БронированиеШтатныхЕдиницОрганизацийДокументОснование" id="402">
+									<DataPath>Объект.БронированиеШтатныхЕдиницОрганизаций.ДокументОснование</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="БронированиеШтатныхЕдиницОрганизацийДокументОснованиеКонтекстноеМеню" id="403"/>
+									<ExtendedTooltip name="БронированиеШтатныхЕдиницОрганизацийДокументОснованиеРасширеннаяПодсказка" id="404"/>
+								</InputField>
+								<InputField name="БронированиеШтатныхЕдиницОрганизацийКФО" id="405">
+									<DataPath>Объект.БронированиеШтатныхЕдиницОрганизаций.КФО</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="БронированиеШтатныхЕдиницОрганизацийКФОКонтекстноеМеню" id="406"/>
+									<ExtendedTooltip name="БронированиеШтатныхЕдиницОрганизацийКФОРасширеннаяПодсказка" id="407"/>
+								</InputField>
+								<InputField name="БронированиеШтатныхЕдиницОрганизацийКФОПорядок" id="408">
+									<DataPath>Объект.БронированиеШтатныхЕдиницОрганизаций.КФОПорядок</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="БронированиеШтатныхЕдиницОрганизацийКФОПорядокКонтекстноеМеню" id="409"/>
+									<ExtendedTooltip name="БронированиеШтатныхЕдиницОрганизацийКФОПорядокРасширеннаяПодсказка" id="410"/>
+								</InputField>
+								<InputField name="БронированиеШтатныхЕдиницОрганизацийКоличествоСтавок" id="411">
+									<DataPath>Объект.БронированиеШтатныхЕдиницОрганизаций.КоличествоСтавок</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="БронированиеШтатныхЕдиницОрганизацийКоличествоСтавокКонтекстноеМеню" id="412"/>
+									<ExtendedTooltip name="БронированиеШтатныхЕдиницОрганизацийКоличествоСтавокРасширеннаяПодсказка" id="413"/>
+								</InputField>
+								<InputField name="БронированиеШтатныхЕдиницОрганизацийПериод" id="414">
+									<DataPath>Объект.БронированиеШтатныхЕдиницОрганизаций.Период</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="БронированиеШтатныхЕдиницОрганизацийПериодКонтекстноеМеню" id="415"/>
+									<ExtendedTooltip name="БронированиеШтатныхЕдиницОрганизацийПериодРасширеннаяПодсказка" id="416"/>
+								</InputField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+			</ChildItems>
+		</Pages>
+		<InputField name="Комментарий" id="10">
+			<DataPath>Объект.Комментарий</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<AutoMaxWidth>false</AutoMaxWidth>
+			<HorizontalStretch>true</HorizontalStretch>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="КомментарийКонтекстноеМеню" id="11"/>
+			<ExtendedTooltip name="КомментарийРасширеннаяПодсказка" id="12"/>
+		</InputField>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DocumentObject.ургюу_ДокументОтчет</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+			<UseAlways>
+				<Field>Объект.RegisterRecords</Field>
+			</UseAlways>
+		</Attribute>
+	</Attributes>
+</Form>

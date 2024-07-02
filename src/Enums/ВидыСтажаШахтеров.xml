@@ -1,0 +1,26 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.16">
+	<Enum uuid="b8a71bb5-b513-4cf5-8542-1ed7854be946">
+		<InternalInfo>
+			<xr:GeneratedType name="EnumRef.ВидыСтажаШахтеров" category="Ref">
+				<xr:TypeId>96c7337c-3a10-4812-afa9-0e9ef393dfba</xr:TypeId>
+				<xr:ValueId>ee49c0b0-fef6-43d8-8309-921f247d02d8</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumManager.ВидыСтажаШахтеров" category="Manager">
+				<xr:TypeId>111b0fd7-cb72-4441-a2fd-a98399d3932e</xr:TypeId>
+				<xr:ValueId>6a9bd576-5bdb-4c0b-b070-560db591802f</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumList.ВидыСтажаШахтеров" category="List">
+				<xr:TypeId>49ed19b4-ecf1-4f95-9b7a-9ea25b583b96</xr:TypeId>
+				<xr:ValueId>d3b441c7-96d3-4ec1-8277-f03f63b9f778</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ВидыСтажаШахтеров</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>2d884bb0-8172-4fcf-be8b-299df0367819</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects/>
+	</Enum>
+</MetaDataObject>

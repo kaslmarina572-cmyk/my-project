@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.16">
+	<Enum uuid="393be443-d78e-442b-98d4-402fbd9e5495">
+		<InternalInfo>
+			<xr:GeneratedType name="EnumRef.КомпенсацияУдержаниеОтпускаПриУвольнении" category="Ref">
+				<xr:TypeId>eb50a115-d0c2-4a2a-8228-8fbae67819f1</xr:TypeId>
+				<xr:ValueId>08a8d804-06ca-45ee-a009-f34fe77eff88</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumManager.КомпенсацияУдержаниеОтпускаПриУвольнении" category="Manager">
+				<xr:TypeId>ce3521c8-b8e4-4427-ac8b-ac6871895f31</xr:TypeId>
+				<xr:ValueId>c618a2e8-599b-4243-9d02-f4c7cdaf6772</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumList.КомпенсацияУдержаниеОтпускаПриУвольнении" category="List">
+				<xr:TypeId>22c08f75-7af5-4eff-ab25-9677e2e9894b</xr:TypeId>
+				<xr:ValueId>040b0596-2f30-4826-86b0-cd43d3e19add</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>КомпенсацияУдержаниеОтпускаПриУвольнении</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>f3d81545-0083-4b4c-b1f2-abb472c96529</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects>
+			<EnumValue uuid="a195dbcd-c2d2-4bd7-905b-8ea114b3d054">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>КомпенсироватьНеИспользованные</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>59c1210c-7229-413a-904d-e26e956fba53</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="6b4b11ca-4377-48d1-8bc2-5fcc269283db">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>УдержатьЗаИспользованныеАвансом</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>850ff26f-8b2c-4790-b8e8-3606a66601f5</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+		</ChildObjects>
+	</Enum>
+</MetaDataObject>

@@ -1,0 +1,37 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.16">
+	<Catalog uuid="c4b91f48-bb21-4b04-8752-470980fc03e2">
+		<InternalInfo>
+			<xr:GeneratedType name="CatalogObject.ВидыДокументовОбОбразовании" category="Object">
+				<xr:TypeId>114e3720-519d-458a-8ce2-aa54e7815469</xr:TypeId>
+				<xr:ValueId>6b1af551-7781-4d74-9d03-bf7f98fc63b6</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogRef.ВидыДокументовОбОбразовании" category="Ref">
+				<xr:TypeId>5dc6c024-db3c-40e5-9f43-e00f16c6642c</xr:TypeId>
+				<xr:ValueId>0089c410-df2b-42c2-8ce0-5fef58bb55a4</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogSelection.ВидыДокументовОбОбразовании" category="Selection">
+				<xr:TypeId>ef64eb00-75a2-4626-b369-ea0f66de1243</xr:TypeId>
+				<xr:ValueId>ef79e1c2-5585-4d68-a5fd-7c8578aa2921</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogList.ВидыДокументовОбОбразовании" category="List">
+				<xr:TypeId>26e48b60-77b2-4bd0-a5fb-fc1e361046dd</xr:TypeId>
+				<xr:ValueId>e10f9001-6396-4534-a1df-ab38ded223eb</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogManager.ВидыДокументовОбОбразовании" category="Manager">
+				<xr:TypeId>408a0144-e33f-4a25-a616-3c2e33bfa79b</xr:TypeId>
+				<xr:ValueId>09dc7bf0-312d-4186-8bd4-b5874bc0d5b5</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ВидыДокументовОбОбразовании</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>cf7adad9-17fb-4f08-836d-ad6a747180cf</ExtendedConfigurationObject>
+			<DescriptionLength>100</DescriptionLength>
+		</Properties>
+		<ChildObjects>
+			<Form>ФормаЭлемента</Form>
+		</ChildObjects>
+	</Catalog>
+</MetaDataObject>

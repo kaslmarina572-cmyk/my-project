@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.16">
+	<Subsystem uuid="a5c94629-5399-4b6f-ba8a-2bbe25e5321e">
+		<InternalInfo/>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>Кадры</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>2689f7a5-eeee-4405-a9dc-0c3a8f69a892</ExtendedConfigurationObject>
+			<Content>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.ургюу_ПоручениеДополнительнойРаботыДС</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Catalog.ургюу_ВидыДополнительныхРабот</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">e0254bd4-401f-472e-8181-b696ede16fe7</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Enum.ургюу_ВидСрокаТрудовогоДоговора</xr:Item>
+			</Content>
+		</Properties>
+		<ChildObjects>
+			<Subsystem>ШтатноеРасписание</Subsystem>
+		</ChildObjects>
+	</Subsystem>
+</MetaDataObject>

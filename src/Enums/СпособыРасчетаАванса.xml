@@ -1,0 +1,26 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.16">
+	<Enum uuid="1d3375a4-ac1a-4ec0-987b-cdd4a78b233f">
+		<InternalInfo>
+			<xr:GeneratedType name="EnumRef.СпособыРасчетаАванса" category="Ref">
+				<xr:TypeId>51a0831b-cc62-458c-9ef8-46d05808a28e</xr:TypeId>
+				<xr:ValueId>09a3ef88-1276-40ed-a25e-537e2afa9012</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumManager.СпособыРасчетаАванса" category="Manager">
+				<xr:TypeId>a713a58e-555a-4b92-a13c-3fe5e9946629</xr:TypeId>
+				<xr:ValueId>0dd393a2-b16f-42d6-adfe-4391b9af2e9b</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumList.СпособыРасчетаАванса" category="List">
+				<xr:TypeId>1b8b5159-fe7c-4884-9540-07977cdf274a</xr:TypeId>
+				<xr:ValueId>badfcad9-9263-4919-bc33-84b922e28490</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>СпособыРасчетаАванса</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>f7417e62-fe98-4e00-832d-a5d7905b3c6a</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects/>
+	</Enum>
+</MetaDataObject>

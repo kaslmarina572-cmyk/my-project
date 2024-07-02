@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.16">
+	<Catalog uuid="6a97b055-7559-4553-b8fe-b93e99e443eb">
+		<InternalInfo>
+			<xr:GeneratedType name="CatalogObject.УченыеЗвания" category="Object">
+				<xr:TypeId>3acb078b-e506-41a1-998d-bb54584e32b6</xr:TypeId>
+				<xr:ValueId>d909d74b-e0e7-49be-a31e-c61dbf9f67b5</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogRef.УченыеЗвания" category="Ref">
+				<xr:TypeId>69f860a2-7545-4c58-b510-db0e6f08b131</xr:TypeId>
+				<xr:ValueId>07019a3d-de8f-4c8f-8d1f-89c81b407924</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogSelection.УченыеЗвания" category="Selection">
+				<xr:TypeId>073dc4bf-543c-43ff-a18f-eb443e8fa535</xr:TypeId>
+				<xr:ValueId>b48e0f11-0b6f-4971-b05a-a1415eab7d18</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogList.УченыеЗвания" category="List">
+				<xr:TypeId>e92a64b8-7562-4669-ba50-8c17d81e567e</xr:TypeId>
+				<xr:ValueId>ed18ca39-95fd-46b8-b3b6-8899deaa1ad0</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogManager.УченыеЗвания" category="Manager">
+				<xr:TypeId>41e4f3d4-2c5e-4aef-9c55-2d85225be2f4</xr:TypeId>
+				<xr:ValueId>a76d9dbc-f7a2-4d46-b585-139ce642177e</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>УченыеЗвания</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>734b2458-087c-4bf8-8c75-56babf060b5a</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects/>
+	</Catalog>
+</MetaDataObject>

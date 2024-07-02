@@ -1,0 +1,26 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.16">
+	<Enum uuid="efe9c026-e12f-449c-abff-3af76bf0d661">
+		<InternalInfo>
+			<xr:GeneratedType name="EnumRef.ВидыЗаявленийОПредоставленииСведенийОТрудовойДеятельности" category="Ref">
+				<xr:TypeId>f5820cc6-3c15-430a-8cec-58d39574c69e</xr:TypeId>
+				<xr:ValueId>02c2c4b8-614d-4bda-8ef4-2affc3f46314</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumManager.ВидыЗаявленийОПредоставленииСведенийОТрудовойДеятельности" category="Manager">
+				<xr:TypeId>eae7ed9e-78a2-43ed-8d65-16d05b34bf64</xr:TypeId>
+				<xr:ValueId>866dd05a-3859-4ccb-a879-38044cecba53</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumList.ВидыЗаявленийОПредоставленииСведенийОТрудовойДеятельности" category="List">
+				<xr:TypeId>82d2dbd2-8941-47a8-bb2d-2881c5bf5612</xr:TypeId>
+				<xr:ValueId>a2a39b3a-874d-4415-8f5d-482f3482f146</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ВидыЗаявленийОПредоставленииСведенийОТрудовойДеятельности</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>8a9584fe-4630-4090-b3c1-b78bec2a4fd6</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects/>
+	</Enum>
+</MetaDataObject>

@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.16">
+	<Enum uuid="cb0d183e-8f55-4835-8e52-0cba3a38c430">
+		<InternalInfo>
+			<xr:GeneratedType name="EnumRef.ВидыСтажаПФР2014" category="Ref">
+				<xr:TypeId>f12b181f-ed52-4fbc-88a9-767e22df9edc</xr:TypeId>
+				<xr:ValueId>66cf00b2-4d14-4d48-990e-bc46c3d9e661</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumManager.ВидыСтажаПФР2014" category="Manager">
+				<xr:TypeId>fd0bb9de-e6ff-483d-bd3d-8ae74218fa20</xr:TypeId>
+				<xr:ValueId>a19628de-b3f0-44d0-a123-44a9fe92740c</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumList.ВидыСтажаПФР2014" category="List">
+				<xr:TypeId>417a1ea9-ca4d-4ad8-b220-bf935c1a7c49</xr:TypeId>
+				<xr:ValueId>6809e53e-9a14-4398-b79e-d8eb10eaeb33</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ВидыСтажаПФР2014</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>bbe6013d-a278-4946-ba90-d364cddf1041</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects>
+			<EnumValue uuid="749befbb-df92-429f-9df4-e997bdc9c70c">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>МЕСЯЦ</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>aff5d62e-b868-4ef5-8246-4e6cab8eed18</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="bab23c80-29be-4c1e-a77c-1a42cc6c34bf">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>МЕДНЕТРУД</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>0fade886-8b43-4a29-ba55-570eb15e3d73</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+		</ChildObjects>
+	</Enum>
+</MetaDataObject>

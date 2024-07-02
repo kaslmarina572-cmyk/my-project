@@ -1,0 +1,97 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.16">
+	<Document uuid="4fc3c206-f091-423a-9dbf-c55e9fcb6e8f">
+		<InternalInfo>
+			<xr:GeneratedType name="DocumentObject.ОтпускаСотрудников" category="Object">
+				<xr:TypeId>5c0fe26f-e01c-492e-a5bf-01f9f3357aab</xr:TypeId>
+				<xr:ValueId>7716e31e-2171-4bca-a3c0-f718ee8a167c</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentRef.ОтпускаСотрудников" category="Ref">
+				<xr:TypeId>cae5ee82-163d-47e2-ba8c-1e9c84e58b30</xr:TypeId>
+				<xr:ValueId>5514b68b-d74e-42d0-af06-5f7a51fbe5a9</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentSelection.ОтпускаСотрудников" category="Selection">
+				<xr:TypeId>a6689bbd-c3da-460b-ab02-23ecb690e4ad</xr:TypeId>
+				<xr:ValueId>0ce722c2-2ace-4d4d-9fe4-af1d65bd013b</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentList.ОтпускаСотрудников" category="List">
+				<xr:TypeId>becf1bed-a853-4365-8add-60fbea5f3e1b</xr:TypeId>
+				<xr:ValueId>e9aaaffc-2c9a-4b29-a413-036389022419</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentManager.ОтпускаСотрудников" category="Manager">
+				<xr:TypeId>2de39545-831a-450c-90f2-4241cad5f818</xr:TypeId>
+				<xr:ValueId>ed9deb1b-f660-4ffd-b31a-d3c3f5409d36</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ОтпускаСотрудников</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>394d01f2-9a54-45bf-a514-1c90eb182099</ExtendedConfigurationObject>
+			<RegisterRecords/>
+		</Properties>
+		<ChildObjects>
+			<TabularSection uuid="2e2cfa1f-6ad0-4f25-a156-338b31e609c5">
+				<InternalInfo>
+					<xr:GeneratedType name="DocumentTabularSection.ОтпускаСотрудников.Сотрудники" category="TabularSection">
+						<xr:TypeId>f27ff1ca-6fde-4b7c-b027-0e791d9081a9</xr:TypeId>
+						<xr:ValueId>b46e5090-8508-414c-be6a-37e483defd45</xr:ValueId>
+					</xr:GeneratedType>
+					<xr:GeneratedType name="DocumentTabularSectionRow.ОтпускаСотрудников.Сотрудники" category="TabularSectionRow">
+						<xr:TypeId>507741fe-69fc-4e7b-921e-04510fc4458e</xr:TypeId>
+						<xr:ValueId>e066209e-a62a-47fe-8af8-a90bd102384a</xr:ValueId>
+					</xr:GeneratedType>
+				</InternalInfo>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Сотрудники</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>37d8f594-5a2b-47a1-b2ae-90c6495224c3</ExtendedConfigurationObject>
+				</Properties>
+				<ChildObjects>
+					<Attribute uuid="8130ffb2-86d3-445f-8a5a-1d73f32df501">
+						<Properties>
+							<Name>ургюу_ОснованиеЗаявления</Name>
+							<Synonym>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Основание заявления</v8:content>
+								</v8:item>
+							</Synonym>
+							<Comment/>
+							<Type>
+								<v8:Type>xs:string</v8:Type>
+								<v8:StringQualifiers>
+									<v8:Length>350</v8:Length>
+									<v8:AllowedLength>Variable</v8:AllowedLength>
+								</v8:StringQualifiers>
+							</Type>
+							<PasswordMode>false</PasswordMode>
+							<Format/>
+							<EditFormat/>
+							<ToolTip/>
+							<MarkNegatives>false</MarkNegatives>
+							<Mask/>
+							<MultiLine>false</MultiLine>
+							<ExtendedEdit>false</ExtendedEdit>
+							<MinValue xsi:nil="true"/>
+							<MaxValue xsi:nil="true"/>
+							<FillChecking>DontCheck</FillChecking>
+							<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
+							<ChoiceParameterLinks/>
+							<ChoiceParameters/>
+							<QuickChoice>Auto</QuickChoice>
+							<CreateOnInput>Auto</CreateOnInput>
+							<ChoiceForm/>
+							<LinkByType/>
+							<ChoiceHistoryOnInput>Auto</ChoiceHistoryOnInput>
+							<Indexing>DontIndex</Indexing>
+							<FullTextSearch>Use</FullTextSearch>
+							<DataHistory>Use</DataHistory>
+						</Properties>
+					</Attribute>
+				</ChildObjects>
+			</TabularSection>
+		</ChildObjects>
+	</Document>
+</MetaDataObject>

@@ -1,0 +1,51 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.16">
+	<Catalog uuid="2786b4cc-d7fb-4f33-9078-049e2d1b6a86">
+		<InternalInfo>
+			<xr:GeneratedType name="CatalogObject.ОснованияЗаключенияСрочныхТрудовыхДоговоров" category="Object">
+				<xr:TypeId>3ca64ad5-6eae-4601-ba99-9931ab588478</xr:TypeId>
+				<xr:ValueId>6c99e87c-3852-4442-bbc7-accd84ce6c32</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogRef.ОснованияЗаключенияСрочныхТрудовыхДоговоров" category="Ref">
+				<xr:TypeId>0174eda2-ac6e-46ee-b611-a91d122fe494</xr:TypeId>
+				<xr:ValueId>5cfed38b-0865-4b4f-96c7-8cea00c5e548</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogSelection.ОснованияЗаключенияСрочныхТрудовыхДоговоров" category="Selection">
+				<xr:TypeId>177112a4-037f-40a4-8fba-bc9ad0de9615</xr:TypeId>
+				<xr:ValueId>56b5a16f-65a2-460c-90af-75a893791898</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogList.ОснованияЗаключенияСрочныхТрудовыхДоговоров" category="List">
+				<xr:TypeId>55da48d4-837a-442b-886e-022bef85954c</xr:TypeId>
+				<xr:ValueId>6472de0d-deaa-4b42-af79-19e62d2bb862</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogManager.ОснованияЗаключенияСрочныхТрудовыхДоговоров" category="Manager">
+				<xr:TypeId>ebc7655e-0f71-4955-90b1-ea2b85e6ca33</xr:TypeId>
+				<xr:ValueId>273ad2cc-9dd8-419a-bc11-44a72449901d</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ОснованияЗаключенияСрочныхТрудовыхДоговоров</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>d0a7b4ae-40c8-4914-92d5-ed292607ea67</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects>
+			<Attribute uuid="e73efeb1-0b70-4f25-a7f4-69dffd3b9815">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ТекстОснования</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>6ec0ee0c-2d79-4a4b-b7c7-8224105c97ef</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>370</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Properties>
+			</Attribute>
+		</ChildObjects>
+	</Catalog>
+</MetaDataObject>

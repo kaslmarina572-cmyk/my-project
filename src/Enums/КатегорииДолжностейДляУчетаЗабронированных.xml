@@ -1,0 +1,26 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.16">
+	<Enum uuid="a2a09478-5171-4731-a5c4-1470172ed2b4">
+		<InternalInfo>
+			<xr:GeneratedType name="EnumRef.КатегорииДолжностейДляУчетаЗабронированных" category="Ref">
+				<xr:TypeId>062e2b0c-a5ee-4570-9c0f-ca63476e190e</xr:TypeId>
+				<xr:ValueId>34760ef6-5655-4819-9850-ff9db45ab245</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumManager.КатегорииДолжностейДляУчетаЗабронированных" category="Manager">
+				<xr:TypeId>8834cfa2-e0ce-457f-aa22-78674ea67cc3</xr:TypeId>
+				<xr:ValueId>572b8ec9-f1fa-4c12-aaa2-6b51969dda34</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumList.КатегорииДолжностейДляУчетаЗабронированных" category="List">
+				<xr:TypeId>e3c91c35-2a71-415e-8cfa-38af2cd2003e</xr:TypeId>
+				<xr:ValueId>fc511f4a-2883-4d2d-89db-2a2c7fdf66f6</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>КатегорииДолжностейДляУчетаЗабронированных</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>ca6bedca-aba3-4846-a183-e505b5fd1760</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects/>
+	</Enum>
+</MetaDataObject>

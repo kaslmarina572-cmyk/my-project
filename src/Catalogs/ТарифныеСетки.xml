@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.16">
+	<Catalog uuid="4f5f2860-68f6-4b91-b277-dc34929300f4">
+		<InternalInfo>
+			<xr:GeneratedType name="CatalogObject.ТарифныеСетки" category="Object">
+				<xr:TypeId>ed287f64-43fd-4ba3-bd56-fa21acb84cea</xr:TypeId>
+				<xr:ValueId>6411746c-ff8d-4270-920b-ca5eaf768580</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogRef.ТарифныеСетки" category="Ref">
+				<xr:TypeId>e1df5015-acba-4af9-a938-3da60c72bfff</xr:TypeId>
+				<xr:ValueId>2c307b9a-1e9b-4bcb-ac66-73a9bf2debfc</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogSelection.ТарифныеСетки" category="Selection">
+				<xr:TypeId>7dfab57e-25ef-4cf5-af28-b2b1fcea3f0d</xr:TypeId>
+				<xr:ValueId>e65a6edd-243c-4c15-ba8d-01c8a0e4e710</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogList.ТарифныеСетки" category="List">
+				<xr:TypeId>2065af26-6fb8-4499-866e-bbe5295f99fe</xr:TypeId>
+				<xr:ValueId>0a8f49f3-8006-4886-bc32-163416f61e4a</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogManager.ТарифныеСетки" category="Manager">
+				<xr:TypeId>276e00b2-1a5a-45c5-a7b3-dd12bec6224d</xr:TypeId>
+				<xr:ValueId>4ec1187f-e584-4061-8dea-75bae8bd43fd</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ТарифныеСетки</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>2722f424-8578-438b-8ac9-d235702033ec</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects/>
+	</Catalog>
+</MetaDataObject>

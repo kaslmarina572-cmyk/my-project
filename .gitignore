@@ -1,0 +1,6 @@
+.vscode
+/sonar
+/sonarlint
+/scannerwork
+src/ConfigDumpInfo.xml
+src/dumplist.txt

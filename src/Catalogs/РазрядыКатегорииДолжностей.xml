@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.16">
+	<Catalog uuid="d422d1f4-9872-43c5-9648-b8b290c96eae">
+		<InternalInfo>
+			<xr:GeneratedType name="CatalogObject.РазрядыКатегорииДолжностей" category="Object">
+				<xr:TypeId>2a09022b-a931-485a-a03e-9e294caa4298</xr:TypeId>
+				<xr:ValueId>24b179b4-1acc-4bf2-baec-916dbc947613</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogRef.РазрядыКатегорииДолжностей" category="Ref">
+				<xr:TypeId>b0df7699-af2d-405b-9d8d-6f494c5860aa</xr:TypeId>
+				<xr:ValueId>5d44eb44-9557-4e5e-a6f5-f3e3b8034573</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogSelection.РазрядыКатегорииДолжностей" category="Selection">
+				<xr:TypeId>9cae05ec-a9a8-4e3c-a7a7-8b15539373c9</xr:TypeId>
+				<xr:ValueId>f9a5fb7c-9a22-4002-acc8-3e46ac077291</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogList.РазрядыКатегорииДолжностей" category="List">
+				<xr:TypeId>421df71b-227b-494b-8e92-dea13ba85b25</xr:TypeId>
+				<xr:ValueId>3c641857-d823-43b0-a48d-db55a52c0929</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogManager.РазрядыКатегорииДолжностей" category="Manager">
+				<xr:TypeId>e79b22eb-366b-4676-9cc5-8913cc824ff3</xr:TypeId>
+				<xr:ValueId>8db6445c-2a89-4938-8314-9c93b308be07</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>РазрядыКатегорииДолжностей</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>ba2ed569-c7ca-49fc-bb59-46f473d5b6e1</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects/>
+	</Catalog>
+</MetaDataObject>

@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.16">
+	<Catalog uuid="5fc6abe5-0e73-4d57-9ced-dd00e64ab24e">
+		<InternalInfo>
+			<xr:GeneratedType name="CatalogObject.СтатьиРасходовЗарплата" category="Object">
+				<xr:TypeId>bc54bf3b-7929-41b9-b13f-49f73fa8860e</xr:TypeId>
+				<xr:ValueId>1103fbc3-aa4e-406a-8558-8f71b72e0d60</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogRef.СтатьиРасходовЗарплата" category="Ref">
+				<xr:TypeId>e5416743-48d1-4e43-b30e-cb8542f9fb5a</xr:TypeId>
+				<xr:ValueId>1d35a2ab-c9c4-491d-b390-4e470b7de61d</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogSelection.СтатьиРасходовЗарплата" category="Selection">
+				<xr:TypeId>83ed01fb-206c-475e-b394-4ec58a559513</xr:TypeId>
+				<xr:ValueId>eb80d6d0-cf8d-491e-bd13-16500e6445b9</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogList.СтатьиРасходовЗарплата" category="List">
+				<xr:TypeId>fb9cb789-5d05-494c-872d-1dcf1fb67b96</xr:TypeId>
+				<xr:ValueId>a91d18b1-845d-4b3d-b422-0181dcea5520</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogManager.СтатьиРасходовЗарплата" category="Manager">
+				<xr:TypeId>f1c6d890-243e-4c08-b19b-0e0ef8bbe5ac</xr:TypeId>
+				<xr:ValueId>fe495b8e-309b-4192-90ec-640cd126e0f7</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>СтатьиРасходовЗарплата</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>d9e30baf-cdc7-4617-bd3f-3ba73a476d7e</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects/>
+	</Catalog>
+</MetaDataObject>

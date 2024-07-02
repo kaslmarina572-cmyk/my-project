@@ -1,0 +1,66 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.16">
+	<Enum uuid="f9a76d10-272c-4c6e-91f3-4eb2e1952e46">
+		<InternalInfo>
+			<xr:GeneratedType name="EnumRef.ВидыЗанятости" category="Ref">
+				<xr:TypeId>04c132c5-14b4-4472-b3a0-c0b1dc8a351e</xr:TypeId>
+				<xr:ValueId>a8cd241f-ce3d-498c-ace1-9b92ad15121e</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumManager.ВидыЗанятости" category="Manager">
+				<xr:TypeId>4ee26d62-7524-4cd2-825a-45804dec076c</xr:TypeId>
+				<xr:ValueId>27c811ee-0928-4555-be76-c0b4244afdbd</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumList.ВидыЗанятости" category="List">
+				<xr:TypeId>78ac379c-e2b6-4895-9b99-d5d85b0ecc5d</xr:TypeId>
+				<xr:ValueId>a4b98d0e-9a3b-4208-ba98-9d73a7a2637a</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ВидыЗанятости</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>7895878e-218b-49f4-9537-c548399b8a7a</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects>
+			<EnumValue uuid="10ad862e-47b0-4580-b12b-f67df6cd27b7">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Совместительство</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>de88385b-6628-4244-994c-2910818bcb7a</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="fd86b621-37b5-4873-bcf4-453f61945879">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ОсновноеМестоРаботы</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>9ebfad6a-c229-4f18-8506-66574703fd8a</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="935f70bf-5996-43d7-a411-3357ad796f5e">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ВнутреннееСовместительство</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>bb98f298-4fc8-4c27-bf5c-36869f474e74</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="c0d48331-9a8f-4066-84b4-46e831a04344">
+				<Properties>
+					<Name>ДР</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Дополнительная работа</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+		</ChildObjects>
+	</Enum>
+</MetaDataObject>
