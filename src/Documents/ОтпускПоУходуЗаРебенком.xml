@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.16">
+	<Document uuid="03dd3234-0c1e-4d41-b631-99c84d874ad2">
+		<InternalInfo>
+			<xr:GeneratedType name="DocumentObject.ОтпускПоУходуЗаРебенком" category="Object">
+				<xr:TypeId>ee820990-0f3e-49ec-bf23-930975c13814</xr:TypeId>
+				<xr:ValueId>a777e88f-426d-4e12-a80b-dd096b55fb39</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentRef.ОтпускПоУходуЗаРебенком" category="Ref">
+				<xr:TypeId>39a95b59-e5ea-4d4c-a033-95445b069298</xr:TypeId>
+				<xr:ValueId>265c2d78-e041-490a-9f51-3b94207e554f</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentSelection.ОтпускПоУходуЗаРебенком" category="Selection">
+				<xr:TypeId>0d0e9207-342d-4e7f-9da3-10925ab3300b</xr:TypeId>
+				<xr:ValueId>4519e0a1-405c-47b2-98f1-982bf171cac8</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentList.ОтпускПоУходуЗаРебенком" category="List">
+				<xr:TypeId>fecd2672-e8bd-4ea5-8326-947148451983</xr:TypeId>
+				<xr:ValueId>0c06de7a-1ebc-4e58-b5f4-8c695e757751</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentManager.ОтпускПоУходуЗаРебенком" category="Manager">
+				<xr:TypeId>6989ebde-4233-4815-b3ff-b72449575999</xr:TypeId>
+				<xr:ValueId>8a6f96b6-f2e5-404a-809a-e3a448922d39</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ОтпускПоУходуЗаРебенком</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>1497a778-0251-40d0-b76a-08505aeb0011</ExtendedConfigurationObject>
+			<RegisterRecords/>
+		</Properties>
+		<ChildObjects/>
+	</Document>
+</MetaDataObject>

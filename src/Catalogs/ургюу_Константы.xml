@@ -340,6 +340,7 @@
 						<v8:Type>cfg:CatalogRef.ПоказателиРасчетаЗарплаты</v8:Type>
 						<v8:Type>cfg:CatalogRef.СтатьиФинансированияЗарплата</v8:Type>
 						<v8:Type>cfg:ChartOfCalculationTypesRef.Начисления</v8:Type>
+						<v8:Type>cfg:CatalogRef.ВидыОтпусков</v8:Type>
 						<v8:Type>xs:string</v8:Type>
 						<v8:StringQualifiers>
 							<v8:Length>50</v8:Length>

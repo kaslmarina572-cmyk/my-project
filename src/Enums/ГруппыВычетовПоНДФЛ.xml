@@ -1,0 +1,26 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.16">
+	<Enum uuid="ad969292-404b-4b3b-aa4c-a23d6fe61588">
+		<InternalInfo>
+			<xr:GeneratedType name="EnumRef.ГруппыВычетовПоНДФЛ" category="Ref">
+				<xr:TypeId>7c282078-8169-4edc-ad7e-1e01abd22984</xr:TypeId>
+				<xr:ValueId>4168067b-0d60-4543-bc2d-c712f61b9a12</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumManager.ГруппыВычетовПоНДФЛ" category="Manager">
+				<xr:TypeId>a256b3aa-3f90-4631-b1c1-7167904d2bc8</xr:TypeId>
+				<xr:ValueId>eaf85952-195c-4852-8064-3ad4cb70be88</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumList.ГруппыВычетовПоНДФЛ" category="List">
+				<xr:TypeId>85be1e61-f814-4c86-9ed5-6f75694b0bed</xr:TypeId>
+				<xr:ValueId>df9e93d5-d941-40e5-8ebb-5fcbcb29c532</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ГруппыВычетовПоНДФЛ</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>11d589e5-6a05-474f-b2d4-b1738a598979</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects/>
+	</Enum>
+</MetaDataObject>

@@ -82,21 +82,26 @@
 			<Role>ургюу_ОсновнаяРоль</Role>
 			<Role>ургюу_Категории</Role>
 			<Role>БазовыеПраваАналитикаДанных</Role>
+			<Role>ургюу_Отчеты</Role>
 			<CommonModule>РасчетЗарплатыРасширенныйКлиент</CommonModule>
 			<CommonModule>ЭлектронныеТрудовыеКнижки</CommonModule>
-			<CommonModule>УчетПособийСоциальногоСтрахования</CommonModule>
 			<CommonModule>СтатистикаПерсоналаРасширенный</CommonModule>
 			<CommonModule>ургюу_КонстантыПовтИсп</CommonModule>
 			<CommonModule>КадровыйУчет</CommonModule>
 			<CommonModule>ургюу_Печать</CommonModule>
 			<CommonModule>УправлениеПечатьюПереопределяемый</CommonModule>
 			<CommonModule>ЗарплатаКадры</CommonModule>
+			<CommonModule>УчетПособийСоциальногоСтрахования</CommonModule>
+			<CommonModule>УправлениеКонтактнойИнформациейЛокализация</CommonModule>
+			<CommonModule>ФизическиеЛицаЗарплатаКадрыКлиентСервер</CommonModule>
 			<SettingsStorage>ХранилищеВариантовОтчетов</SettingsStorage>
 			<DefinedType>ЗначениеПоказателяРасчетаЗарплаты</DefinedType>
 			<DefinedType>ОснованиеПодписи</DefinedType>
 			<DefinedType>ЗаявлениеОВеденииТрудовойКнижки</DefinedType>
 			<DefinedType>ВладелецПрисоединенныхФайлов</DefinedType>
 			<DefinedType>ОснованиеНачисления</DefinedType>
+			<DefinedType>ТерриторияВыполненияРаботВОрганизации</DefinedType>
+			<DefinedType>ОснованиеУдержания</DefinedType>
 			<Catalog>ТрудовыеФункции</Catalog>
 			<Catalog>ПодразделенияОрганизаций</Catalog>
 			<Catalog>Должности</Catalog>
@@ -134,6 +139,11 @@
 			<Catalog>УченыеСтепени</Catalog>
 			<Catalog>УченыеЗвания</Catalog>
 			<Catalog>ургюу_ПорядокВидаРасчета</Catalog>
+			<Catalog>ВидыВычетовНДФЛ</Catalog>
+			<Catalog>Контрагенты</Catalog>
+			<Catalog>ВидыОтпусков</Catalog>
+			<Catalog>ВидыКонтактнойИнформации</Catalog>
+			<Catalog>ургюу_РежимРаботы</Catalog>
 			<Document>ДоговорРаботыУслуги</Document>
 			<Document>ИзменениеШтатногоРасписания</Document>
 			<Document>КадровыйПеревод</Document>
@@ -146,6 +156,8 @@
 			<Document>ургюу_ПоручениеДополнительнойРаботыДС</Document>
 			<Document>ОтпускаСотрудников</Document>
 			<Document>ургюу_ДокументОтчет</Document>
+			<Document>ОтпускПоУходуЗаРебенком</Document>
+			<Document>ДоговорЗаймаСотруднику</Document>
 			<Enum>КомпенсацияУдержаниеОтпускаПриУвольнении</Enum>
 			<Enum>ВидыСтажаПФР2014</Enum>
 			<Enum>ВидыФормОтчетовОРасходахИЧисленностиРаботниковГосударственныхОрганов</Enum>
@@ -166,6 +178,15 @@
 			<Enum>СпособыРасчетовСФизическимиЛицами</Enum>
 			<Enum>ургюу_ВидСрокаТрудовогоДоговора</Enum>
 			<Enum>ПолФизическогоЛица</Enum>
+			<Enum>ВидыРабочегоВремениСотрудников</Enum>
+			<Enum>ВариантыИспользованияПериодаНачисления</Enum>
+			<Enum>ОснованияФинансированияПособияФедеральнымБюджетом</Enum>
+			<Enum>ГруппыВычетовПоНДФЛ</Enum>
+			<Enum>КатегорииУдержаний</Enum>
+			<Enum>КатегорииДоходовНДФЛ</Enum>
+			<Enum>ургюу_НормальноеСокращенное</Enum>
+			<Enum>ургюу_РабочиеДни</Enum>
+			<Enum>ургюу_ДниНедели</Enum>
 			<Report>Доработка_СтатистикаПерсонала</Report>
 			<Report>СписокШтатныхРаботниковСВыплатами</Report>
 			<Report>ШтатноеРасписаниеНачисления</Report>
@@ -181,6 +202,7 @@
 			<ChartOfCharacteristicTypes>ургюу_Константы</ChartOfCharacteristicTypes>
 			<ChartOfCharacteristicTypes>ДополнительныеРеквизитыИСведения</ChartOfCharacteristicTypes>
 			<ChartOfCalculationTypes>Начисления</ChartOfCalculationTypes>
+			<ChartOfCalculationTypes>Удержания</ChartOfCalculationTypes>
 		</ChildObjects>
 	</Configuration>
 </MetaDataObject>

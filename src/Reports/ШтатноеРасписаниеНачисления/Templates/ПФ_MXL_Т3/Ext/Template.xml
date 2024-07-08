@@ -1678,22 +1678,25 @@
 				<i>3</i>
 				<c>
 					<f>107</f>
-					<tl>
-						<v8:item>
-							<v8:lang>ru</v8:lang>
-							<v8:content>Руководитель кадровой службы </v8:content>
-						</v8:item>
-					</tl>
+					<parameter>ДолжностьРуководителяКадровойСлужбы</parameter>
 				</c>
 			</c>
 			<c>
 				<c>
 					<f>108</f>
-					<parameter>ДолжностьРуководителяКадровойСлужбы</parameter>
 				</c>
 			</c>
 			<c>
-				<i>7</i>
+				<c>
+					<f>6</f>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>7</f>
+				</c>
+			</c>
+			<c>
 				<c>
 					<f>8</f>
 				</c>
@@ -1823,7 +1826,7 @@
 			<c>
 				<i>3</i>
 				<c>
-					<f>107</f>
+					<f>119</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -1865,12 +1868,12 @@
 			</c>
 			<c>
 				<c>
-					<f>119</f>
+					<f>120</f>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>120</f>
+					<f>121</f>
 					<parameter>ГлавныйБухгалтерРасшифровкаПодписи</parameter>
 				</c>
 			</c>
@@ -1880,17 +1883,17 @@
 		<index>25</index>
 		<row>
 			<columnsID>0b7bc4d7-ffe4-4df6-b0fa-b81a5945a053</columnsID>
-			<formatIndex>121</formatIndex>
+			<formatIndex>122</formatIndex>
 			<c>
 				<i>1</i>
 				<c>
-					<f>122</f>
+					<f>123</f>
 				</c>
 			</c>
 			<c>
 				<i>7</i>
 				<c>
-					<f>123</f>
+					<f>124</f>
 				</c>
 			</c>
 			<c>
@@ -1942,7 +1945,7 @@
 			</c>
 			<c>
 				<c>
-					<f>124</f>
+					<f>125</f>
 				</c>
 			</c>
 		</row>
@@ -1954,33 +1957,28 @@
 			<c>
 				<i>1</i>
 				<c>
-					<f>125</f>
+					<f>126</f>
 					<parameter>Подразделение</parameter>
 					<detailParameter>ПодразделениеОрганизации</detailParameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>126</f>
+					<f>127</f>
 					<parameter>ПодразделениеКод</parameter>
 					<detailParameter>ПодразделениеОрганизации</detailParameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>127</f>
+					<f>128</f>
 					<tl/>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>128</f>
-					<parameter>КоличествоСтавок</parameter>
-				</c>
-			</c>
-			<c>
-				<c>
 					<f>129</f>
+					<parameter>КоличествоСтавок</parameter>
 				</c>
 			</c>
 			<c>
@@ -1991,13 +1989,12 @@
 			<c>
 				<c>
 					<f>131</f>
-					<parameter>ОкладТарифнаяСтавка</parameter>
 				</c>
 			</c>
 			<c>
-				<i>9</i>
 				<c>
 					<f>132</f>
+					<parameter>ОкладТарифнаяСтавка</parameter>
 				</c>
 			</c>
 			<c>
@@ -2028,7 +2025,6 @@
 			<c>
 				<c>
 					<f>138</f>
-					<parameter>МесячныйФонд</parameter>
 				</c>
 			</c>
 			<c>
@@ -2039,16 +2035,23 @@
 			<c>
 				<c>
 					<f>140</f>
+					<parameter>МесячныйФонд</parameter>
 				</c>
 			</c>
 			<c>
+				<i>17</i>
 				<c>
-					<f>140</f>
+					<f>141</f>
 				</c>
 			</c>
 			<c>
 				<c>
 					<f>141</f>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>142</f>
 				</c>
 			</c>
 		</row>
@@ -2080,25 +2083,25 @@
 			</c>
 			<c>
 				<c>
-					<f>142</f>
+					<f>143</f>
 					<parameter>КоличествоСтавок</parameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>143</f>
+					<f>144</f>
 					<parameter>Субсидии</parameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>143</f>
+					<f>144</f>
 					<parameter>Внебюджет</parameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>144</f>
+					<f>145</f>
 				</c>
 			</c>
 			<c>
@@ -2110,7 +2113,7 @@
 			<c>
 				<i>11</i>
 				<c>
-					<f>145</f>
+					<f>146</f>
 					<parameter>РазмерНадбавки</parameter>
 				</c>
 			</c>
@@ -2122,7 +2125,7 @@
 			</c>
 			<c>
 				<c>
-					<f>146</f>
+					<f>147</f>
 					<parameter>МесячныйФонд</parameter>
 				</c>
 			</c>
@@ -2133,19 +2136,19 @@
 			</c>
 			<c>
 				<c>
-					<f>147</f>
+					<f>148</f>
 					<parameter>МесячныйФондСубсидии</parameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>147</f>
+					<f>148</f>
 					<parameter>МесячныйФондВнебюджет</parameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>102</f>
+					<f>149</f>
 				</c>
 			</c>
 		</row>
@@ -2177,25 +2180,25 @@
 			</c>
 			<c>
 				<c>
-					<f>142</f>
+					<f>143</f>
 					<parameter>КоличествоСтавок</parameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>143</f>
+					<f>144</f>
 					<parameter>Субсидии</parameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>143</f>
+					<f>144</f>
 					<parameter>Внебюджет</parameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>144</f>
+					<f>145</f>
 				</c>
 			</c>
 			<c>
@@ -2207,7 +2210,7 @@
 			<c>
 				<i>11</i>
 				<c>
-					<f>145</f>
+					<f>146</f>
 					<parameter>РазмерНадбавки</parameter>
 				</c>
 			</c>
@@ -2219,7 +2222,7 @@
 			</c>
 			<c>
 				<c>
-					<f>146</f>
+					<f>147</f>
 					<parameter>МесячныйФонд</parameter>
 				</c>
 			</c>
@@ -2230,19 +2233,19 @@
 			</c>
 			<c>
 				<c>
-					<f>147</f>
+					<f>148</f>
 					<parameter>МесячныйФондСубсидии</parameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>147</f>
+					<f>148</f>
 					<parameter>МесячныйФондВнебюджет</parameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>102</f>
+					<f>149</f>
 				</c>
 			</c>
 		</row>
@@ -2461,6 +2464,21 @@
 	<merge>
 		<r>26</r>
 		<c>7</c>
+		<w>1</w>
+	</merge>
+	<merge>
+		<r>26</r>
+		<c>9</c>
+		<w>1</w>
+	</merge>
+	<merge>
+		<r>26</r>
+		<c>11</c>
+		<w>2</w>
+	</merge>
+	<merge>
+		<r>26</r>
+		<c>15</c>
 		<w>1</w>
 	</merge>
 	<merge>
@@ -3309,7 +3327,10 @@
 	</format>
 	<format>
 		<font>5</font>
+		<width>195</width>
 		<horizontalAlignment>Right</horizontalAlignment>
+		<textPlacement>Wrap</textPlacement>
+		<fillType>Parameter</fillType>
 	</format>
 	<format>
 		<bottomBorder>0</bottomBorder>
@@ -3367,6 +3388,10 @@
 		<width>82</width>
 		<horizontalAlignment>Center</horizontalAlignment>
 		<verticalAlignment>Top</verticalAlignment>
+	</format>
+	<format>
+		<font>5</font>
+		<horizontalAlignment>Right</horizontalAlignment>
 	</format>
 	<format>
 		<width>82</width>
@@ -3408,9 +3433,7 @@
 	</format>
 	<format>
 		<font>3</font>
-		<topBorder>0</topBorder>
-		<rightBorder>0</rightBorder>
-		<bottomBorder>0</bottomBorder>
+		<border>0</border>
 		<width>49</width>
 		<horizontalAlignment>Center</horizontalAlignment>
 		<verticalAlignment>Center</verticalAlignment>
@@ -3418,9 +3441,7 @@
 		<fillType>Parameter</fillType>
 	</format>
 	<format>
-		<topBorder>0</topBorder>
-		<rightBorder>0</rightBorder>
-		<bottomBorder>0</bottomBorder>
+		<border>0</border>
 		<width>195</width>
 		<horizontalAlignment>Left</horizontalAlignment>
 		<verticalAlignment>Center</verticalAlignment>
@@ -3428,9 +3449,7 @@
 	</format>
 	<format>
 		<font>3</font>
-		<topBorder>0</topBorder>
-		<rightBorder>0</rightBorder>
-		<bottomBorder>0</bottomBorder>
+		<border>0</border>
 		<width>76</width>
 		<horizontalAlignment>Right</horizontalAlignment>
 		<verticalAlignment>Center</verticalAlignment>
@@ -3439,8 +3458,7 @@
 	</format>
 	<format>
 		<font>3</font>
-		<topBorder>0</topBorder>
-		<bottomBorder>0</bottomBorder>
+		<border>0</border>
 		<width>79</width>
 		<horizontalAlignment>Right</horizontalAlignment>
 		<verticalAlignment>Center</verticalAlignment>
@@ -3449,9 +3467,7 @@
 	</format>
 	<format>
 		<font>3</font>
-		<topBorder>0</topBorder>
-		<rightBorder>0</rightBorder>
-		<bottomBorder>0</bottomBorder>
+		<border>0</border>
 		<width>52</width>
 		<horizontalAlignment>Right</horizontalAlignment>
 		<verticalAlignment>Center</verticalAlignment>
@@ -3460,9 +3476,7 @@
 	</format>
 	<format>
 		<font>3</font>
-		<topBorder>0</topBorder>
-		<rightBorder>0</rightBorder>
-		<bottomBorder>0</bottomBorder>
+		<border>0</border>
 		<width>72</width>
 		<horizontalAlignment>Right</horizontalAlignment>
 		<verticalAlignment>Center</verticalAlignment>
@@ -3470,50 +3484,46 @@
 		<fillType>Parameter</fillType>
 	</format>
 	<format>
-		<topBorder>0</topBorder>
-		<bottomBorder>0</bottomBorder>
+		<width>52</width>
+		<horizontalAlignment>Left</horizontalAlignment>
+		<verticalAlignment>Center</verticalAlignment>
+		<textPlacement>Auto</textPlacement>
+	</format>
+	<format>
+		<border>0</border>
 		<width>16</width>
 		<horizontalAlignment>Right</horizontalAlignment>
 		<verticalAlignment>Center</verticalAlignment>
 		<textPlacement>Wrap</textPlacement>
 	</format>
 	<format>
-		<topBorder>0</topBorder>
-		<bottomBorder>0</bottomBorder>
 		<width>65</width>
-		<horizontalAlignment>Right</horizontalAlignment>
+		<horizontalAlignment>Left</horizontalAlignment>
 		<verticalAlignment>Center</verticalAlignment>
-		<textPlacement>Wrap</textPlacement>
+		<textPlacement>Auto</textPlacement>
 	</format>
 	<format>
-		<topBorder>0</topBorder>
-		<bottomBorder>0</bottomBorder>
+		<border>0</border>
 		<width>59</width>
 		<horizontalAlignment>Right</horizontalAlignment>
 		<verticalAlignment>Center</verticalAlignment>
 		<textPlacement>Wrap</textPlacement>
 	</format>
 	<format>
-		<topBorder>0</topBorder>
-		<bottomBorder>0</bottomBorder>
 		<width>63</width>
-		<horizontalAlignment>Right</horizontalAlignment>
+		<horizontalAlignment>Left</horizontalAlignment>
 		<verticalAlignment>Center</verticalAlignment>
-		<textPlacement>Wrap</textPlacement>
+		<textPlacement>Auto</textPlacement>
 	</format>
 	<format>
-		<topBorder>0</topBorder>
-		<bottomBorder>0</bottomBorder>
 		<width>21</width>
-		<horizontalAlignment>Right</horizontalAlignment>
+		<horizontalAlignment>Left</horizontalAlignment>
 		<verticalAlignment>Center</verticalAlignment>
-		<textPlacement>Wrap</textPlacement>
+		<textPlacement>Auto</textPlacement>
 	</format>
 	<format>
 		<font>3</font>
-		<topBorder>0</topBorder>
-		<rightBorder>0</rightBorder>
-		<bottomBorder>0</bottomBorder>
+		<border>0</border>
 		<width>143</width>
 		<horizontalAlignment>Right</horizontalAlignment>
 		<verticalAlignment>Center</verticalAlignment>
@@ -3521,8 +3531,8 @@
 		<fillType>Parameter</fillType>
 	</format>
 	<format>
-		<leftBorder>0</leftBorder>
-		<topBorder>0</topBorder>
+		<font>3</font>
+		<border>0</border>
 		<width>26</width>
 		<horizontalAlignment>Right</horizontalAlignment>
 		<verticalAlignment>Center</verticalAlignment>
@@ -3530,20 +3540,14 @@
 		<fillType>Parameter</fillType>
 	</format>
 	<format>
-		<topBorder>0</topBorder>
-		<width>143</width>
-		<horizontalAlignment>Right</horizontalAlignment>
-		<verticalAlignment>Center</verticalAlignment>
-		<textPlacement>Block</textPlacement>
-		<fillType>Parameter</fillType>
-	</format>
-	<format>
+		<border>0</border>
 		<width>72</width>
 		<horizontalAlignment>Left</horizontalAlignment>
 		<verticalAlignment>Center</verticalAlignment>
 		<textPlacement>Auto</textPlacement>
 	</format>
 	<format>
+		<border>0</border>
 		<width>99</width>
 		<horizontalAlignment>Left</horizontalAlignment>
 		<verticalAlignment>Center</verticalAlignment>
@@ -3605,6 +3609,10 @@
 		<horizontalAlignment>Right</horizontalAlignment>
 		<textPlacement>Wrap</textPlacement>
 		<fillType>Parameter</fillType>
+	</format>
+	<format>
+		<border>0</border>
+		<textPlacement>Block</textPlacement>
 	</format>
 	<baseSheet>
 		<languageSettings>

@@ -9,6 +9,7 @@
 			<ExtendedConfigurationObject>a5a25ee2-3726-45f8-97df-5117a40d8022</ExtendedConfigurationObject>
 			<Content>
 				<xr:Item xsi:type="xr:MDObjectRef">Report.СписокШтатныхРаботниковСВыплатами</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Catalog.ургюу_РежимРаботы</xr:Item>
 			</Content>
 		</Properties>
 		<ChildObjects/>
