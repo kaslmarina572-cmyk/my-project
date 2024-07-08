@@ -93,6 +93,7 @@
 			<CommonModule>ЗарплатаКадры</CommonModule>
 			<CommonModule>УчетПособийСоциальногоСтрахования</CommonModule>
 			<CommonModule>УправлениеКонтактнойИнформациейЛокализация</CommonModule>
+			<CommonModule>ФизическиеЛицаЗарплатаКадрыКлиентСервер</CommonModule>
 			<SettingsStorage>ХранилищеВариантовОтчетов</SettingsStorage>
 			<DefinedType>ЗначениеПоказателяРасчетаЗарплаты</DefinedType>
 			<DefinedType>ОснованиеПодписи</DefinedType>
