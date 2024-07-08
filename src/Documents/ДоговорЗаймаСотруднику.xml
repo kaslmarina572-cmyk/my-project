@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.16">
+	<Document uuid="965bf12c-af2b-42af-bb55-522c28912941">
+		<InternalInfo>
+			<xr:GeneratedType name="DocumentObject.ДоговорЗаймаСотруднику" category="Object">
+				<xr:TypeId>4c97b273-5924-468e-9656-be4492cfc366</xr:TypeId>
+				<xr:ValueId>e1923f6b-7487-4da8-b365-831badb4db39</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentRef.ДоговорЗаймаСотруднику" category="Ref">
+				<xr:TypeId>4c7cc0a6-4cec-4c33-86be-0dbe7829c1d1</xr:TypeId>
+				<xr:ValueId>b84118d2-df36-4c13-bcd6-00caf91bb389</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentSelection.ДоговорЗаймаСотруднику" category="Selection">
+				<xr:TypeId>6f8be086-dd50-4edc-8495-8e64fb05bde0</xr:TypeId>
+				<xr:ValueId>7179d6eb-c517-44e2-a0dc-f448ae0b01e6</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentList.ДоговорЗаймаСотруднику" category="List">
+				<xr:TypeId>1e27834f-2a62-47c3-8be4-dcd115f0a8fc</xr:TypeId>
+				<xr:ValueId>8526dd9a-456f-4ef4-9da7-01aaa95d0f6b</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentManager.ДоговорЗаймаСотруднику" category="Manager">
+				<xr:TypeId>25209977-9086-430a-8e92-991b415ad240</xr:TypeId>
+				<xr:ValueId>9bd2ea07-526f-4199-87df-7240d0a17bae</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ДоговорЗаймаСотруднику</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>adb6b3d2-7194-4e09-9ad0-477d9f88721b</ExtendedConfigurationObject>
+			<RegisterRecords/>
+		</Properties>
+		<ChildObjects/>
+	</Document>
+</MetaDataObject>

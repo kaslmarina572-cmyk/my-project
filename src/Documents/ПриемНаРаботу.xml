@@ -794,6 +794,45 @@
 					</Type>
 				</Properties>
 			</Attribute>
+			<Attribute uuid="032608d4-336c-4de4-88e2-673053d16da9">
+				<Properties>
+					<Name>ургюу_РежимРаботы</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Режим работы</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+					<Type>
+						<v8:Type>cfg:CatalogRef.ургюу_РежимРаботы</v8:Type>
+					</Type>
+					<PasswordMode>false</PasswordMode>
+					<Format/>
+					<EditFormat/>
+					<ToolTip/>
+					<MarkNegatives>false</MarkNegatives>
+					<Mask/>
+					<MultiLine>false</MultiLine>
+					<ExtendedEdit>false</ExtendedEdit>
+					<MinValue xsi:nil="true"/>
+					<MaxValue xsi:nil="true"/>
+					<FillFromFillingValue>false</FillFromFillingValue>
+					<FillValue xsi:nil="true"/>
+					<FillChecking>DontCheck</FillChecking>
+					<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
+					<ChoiceParameterLinks/>
+					<ChoiceParameters/>
+					<QuickChoice>Auto</QuickChoice>
+					<CreateOnInput>Auto</CreateOnInput>
+					<ChoiceForm/>
+					<LinkByType/>
+					<ChoiceHistoryOnInput>Auto</ChoiceHistoryOnInput>
+					<Indexing>DontIndex</Indexing>
+					<FullTextSearch>Use</FullTextSearch>
+					<DataHistory>Use</DataHistory>
+				</Properties>
+			</Attribute>
 			<Form>ФормаДокумента</Form>
 			<TabularSection uuid="6331f8be-79d9-4914-8ba2-a0e6a8384b58">
 				<InternalInfo>
@@ -980,6 +1019,55 @@
 									<v8:Digits>15</v8:Digits>
 									<v8:FractionDigits>2</v8:FractionDigits>
 									<v8:AllowedSign>Any</v8:AllowedSign>
+								</v8:NumberQualifiers>
+							</Type>
+						</Properties>
+					</Attribute>
+				</ChildObjects>
+			</TabularSection>
+			<TabularSection uuid="d1a2cd34-dfea-4e02-9f72-4cfc2827c603">
+				<InternalInfo>
+					<xr:GeneratedType name="DocumentTabularSection.ПриемНаРаботу.ЕжегодныеОтпуска" category="TabularSection">
+						<xr:TypeId>05e9c653-eb6a-4058-866f-c387e6376701</xr:TypeId>
+						<xr:ValueId>4fff6642-3b7a-4f21-a6a7-4e07e45a649c</xr:ValueId>
+					</xr:GeneratedType>
+					<xr:GeneratedType name="DocumentTabularSectionRow.ПриемНаРаботу.ЕжегодныеОтпуска" category="TabularSectionRow">
+						<xr:TypeId>a652f58b-5ff6-4392-9f6b-806cd337166c</xr:TypeId>
+						<xr:ValueId>1322da58-3ef4-4024-ae3b-01fe19328382</xr:ValueId>
+					</xr:GeneratedType>
+				</InternalInfo>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ЕжегодныеОтпуска</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>20feef71-4f04-44a5-be91-665c715e502c</ExtendedConfigurationObject>
+				</Properties>
+				<ChildObjects>
+					<Attribute uuid="5829ff06-d0ef-419a-ba99-d8e7848e16b4">
+						<InternalInfo/>
+						<Properties>
+							<ObjectBelonging>Adopted</ObjectBelonging>
+							<Name>ВидЕжегодногоОтпуска</Name>
+							<Comment/>
+							<ExtendedConfigurationObject>68f0ca4b-e080-4ef0-bc0c-8d7e305389c2</ExtendedConfigurationObject>
+							<Type>
+								<v8:Type>cfg:CatalogRef.ВидыОтпусков</v8:Type>
+							</Type>
+						</Properties>
+					</Attribute>
+					<Attribute uuid="b64c0022-46f2-4497-92b6-ad653f8ec40e">
+						<InternalInfo/>
+						<Properties>
+							<ObjectBelonging>Adopted</ObjectBelonging>
+							<Name>КоличествоДнейВГод</Name>
+							<Comment/>
+							<ExtendedConfigurationObject>dbdeb611-3690-47a9-8d64-47d4504fcc98</ExtendedConfigurationObject>
+							<Type>
+								<v8:Type>xs:decimal</v8:Type>
+								<v8:NumberQualifiers>
+									<v8:Digits>2</v8:Digits>
+									<v8:FractionDigits>0</v8:FractionDigits>
+									<v8:AllowedSign>Nonnegative</v8:AllowedSign>
 								</v8:NumberQualifiers>
 							</Type>
 						</Properties>

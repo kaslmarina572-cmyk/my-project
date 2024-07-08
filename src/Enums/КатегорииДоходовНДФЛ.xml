@@ -1,0 +1,26 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.16">
+	<Enum uuid="a78d254f-921f-4f40-8f6d-9ca6977f5660">
+		<InternalInfo>
+			<xr:GeneratedType name="EnumRef.КатегорииДоходовНДФЛ" category="Ref">
+				<xr:TypeId>a65f94e3-e5a5-45c8-a1ac-629a21dcae6b</xr:TypeId>
+				<xr:ValueId>6453cea8-26cf-4059-96a2-3136e3a6fc20</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumManager.КатегорииДоходовНДФЛ" category="Manager">
+				<xr:TypeId>a21c9d5e-7697-4e82-a8a4-e2fb294be1dd</xr:TypeId>
+				<xr:ValueId>29dbad97-c7b9-4410-891e-5f0766fb41d7</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumList.КатегорииДоходовНДФЛ" category="List">
+				<xr:TypeId>9eae5bd3-47ae-429c-8355-85e5db9f2560</xr:TypeId>
+				<xr:ValueId>f18dfbba-0323-49ac-b4ff-1204537cb501</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>КатегорииДоходовНДФЛ</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>55c07d7a-bb2c-4111-9c68-c398f0267617</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects/>
+	</Enum>
+</MetaDataObject>
