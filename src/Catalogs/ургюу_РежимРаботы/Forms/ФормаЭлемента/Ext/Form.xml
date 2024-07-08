@@ -1,0 +1,327 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.16">
+	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
+	<UseForFoldersAndItems>Items</UseForFoldersAndItems>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<ChildItems>
+		<UsualGroup name="Группа1" id="86">
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="Группа1РасширеннаяПодсказка" id="87"/>
+			<ChildItems>
+				<InputField name="Код" id="1">
+					<DataPath>Объект.Code</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="КодКонтекстноеМеню" id="2"/>
+					<ExtendedTooltip name="КодРасширеннаяПодсказка" id="3"/>
+				</InputField>
+				<InputField name="Наименование" id="4">
+					<DataPath>Объект.Description</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="НаименованиеКонтекстноеМеню" id="5"/>
+					<ExtendedTooltip name="НаименованиеРасширеннаяПодсказка" id="6"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<InputField name="ВидРабочегоВремени" id="28">
+			<DataPath>Объект.ВидРабочегоВремени</DataPath>
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Продолжительность рабочего времени, часов в неделю</v8:content>
+				</v8:item>
+			</Title>
+			<EditMode>EnterOnInput</EditMode>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="ВидРабочегоВремениКонтекстноеМеню" id="29"/>
+			<ExtendedTooltip name="ВидРабочегоВремениРасширеннаяПодсказка" id="30"/>
+		</InputField>
+		<InputField name="ВидРаботы" id="31">
+			<DataPath>Объект.ВидРаботы</DataPath>
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Продолжительность рабочей недели</v8:content>
+				</v8:item>
+			</Title>
+			<EditMode>EnterOnInput</EditMode>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="ВидРаботыКонтекстноеМеню" id="32"/>
+			<ExtendedTooltip name="ВидРаботыРасширеннаяПодсказка" id="33"/>
+		</InputField>
+		<UsualGroup name="Группа4" id="92">
+			<Group>AlwaysHorizontal</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="Группа4РасширеннаяПодсказка" id="93"/>
+			<ChildItems>
+				<UsualGroup name="Группа5" id="94">
+					<Group>Vertical</Group>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="Группа5РасширеннаяПодсказка" id="95"/>
+					<ChildItems>
+						<UsualGroup name="Группа2" id="88">
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="Группа2РасширеннаяПодсказка" id="89"/>
+							<ChildItems>
+								<InputField name="ЧасыРаботыНачало" id="10">
+									<DataPath>Объект.ЧасыРаботыНачало</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Часы работы с</v8:content>
+										</v8:item>
+									</Title>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ЧасыРаботыНачалоКонтекстноеМеню" id="11"/>
+									<ExtendedTooltip name="ЧасыРаботыНачалоРасширеннаяПодсказка" id="12"/>
+								</InputField>
+								<InputField name="ЧасыРаботыОкончание" id="13">
+									<DataPath>Объект.ЧасыРаботыОкончание</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>по</v8:content>
+										</v8:item>
+									</Title>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ЧасыРаботыОкончаниеКонтекстноеМеню" id="14"/>
+									<ExtendedTooltip name="ЧасыРаботыОкончаниеРасширеннаяПодсказка" id="15"/>
+								</InputField>
+								<InputField name="РабочееВремя" id="25">
+									<DataPath>Объект.РабочееВремя</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Часов в неделю</v8:content>
+										</v8:item>
+									</Title>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="РабочееВремяКонтекстноеМеню" id="26"/>
+									<ExtendedTooltip name="РабочееВремяРасширеннаяПодсказка" id="27"/>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="Группа3" id="90">
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="Группа3РасширеннаяПодсказка" id="91"/>
+							<ChildItems>
+								<InputField name="ЧасыПерерываНачало" id="16">
+									<DataPath>Объект.ЧасыПерерываНачало</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Часы перерыва с</v8:content>
+										</v8:item>
+									</Title>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ЧасыПерерываНачалоКонтекстноеМеню" id="17"/>
+									<ExtendedTooltip name="ЧасыПерерываНачалоРасширеннаяПодсказка" id="18"/>
+								</InputField>
+								<InputField name="ЧасыПерерываОкончание" id="19">
+									<DataPath>Объект.ЧасыПерерываОкончание</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>по</v8:content>
+										</v8:item>
+									</Title>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ЧасыПерерываОкончаниеКонтекстноеМеню" id="20"/>
+									<ExtendedTooltip name="ЧасыПерерываОкончаниеРасширеннаяПодсказка" id="21"/>
+								</InputField>
+								<CheckBoxField name="ДвеСмены" id="22">
+									<DataPath>Объект.ДвеСмены</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="ДвеСменыКонтекстноеМеню" id="23"/>
+									<ExtendedTooltip name="ДвеСменыРасширеннаяПодсказка" id="24"/>
+								</CheckBoxField>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</UsualGroup>
+				<UsualGroup name="Группа6" id="96">
+					<Group>Vertical</Group>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="Группа6РасширеннаяПодсказка" id="97"/>
+					<ChildItems>
+						<InputField name="РабочиеДни" id="34">
+							<DataPath>Объект.РабочиеДни</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Рабочая неделя</v8:content>
+								</v8:item>
+							</Title>
+							<EditMode>EnterOnInput</EditMode>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="РабочиеДниКонтекстноеМеню" id="35"/>
+							<ExtendedTooltip name="РабочиеДниРасширеннаяПодсказка" id="36"/>
+						</InputField>
+						<InputField name="НормальноеСменное" id="37">
+							<DataPath>Объект.НормальноеСменное</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Продолжительность рабочего времени</v8:content>
+								</v8:item>
+							</Title>
+							<EditMode>EnterOnInput</EditMode>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="НормальноеСменноеКонтекстноеМеню" id="38"/>
+							<ExtendedTooltip name="НормальноеСменноеРасширеннаяПодсказка" id="39"/>
+						</InputField>
+						<UsualGroup name="Группа7" id="98">
+							<Group>AlwaysHorizontal</Group>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="Группа7РасширеннаяПодсказка" id="99"/>
+							<ChildItems>
+								<CheckBoxField name="РежимПоПВТР" id="40">
+									<DataPath>Объект.РежимПоПВТР</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="РежимПоПВТРКонтекстноеМеню" id="41"/>
+									<ExtendedTooltip name="РежимПоПВТРРасширеннаяПодсказка" id="42"/>
+								</CheckBoxField>
+								<InputField name="График" id="43">
+									<DataPath>Объект.График</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>График работы</v8:content>
+										</v8:item>
+									</Title>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ГрафикКонтекстноеМеню" id="44"/>
+									<ExtendedTooltip name="ГрафикРасширеннаяПодсказка" id="45"/>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</UsualGroup>
+			</ChildItems>
+		</UsualGroup>
+		<Table name="ГрафикРаботы" id="46">
+			<Representation>List</Representation>
+			<AutoInsertNewRow>true</AutoInsertNewRow>
+			<EnableStartDrag>true</EnableStartDrag>
+			<EnableDrag>true</EnableDrag>
+			<DataPath>Объект.ГрафикРаботы</DataPath>
+			<RowFilter xsi:nil="true"/>
+			<ContextMenu name="ГрафикРаботыКонтекстноеМеню" id="47"/>
+			<AutoCommandBar name="ГрафикРаботыКоманднаяПанель" id="48"/>
+			<ExtendedTooltip name="ГрафикРаботыРасширеннаяПодсказка" id="49"/>
+			<SearchStringAddition name="ГрафикРаботыСтрокаПоиска" id="50">
+				<AdditionSource>
+					<Item>ГрафикРаботы</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ГрафикРаботыСтрокаПоискаКонтекстноеМеню" id="51"/>
+				<ExtendedTooltip name="ГрафикРаботыСтрокаПоискаРасширеннаяПодсказка" id="52"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="ГрафикРаботыСостояниеПросмотра" id="53">
+				<AdditionSource>
+					<Item>ГрафикРаботы</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ГрафикРаботыСостояниеПросмотраКонтекстноеМеню" id="54"/>
+				<ExtendedTooltip name="ГрафикРаботыСостояниеПросмотраРасширеннаяПодсказка" id="55"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="ГрафикРаботыУправлениеПоиском" id="56">
+				<AdditionSource>
+					<Item>ГрафикРаботы</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="ГрафикРаботыУправлениеПоискомКонтекстноеМеню" id="57"/>
+				<ExtendedTooltip name="ГрафикРаботыУправлениеПоискомРасширеннаяПодсказка" id="58"/>
+			</SearchControlAddition>
+			<ChildItems>
+				<LabelField name="ГрафикРаботыНомерСтроки" id="59">
+					<DataPath>Объект.ГрафикРаботы.LineNumber</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ГрафикРаботыНомерСтрокиКонтекстноеМеню" id="60"/>
+					<ExtendedTooltip name="ГрафикРаботыНомерСтрокиРасширеннаяПодсказка" id="61"/>
+				</LabelField>
+				<InputField name="ГрафикРаботыДеньНедели" id="62">
+					<DataPath>Объект.ГрафикРаботы.ДеньНедели</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ГрафикРаботыДеньНеделиКонтекстноеМеню" id="63"/>
+					<ExtendedTooltip name="ГрафикРаботыДеньНеделиРасширеннаяПодсказка" id="64"/>
+				</InputField>
+				<InputField name="ГрафикРаботыНачалоРаботы" id="65">
+					<DataPath>Объект.ГрафикРаботы.НачалоРаботы</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ГрафикРаботыНачалоРаботыКонтекстноеМеню" id="66"/>
+					<ExtendedTooltip name="ГрафикРаботыНачалоРаботыРасширеннаяПодсказка" id="67"/>
+				</InputField>
+				<InputField name="ГрафикРаботыОкончаниеРаботы" id="68">
+					<DataPath>Объект.ГрафикРаботы.ОкончаниеРаботы</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ГрафикРаботыОкончаниеРаботыКонтекстноеМеню" id="69"/>
+					<ExtendedTooltip name="ГрафикРаботыОкончаниеРаботыРасширеннаяПодсказка" id="70"/>
+				</InputField>
+				<InputField name="ГрафикРаботыНачалоПерерыв" id="71">
+					<DataPath>Объект.ГрафикРаботы.НачалоПерерыв</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ГрафикРаботыНачалоПерерывКонтекстноеМеню" id="72"/>
+					<ExtendedTooltip name="ГрафикРаботыНачалоПерерывРасширеннаяПодсказка" id="73"/>
+				</InputField>
+				<InputField name="ГрафикРаботыОкончаниеПерерыв" id="74">
+					<DataPath>Объект.ГрафикРаботы.ОкончаниеПерерыв</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ГрафикРаботыОкончаниеПерерывКонтекстноеМеню" id="75"/>
+					<ExtendedTooltip name="ГрафикРаботыОкончаниеПерерывРасширеннаяПодсказка" id="76"/>
+				</InputField>
+				<CheckBoxField name="ГрафикРаботыВыходной" id="77">
+					<DataPath>Объект.ГрафикРаботы.Выходной</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="ГрафикРаботыВыходнойКонтекстноеМеню" id="78"/>
+					<ExtendedTooltip name="ГрафикРаботыВыходнойРасширеннаяПодсказка" id="79"/>
+				</CheckBoxField>
+				<InputField name="ГрафикРаботыСмена" id="80">
+					<DataPath>Объект.ГрафикРаботы.Смена</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ГрафикРаботыСменаКонтекстноеМеню" id="81"/>
+					<ExtendedTooltip name="ГрафикРаботыСменаРасширеннаяПодсказка" id="82"/>
+				</InputField>
+				<InputField name="ГрафикРаботыКоличествоЧасов" id="83">
+					<DataPath>Объект.ГрафикРаботы.КоличествоЧасов</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ГрафикРаботыКоличествоЧасовКонтекстноеМеню" id="84"/>
+					<ExtendedTooltip name="ГрафикРаботыКоличествоЧасовРасширеннаяПодсказка" id="85"/>
+				</InputField>
+			</ChildItems>
+		</Table>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:CatalogObject.ургюу_РежимРаботы</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+		</Attribute>
+	</Attributes>
+</Form>

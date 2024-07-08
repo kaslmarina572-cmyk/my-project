@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.16">
+	<Catalog uuid="0ae893ba-0913-4eb3-8668-ca56e980812d">
+		<InternalInfo>
+			<xr:GeneratedType name="CatalogObject.ВидыОтпусков" category="Object">
+				<xr:TypeId>1e190151-1b0a-40ac-911b-b1cd515e8280</xr:TypeId>
+				<xr:ValueId>145db299-6839-4a86-8603-472e3a3c6e4b</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogRef.ВидыОтпусков" category="Ref">
+				<xr:TypeId>8fba4e0f-0755-4eac-ba38-c7ad8cdabd24</xr:TypeId>
+				<xr:ValueId>3a8ab16e-3704-46e3-8efb-22017eb21858</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogSelection.ВидыОтпусков" category="Selection">
+				<xr:TypeId>ee92b358-92e2-4a22-a646-5710b57124aa</xr:TypeId>
+				<xr:ValueId>03aa406a-8153-413d-9ec9-adfc7c1ff3c8</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogList.ВидыОтпусков" category="List">
+				<xr:TypeId>68ac0f3c-983b-45ef-a6e4-6b036755572c</xr:TypeId>
+				<xr:ValueId>4bd9d4b0-0dbb-4e46-bdca-a2b569d522ec</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogManager.ВидыОтпусков" category="Manager">
+				<xr:TypeId>49ec6f38-f0e3-4782-93aa-b45a3e5dae93</xr:TypeId>
+				<xr:ValueId>9ff973ab-0bd3-4850-abf4-2a12f4ba4a2c</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ВидыОтпусков</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>4b94aeb2-0ac5-4318-9bbd-8a3b4b6f8851</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects/>
+	</Catalog>
+</MetaDataObject>

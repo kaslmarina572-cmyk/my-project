@@ -10,8 +10,9 @@
 			<Content>
 				<xr:Item xsi:type="xr:MDObjectRef">Document.ургюу_ПоручениеДополнительнойРаботыДС</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Catalog.ургюу_ВидыДополнительныхРабот</xr:Item>
-				<xr:Item xsi:type="xr:MDObjectRef">e0254bd4-401f-472e-8181-b696ede16fe7</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Enum.ургюу_ВидСрокаТрудовогоДоговора</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Enum.ургюу_НормальноеСокращенное</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Enum.ургюу_РабочиеДни</xr:Item>
 			</Content>
 		</Properties>
 		<ChildObjects>
