@@ -1754,12 +1754,6 @@
 				<i>4</i>
 				<c>
 					<f>113</f>
-					<tl>
-						<v8:item>
-							<v8:lang>ru</v8:lang>
-							<v8:content>должность</v8:content>
-						</v8:item>
-					</tl>
 				</c>
 			</c>
 			<c>
@@ -3333,9 +3327,7 @@
 		<fillType>Parameter</fillType>
 	</format>
 	<format>
-		<bottomBorder>0</bottomBorder>
 		<textPlacement>Wrap</textPlacement>
-		<fillType>Parameter</fillType>
 	</format>
 	<format>
 		<bottomBorder>0</bottomBorder>
@@ -3356,7 +3348,7 @@
 		<fillType>Parameter</fillType>
 	</format>
 	<format>
-		<horizontalAlignment>Center</horizontalAlignment>
+		<horizontalAlignment>Right</horizontalAlignment>
 		<verticalAlignment>Top</verticalAlignment>
 	</format>
 	<format>
