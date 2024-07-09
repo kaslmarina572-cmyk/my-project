@@ -83,6 +83,8 @@
 			<Role>ургюу_Категории</Role>
 			<Role>БазовыеПраваАналитикаДанных</Role>
 			<Role>ургюу_Отчеты</Role>
+			<Role>ургюу_Кадры</Role>
+			<Role>ургюу_ФЭУ</Role>
 			<CommonModule>РасчетЗарплатыРасширенныйКлиент</CommonModule>
 			<CommonModule>ЭлектронныеТрудовыеКнижки</CommonModule>
 			<CommonModule>СтатистикаПерсоналаРасширенный</CommonModule>
@@ -143,6 +145,7 @@
 			<Catalog>Контрагенты</Catalog>
 			<Catalog>ВидыОтпусков</Catalog>
 			<Catalog>ВидыКонтактнойИнформации</Catalog>
+			<Catalog>ургюу_ВидыОперацийКадровоеПеремещение</Catalog>
 			<Catalog>ургюу_РежимРаботы</Catalog>
 			<Document>ДоговорРаботыУслуги</Document>
 			<Document>ИзменениеШтатногоРасписания</Document>
