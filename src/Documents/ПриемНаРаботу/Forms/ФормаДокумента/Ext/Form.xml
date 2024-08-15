@@ -2406,6 +2406,18 @@
 											<ContextMenu name="УсловияОказанияМедпомощиКонтекстноеМеню" id="641"/>
 											<ExtendedTooltip name="УсловияОказанияМедпомощиРасширеннаяПодсказка" id="642"/>
 										</InputField>
+										<InputField name="ургюу_УсловияТруда" id="893">
+											<DataPath>Объект.ургюу_УсловияТруда</DataPath>
+											<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+											<ContextMenu name="ургюу_УсловияТрудаКонтекстноеМеню" id="894"/>
+											<ExtendedTooltip name="ургюу_УсловияТрудаРасширеннаяПодсказка" id="895"/>
+										</InputField>
+										<InputField name="ургюу_УсловияТрудаОснование" id="896">
+											<DataPath>Объект.ургюу_УсловияТрудаОснование</DataPath>
+											<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+											<ContextMenu name="ургюу_УсловияТрудаОснованиеКонтекстноеМеню" id="897"/>
+											<ExtendedTooltip name="ургюу_УсловияТрудаОснованиеРасширеннаяПодсказка" id="898"/>
+										</InputField>
 									</ChildItems>
 								</UsualGroup>
 							</ChildItems>

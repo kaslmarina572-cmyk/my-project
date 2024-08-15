@@ -75,10 +75,12 @@
 			<StyleItem>ЦветФонаУдачнойОтправки</StyleItem>
 			<StyleItem>ЦветФонаОшибкиОтправки</StyleItem>
 			<StyleItem>ТекстИнформационнойНадписи</StyleItem>
+			<StyleItem>ИтогиФонГруппы</StyleItem>
 			<CommonPicture>ПротоколСОшибкой</CommonPicture>
 			<CommonPicture>ОперацияВыполненаУспешно</CommonPicture>
 			<CommonPicture>Скрепка</CommonPicture>
 			<CommonPicture>КоллекцияСкрепка</CommonPicture>
+			<CommonPicture>Сумма</CommonPicture>
 			<Role>ургюу_ОсновнаяРоль</Role>
 			<Role>ургюу_Категории</Role>
 			<Role>БазовыеПраваАналитикаДанных</Role>
@@ -190,6 +192,7 @@
 			<Enum>ургюу_НормальноеСокращенное</Enum>
 			<Enum>ургюу_РабочиеДни</Enum>
 			<Enum>ургюу_ДниНедели</Enum>
+			<Enum>ургюу_УсловияТруда</Enum>
 			<Report>Доработка_СтатистикаПерсонала</Report>
 			<Report>СписокШтатныхРаботниковСВыплатами</Report>
 			<Report>ШтатноеРасписаниеНачисления</Report>
@@ -201,6 +204,7 @@
 			<InformationRegister>ШтатноеРасписаниеОрганизаций</InformationRegister>
 			<InformationRegister>ПлановыеНачисленияРаботниковОрганизаций</InformationRegister>
 			<InformationRegister>МинимальнаяОплатаТрудаРФ</InformationRegister>
+			<InformationRegister>ИсторияИспользованияШтатногоРасписания</InformationRegister>
 			<AccumulationRegister>БронированиеШтатныхЕдиницОрганизаций</AccumulationRegister>
 			<ChartOfCharacteristicTypes>ургюу_Константы</ChartOfCharacteristicTypes>
 			<ChartOfCharacteristicTypes>ДополнительныеРеквизитыИСведения</ChartOfCharacteristicTypes>
