@@ -119,6 +119,7 @@
 		<field xsi:type="DataSetFieldField">
 			<dataPath>ЗамещениеСотрудника</dataPath>
 			<field>ЗамещениеСотрудника</field>
+			<presentationExpression>ЗамещениеСотрудникаНаименование</presentationExpression>
 		</field>
 		<field xsi:type="DataSetFieldField">
 			<dataPath>КвалификационнаяГруппа</dataPath>
@@ -768,6 +769,36 @@
 				</v8:item>
 			</title>
 		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Уволен</dataPath>
+			<field>Уволен</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Уволен</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>НадбавкаВидРасчетаПунктПоложенияПорядок</dataPath>
+			<field>НадбавкаВидРасчетаПунктПоложенияПорядок</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Надбавка вид расчета пункт положения порядок</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ХарактерВыплатыПорядок</dataPath>
+			<field>ХарактерВыплатыПорядок</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Характер выплаты порядок</v8:content>
+				</v8:item>
+			</title>
+		</field>
 		<dataSource>ИсточникДанных1</dataSource>
 		<query>ВЫБРАТЬ
 	РаботникиОрганизаций.Сотрудник КАК Сотрудник,
@@ -895,7 +926,13 @@
 	РаботникиОрганизацийСрезПоследних.КФОПорядок КАК КФОПорядок,
 	РаботникиОрганизацийСрезПоследних.ПКГКУ КАК ПКГКУ,
 	РаботникиОрганизацийСрезПоследних.УченаяСтепень КАК УченаяСтепень,
-	РаботникиОрганизацийСрезПоследних.УченоеЗвание КАК УченоеЗвание
+	РаботникиОрганизацийСрезПоследних.УченоеЗвание КАК УченоеЗвание,
+	ВЫБОР
+		КОГДА ВТ_ДатаУвольнения.ДатаУвольненияСотрудника ЕСТЬ NULL
+				ИЛИ ВТ_ДатаУвольнения.ДатаУвольненияСотрудника &lt; &amp;Период
+			ТОГДА ЛОЖЬ
+		ИНАЧЕ ИСТИНА
+	КОНЕЦ КАК Уволен
 ПОМЕСТИТЬ ВТ_РаботникиОрганизаций
 ИЗ
 	РегистрСведений.РаботникиОрганизаций.СрезПоследних(
@@ -935,6 +972,7 @@
 					ТОГДА РаботникиОрганизацийСрезПоследних.ПричинаИзмененияСостоянияЗавершения
 				ИНАЧЕ РаботникиОрганизацийСрезПоследних.ПричинаИзмененияСостояния
 			КОНЕЦ В ("Отмена дополнительной работы", "Увольнение")
+	И НЕ РаботникиОрганизацийСрезПоследних.Сотрудник.ПометкаУдаления
 ;
 
 ////////////////////////////////////////////////////////////////////////////////
@@ -2244,6 +2282,7 @@
 	ВТ_ПланФакт.НадбавкаПоказательИныеЦели КАК НадбавкаИныеЦели,
 	ВЫБОР
 		КОГДА ВТ_ПланФакт.НадбавкаВидРасчета = "Оклад по дням"
+				ИЛИ ВТ_ПланФакт.НадбавкаВидРасчета = "ОкладПоДням"
 			ТОГДА "Оклад"
 		КОГДА ВТ_ПланФакт.НадбавкаВидРасчета = "Районный коэффициент"
 			ТОГДА "Районный коэффициент (Ежемесячно 6.2.)"
@@ -2278,7 +2317,7 @@
 	ВТ_ПланФакт.РаботаетПоГрафикуНеполнойРабочейНедели КАК РаботаетПоГрафикуНеполнойРабочейНедели,
 	ЕСТЬNULL(ВТ_РаботникиОрганизаций.ДолжностьКатегорияДолжности, "") КАК ДолжностьКатегорияДолжности,
 	ВТ_РаботникиОрганизаций.Должность КАК ДолжностьНаименование,
-	ВТ_РаботникиОрганизаций.ЗамещениеСотрудника.Наименование КАК ЗамещениеСотрудникаНаименование,
+	Представление(ВТ_РаботникиОрганизаций.ЗамещениеСотрудника.ФизическоеЛицо) КАК ЗамещениеСотрудникаНаименование,
 	ВТ_ПланФакт.Категория.Наименование КАК КатегорияНаименование,
 	ВТ_ПланФакт.КвалификационнаяГруппа.Наименование КАК КвалификационнаяГруппаНаименование,
 	ВТ_РаботникиОрганизаций.КвалификационныйУровень.Наименование КАК КвалификационныйУровеньНаименование,
@@ -2302,8 +2341,6 @@
 			ТОГДА -1
 		КОГДА ВТ_ПланФакт.НадбавкаВидРасчета = "Районный коэффициент"
 			ТОГДА 999
-		КОГДА ВТ_ПланФакт.НадбавкаВидРасчета = "Надбавка за стаж работы"
-			ТОГДА 180
 		ИНАЧЕ ургюу_ПорядокВидаРасчета.Порядок
 	КОНЕЦ КАК ПорядокНадбавка,
 	ВТ_ПланФакт.План КАК План,
@@ -2334,7 +2371,16 @@
 			ТОГДА ""
 		ИНАЧЕ ВТ_ПланФакт.НадбавкаВидРасчетаХарактерВыплаты
 	КОНЕЦ КАК ХарактерВыплаты,
-	ургюу_ПорядокВидаРасчета.Код КАК ПорядокКод
+	ургюу_ПорядокВидаРасчета.Код КАК ПорядокКод,
+	ВЫБОР
+		КОГДА ВТ_РаботникиОрганизаций.Уволен ЕСТЬ NULL
+			ТОГДА ЛОЖЬ
+		ИНАЧЕ ВТ_РаботникиОрганизаций.Уволен
+	КОНЕЦ КАК Уволен,
+	ВТ_ПланФакт.НадбавкаВидРасчетаПунктПоложения КАК НадбавкаВидРасчетаПунктПоложения,
+	ВТ_ПланФакт.НадбавкаПоказатель КАК НадбавкаПоказатель,
+	ВТ_ПланФакт.НадбавкаПоказательПлан КАК НадбавкаПоказательПлан
+ПОМЕСТИТЬ ВТ
 {ВЫБРАТЬ
 	ПодразделениеОрганизации.*,
 	Должность.*,
@@ -2488,11 +2534,120 @@
 	ВТ_ПланФакт.Сотрудник.ФизическоеЛицо.Наименование,
 	ВТ_РаботникиОрганизаций.ПКГКУ,
 	ВТ_ПланФакт.План}
+;
 
-УПОРЯДОЧИТЬ ПО
-	ПорядокПодразделение,
-	ПорядокНадбавка,
-	СотрудникНаименование</query>
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	ВТ.ПодразделениеОрганизации КАК ПодразделениеОрганизации,
+	ВТ.Должность КАК Должность,
+	ВТ.СтавокИтогоПлан КАК СтавокИтогоПлан,
+	ВТ.СтавокБюджетПлан КАК СтавокБюджетПлан,
+	ВТ.СтавокВнебюджетПлан КАК СтавокВнебюджетПлан,
+	ВТ.СтавокИныеЦелиПлан КАК СтавокИныеЦелиПлан,
+	ВТ.Сотрудник КАК Сотрудник,
+	ВТ.КФО КАК КФО,
+	ВТ.ВидЗанятости КАК ВидЗанятости,
+	ВТ.Договор КАК Договор,
+	ВТ.КвалификационнаяГруппа КАК КвалификационнаяГруппа,
+	ВТ.КвалификационныйУровень КАК КвалификационныйУровень,
+	ВТ.Категория КАК Категория,
+	ВТ.Состояние КАК Состояние,
+	ВТ.ЗамещениеСотрудника КАК ЗамещениеСотрудника,
+	ВТ.Физлицо КАК Физлицо,
+	ВТ.СтавокБюджет КАК СтавокБюджет,
+	ВТ.СтавокВнебюджет КАК СтавокВнебюджет,
+	ВТ.СтавокИныеЦели КАК СтавокИныеЦели,
+	ВТ.СтавокИтого КАК СтавокИтого,
+	ВТ.СтавокИтогоВакансия КАК СтавокИтогоВакансия,
+	ВТ.СтавокБюджетВакансия КАК СтавокБюджетВакансия,
+	ВТ.СтавокВнебюджетВакансия КАК СтавокВнебюджетВакансия,
+	ВТ.СтавокИныеЦелиВакансия КАК СтавокИныеЦелиВакансия,
+	ВТ.Надбавка КАК Надбавка,
+	ВТ.НадбавкаБюджет КАК НадбавкаБюджет,
+	ВТ.НадбавкаВнебюджет КАК НадбавкаВнебюджет,
+	ВТ.НадбавкаИныеЦели КАК НадбавкаИныеЦели,
+	ВТ.НадбавкаВидРасчета КАК НадбавкаВидРасчета,
+	ВТ.ПорядокШтатное КАК ПорядокШтатное,
+	ВЫБОР
+		КОГДА ВТ.НадбавкаВидРасчета = "Оклад"
+			ТОГДА ВТ.НадбавкаПоказательПлан - ВТ.НадбавкаПоказатель
+		ИНАЧЕ 0
+	КОНЕЦ КАК НадбавкаПлан,
+	ВТ.НадбавкаБюджетПлан КАК НадбавкаБюджетПлан,
+	ВТ.НадбавкаВнебюджетПлан КАК НадбавкаВнебюджетПлан,
+	ВТ.НадбавкаИныеЦелиПлан КАК НадбавкаИныеЦелиПлан,
+	ВТ.НадбавкаВакансия КАК НадбавкаВакансия,
+	ВТ.СвободнаяСтавка КАК СвободнаяСтавка,
+	ВТ.СвободныхСтавокНадбавкаПоказатель КАК СвободныхСтавокНадбавкаПоказатель,
+	ВТ.СвободныхСтавокНадбавкаПоказательБюджет КАК СвободныхСтавокНадбавкаПоказательБюджет,
+	ВТ.СвободныхСтавокНадбавкаПоказательВнебюджет КАК СвободныхСтавокНадбавкаПоказательВнебюджет,
+	ВТ.СвободныхСтавокНадбавкаПоказательИныеЦели КАК СвободныхСтавокНадбавкаПоказательИныеЦели,
+	ВТ.СвободныхСтавокБюджет КАК СвободныхСтавокБюджет,
+	ВТ.СвободныхСтавокВнебюджет КАК СвободныхСтавокВнебюджет,
+	ВТ.СвободныхСтавокИныеЦели КАК СвободныхСтавокИныеЦели,
+	ВТ.СвободныхСтавокИтого КАК СвободныхСтавокИтого,
+	ВТ.НадбавкаКФО КАК НадбавкаКФО,
+	ВТ.ПорядокПодразделение КАК ПорядокПодразделение,
+	ВТ.СвободноСтавокПоЗамещению КАК СвободноСтавокПоЗамещению,
+	ВТ.РаботаетПоГрафикуНеполнойРабочейНедели КАК РаботаетПоГрафикуНеполнойРабочейНедели,
+	ВТ.ДолжностьКатегорияДолжности КАК ДолжностьКатегорияДолжности,
+	ВТ.ДолжностьНаименование КАК ДолжностьНаименование,
+	ВТ.ЗамещениеСотрудникаНаименование КАК ЗамещениеСотрудникаНаименование,
+	ВТ.КатегорияНаименование КАК КатегорияНаименование,
+	ВТ.КвалификационнаяГруппаНаименование КАК КвалификационнаяГруппаНаименование,
+	ВТ.КвалификационныйУровеньНаименование КАК КвалификационныйУровеньНаименование,
+	ВТ.КФОПорядок КАК КФОПорядок,
+	ВТ.НадбавкаВидРасчетаКод КАК НадбавкаВидРасчетаКод,
+	ВТ.НадбавкаВидРасчетаПорядок КАК НадбавкаВидРасчетаПорядок,
+	ВТ.НадбавкаКФОПорядок КАК НадбавкаКФОПорядок,
+	ВТ.ПодразделениеОрганизацииНаименование КАК ПодразделениеОрганизацииНаименование,
+	ВТ.СостояниеПорядок КАК СостояниеПорядок,
+	ВТ.СотрудникНаименование КАК СотрудникНаименование,
+	ВТ.ФизлицоНаименование КАК ФизлицоНаименование,
+	ВТ.ПКГКУ КАК ПКГКУ,
+	ВТ.ПорядокНадбавка КАК ПорядокНадбавка,
+	ВТ.План КАК План,
+	ВТ.НадбавкаВакансияБюджет КАК НадбавкаВакансияБюджет,
+	ВТ.НадбавкаВакансияВнебюджет КАК НадбавкаВакансияВнебюджет,
+	ВТ.НадбавкаВакансияИныеЦели КАК НадбавкаВакансияИныеЦели,
+	ВТ.УченаяСтепень КАК УченаяСтепень,
+	ВТ.УченоеЗвание КАК УченоеЗвание,
+	ВТ.ПунктПоложения КАК ПунктПоложения,
+	ВТ.ХарактерВыплаты КАК ХарактерВыплаты,
+	ВТ.ПорядокКод КАК ПорядокКод,
+	ВТ.Уволен КАК Уволен,
+	ВТ.НадбавкаВидРасчетаПунктПоложения КАК НадбавкаВидРасчетаПунктПоложения,
+	ВЫБОР
+		КОГДА ВТ.НадбавкаВидРасчетаПунктПоложения = "7.4.1. (7.4.3.1.)"
+			ТОГДА 1
+		КОГДА ВТ.НадбавкаВидРасчетаПунктПоложения = "7.4.2. (7.4.3.3.2.)"
+				И ВТ.ХарактерВыплаты = "Единовременно"
+			ТОГДА 2
+		КОГДА ВТ.НадбавкаВидРасчетаПунктПоложения = "7.4.2. (7.4.3.3.2.)"
+			ТОГДА 3
+		КОГДА ВТ.НадбавкаВидРасчетаПунктПоложения = "7.4.2. (7.4.3.2-1)"
+			ТОГДА 4
+		КОГДА ВТ.НадбавкаВидРасчетаПунктПоложения = "7.4.2. (7.4.3.2-2)"
+			ТОГДА 5
+		КОГДА ВТ.НадбавкаВидРасчетаПунктПоложения = "7.4.2. (7.4.3.2-3)"
+			ТОГДА 6
+		КОГДА ВТ.НадбавкаВидРасчетаПунктПоложения = "7.4.2. (7.4.3.2-4)"
+			ТОГДА 7
+		ИНАЧЕ ВТ.НадбавкаВидРасчетаПунктПоложения
+	КОНЕЦ КАК НадбавкаВидРасчетаПунктПоложенияПорядок,
+	ВЫБОР
+		КОГДА ВТ.НадбавкаВидРасчетаПунктПоложения = "7.4.1. (7.4.3.1.)"
+				ИЛИ ВТ.НадбавкаВидРасчетаПунктПоложения = "7.4.2. (7.4.3.3.2.)"
+				ИЛИ ВТ.НадбавкаВидРасчетаПунктПоложения = "7.4.2. (7.4.3.3.2.)"
+				ИЛИ ВТ.НадбавкаВидРасчетаПунктПоложения = "7.4.2. (7.4.3.2-1)"
+				ИЛИ ВТ.НадбавкаВидРасчетаПунктПоложения = "7.4.2. (7.4.3.2-2)"
+				ИЛИ ВТ.НадбавкаВидРасчетаПунктПоложения = "7.4.2. (7.4.3.2-3)"
+				ИЛИ ВТ.НадбавкаВидРасчетаПунктПоложения = "7.4.2. (7.4.3.2-4)"
+			ТОГДА "Единовременно"
+		ИНАЧЕ ВТ.ХарактерВыплаты
+	КОНЕЦ КАК ХарактерВыплатыПорядок
+ИЗ
+	ВТ КАК ВТ</query>
 	</dataSet>
 	<totalField>
 		<dataPath>СтавокБюджет</dataPath>
@@ -2655,8 +2810,16 @@
 		<expression>Максимум(ПорядокКод)</expression>
 	</totalField>
 	<totalField>
-		<dataPath>ХарактерВыплаты</dataPath>
-		<expression>Максимум(ХарактерВыплаты)</expression>
+		<dataPath>НадбавкаКФОПорядок</dataPath>
+		<expression>Максимум(НадбавкаКФОПорядок)</expression>
+	</totalField>
+	<totalField>
+		<dataPath>НадбавкаВидРасчетаПунктПоложенияПорядок</dataPath>
+		<expression>Максимум(НадбавкаВидРасчетаПунктПоложенияПорядок)</expression>
+	</totalField>
+	<totalField>
+		<dataPath>ХарактерВыплатыПорядок</dataPath>
+		<expression>Максимум(ХарактерВыплатыПорядок)</expression>
 	</totalField>
 	<parameter>
 		<name>Организация</name>
@@ -16629,7 +16792,7 @@
 		</template>
 		<parameter xmlns:dcsat="http://v8.1c.ru/8.1/data-composition-system/area-template" xsi:type="dcsat:ExpressionAreaTemplateParameter">
 			<dcsat:name>НадбавкаВакансия</dcsat:name>
-			<dcsat:expression>НадбавкаВакансия</dcsat:expression>
+			<dcsat:expression>НадбавкаПлан</dcsat:expression>
 		</parameter>
 	</template>
 	<template>
@@ -24276,15 +24439,23 @@
 			</dcsset:dataParameters>
 			<dcsset:order>
 				<dcsset:item xsi:type="dcsset:OrderItemField">
-					<dcsset:field>ПорядокПодразделение</dcsset:field>
+					<dcsset:field>ПодразделениеОрганизации.РеквизитДопУпорядочиванияИерархического</dcsset:field>
 					<dcsset:orderType>Asc</dcsset:orderType>
 				</dcsset:item>
 				<dcsset:item xsi:type="dcsset:OrderItemField">
-					<dcsset:field>ПорядокШтатное</dcsset:field>
+					<dcsset:field>Должность.РеквизитДопУпорядочивания</dcsset:field>
 					<dcsset:orderType>Asc</dcsset:orderType>
 				</dcsset:item>
 				<dcsset:item xsi:type="dcsset:OrderItemField">
 					<dcsset:field>Сотрудник.Наименование</dcsset:field>
+					<dcsset:orderType>Asc</dcsset:orderType>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:OrderItemField">
+					<dcsset:field>КвалификационнаяГруппа</dcsset:field>
+					<dcsset:orderType>Asc</dcsset:orderType>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:OrderItemField">
+					<dcsset:field>КвалификационныйУровень</dcsset:field>
 					<dcsset:orderType>Asc</dcsset:orderType>
 				</dcsset:item>
 			</dcsset:order>
@@ -24337,10 +24508,17 @@
 						</dcsset:item>
 					</dcsset:groupItems>
 					<dcsset:filter>
-						<dcsset:item xsi:type="dcsset:FilterItemComparison">
-							<dcsset:left xsi:type="dcscor:Field">Надбавка</dcsset:left>
-							<dcsset:comparisonType>Greater</dcsset:comparisonType>
-							<dcsset:right xsi:type="xs:decimal">0</dcsset:right>
+						<dcsset:item xsi:type="dcsset:FilterItemGroup">
+							<dcsset:groupType>OrGroup</dcsset:groupType>
+							<dcsset:item xsi:type="dcsset:FilterItemComparison">
+								<dcsset:left xsi:type="dcscor:Field">НадбавкаВидРасчета</dcsset:left>
+								<dcsset:comparisonType>Filled</dcsset:comparisonType>
+							</dcsset:item>
+							<dcsset:item xsi:type="dcsset:FilterItemComparison">
+								<dcsset:left xsi:type="dcscor:Field">Надбавка</dcsset:left>
+								<dcsset:comparisonType>Greater</dcsset:comparisonType>
+								<dcsset:right xsi:type="xs:decimal">0</dcsset:right>
+							</dcsset:item>
 						</dcsset:item>
 					</dcsset:filter>
 					<dcsset:order>
@@ -24349,7 +24527,25 @@
 							<dcsset:orderType>Asc</dcsset:orderType>
 						</dcsset:item>
 						<dcsset:item xsi:type="dcsset:OrderItemField">
+							<dcsset:field>ХарактерВыплатыПорядок</dcsset:field>
+							<dcsset:orderType>Desc</dcsset:orderType>
+						</dcsset:item>
+						<dcsset:item xsi:type="dcsset:OrderItemField">
+							<dcsset:field>НадбавкаКФО</dcsset:field>
+							<dcsset:orderType>Desc</dcsset:orderType>
+						</dcsset:item>
+						<dcsset:item xsi:type="dcsset:OrderItemField">
+							<dcsset:use>false</dcsset:use>
+							<dcsset:field>НадбавкаКФОПорядок</dcsset:field>
+							<dcsset:orderType>Asc</dcsset:orderType>
+						</dcsset:item>
+						<dcsset:item xsi:type="dcsset:OrderItemField">
+							<dcsset:use>false</dcsset:use>
 							<dcsset:field>ПорядокКод</dcsset:field>
+							<dcsset:orderType>Asc</dcsset:orderType>
+						</dcsset:item>
+						<dcsset:item xsi:type="dcsset:OrderItemField">
+							<dcsset:field>НадбавкаВидРасчетаПунктПоложенияПорядок</dcsset:field>
 							<dcsset:orderType>Asc</dcsset:orderType>
 						</dcsset:item>
 					</dcsset:order>
@@ -24416,19 +24612,7 @@
 						</dcsset:item>
 					</dcsset:groupItems>
 					<dcsset:order>
-						<dcsset:item xsi:type="dcsset:OrderItemField">
-							<dcsset:field>ПорядокПодразделение</dcsset:field>
-							<dcsset:orderType>Asc</dcsset:orderType>
-						</dcsset:item>
-						<dcsset:item xsi:type="dcsset:OrderItemField">
-							<dcsset:field>ПорядокШтатное</dcsset:field>
-							<dcsset:orderType>Asc</dcsset:orderType>
-						</dcsset:item>
-						<dcsset:item xsi:type="dcsset:OrderItemField">
-							<dcsset:use>false</dcsset:use>
-							<dcsset:field>Сотрудник.Наименование</dcsset:field>
-							<dcsset:orderType>Asc</dcsset:orderType>
-						</dcsset:item>
+						<dcsset:item xsi:type="dcsset:OrderItemAuto"/>
 					</dcsset:order>
 					<dcsset:selection>
 						<dcsset:item xsi:type="dcsset:SelectedItemField">
@@ -24523,19 +24707,7 @@
 							</dcsset:item>
 						</dcsset:groupItems>
 						<dcsset:order>
-							<dcsset:item xsi:type="dcsset:OrderItemField">
-								<dcsset:field>ПорядокПодразделение</dcsset:field>
-								<dcsset:orderType>Asc</dcsset:orderType>
-							</dcsset:item>
-							<dcsset:item xsi:type="dcsset:OrderItemField">
-								<dcsset:field>ПорядокШтатное</dcsset:field>
-								<dcsset:orderType>Asc</dcsset:orderType>
-							</dcsset:item>
-							<dcsset:item xsi:type="dcsset:OrderItemField">
-								<dcsset:use>false</dcsset:use>
-								<dcsset:field>Сотрудник.Наименование</dcsset:field>
-								<dcsset:orderType>Asc</dcsset:orderType>
-							</dcsset:item>
+							<dcsset:item xsi:type="dcsset:OrderItemAuto"/>
 						</dcsset:order>
 						<dcsset:selection>
 							<dcsset:item xsi:type="dcsset:SelectedItemField">
@@ -24690,19 +24862,7 @@
 								</dcsset:item>
 							</dcsset:filter>
 							<dcsset:order>
-								<dcsset:item xsi:type="dcsset:OrderItemField">
-									<dcsset:field>ПорядокПодразделение</dcsset:field>
-									<dcsset:orderType>Asc</dcsset:orderType>
-								</dcsset:item>
-								<dcsset:item xsi:type="dcsset:OrderItemField">
-									<dcsset:field>ПорядокШтатное</dcsset:field>
-									<dcsset:orderType>Asc</dcsset:orderType>
-								</dcsset:item>
-								<dcsset:item xsi:type="dcsset:OrderItemField">
-									<dcsset:use>false</dcsset:use>
-									<dcsset:field>Сотрудник.Наименование</dcsset:field>
-									<dcsset:orderType>Asc</dcsset:orderType>
-								</dcsset:item>
+								<dcsset:item xsi:type="dcsset:OrderItemAuto"/>
 								<dcsset:item xsi:type="dcsset:OrderItemField">
 									<dcsset:field>Сотрудник</dcsset:field>
 									<dcsset:orderType>Asc</dcsset:orderType>
@@ -24961,63 +25121,7 @@
 								</dcsset:item>
 							</dcsset:filter>
 							<dcsset:order>
-								<dcsset:item xsi:type="dcsset:OrderItemField">
-									<dcsset:field>ПорядокПодразделение</dcsset:field>
-									<dcsset:orderType>Asc</dcsset:orderType>
-								</dcsset:item>
-								<dcsset:item xsi:type="dcsset:OrderItemField">
-									<dcsset:field>ПорядокШтатное</dcsset:field>
-									<dcsset:orderType>Asc</dcsset:orderType>
-								</dcsset:item>
-								<dcsset:item xsi:type="dcsset:OrderItemField">
-									<dcsset:use>false</dcsset:use>
-									<dcsset:field>Сотрудник.Наименование</dcsset:field>
-									<dcsset:orderType>Asc</dcsset:orderType>
-								</dcsset:item>
-								<dcsset:item xsi:type="dcsset:OrderItemField">
-									<dcsset:field>Сотрудник</dcsset:field>
-									<dcsset:orderType>Asc</dcsset:orderType>
-								</dcsset:item>
-								<dcsset:item xsi:type="dcsset:OrderItemField">
-									<dcsset:field>Договор</dcsset:field>
-									<dcsset:orderType>Asc</dcsset:orderType>
-								</dcsset:item>
-								<dcsset:item xsi:type="dcsset:OrderItemField">
-									<dcsset:field>ЗамещениеСотрудника</dcsset:field>
-									<dcsset:orderType>Asc</dcsset:orderType>
-								</dcsset:item>
-								<dcsset:item xsi:type="dcsset:OrderItemField">
-									<dcsset:field>Категория</dcsset:field>
-									<dcsset:orderType>Asc</dcsset:orderType>
-								</dcsset:item>
-								<dcsset:item xsi:type="dcsset:OrderItemField">
-									<dcsset:field>КвалификационнаяГруппа</dcsset:field>
-									<dcsset:orderType>Asc</dcsset:orderType>
-								</dcsset:item>
-								<dcsset:item xsi:type="dcsset:OrderItemField">
-									<dcsset:field>КвалификационныйУровень</dcsset:field>
-									<dcsset:orderType>Asc</dcsset:orderType>
-								</dcsset:item>
-								<dcsset:item xsi:type="dcsset:OrderItemField">
-									<dcsset:field>КФО</dcsset:field>
-									<dcsset:orderType>Asc</dcsset:orderType>
-								</dcsset:item>
-								<dcsset:item xsi:type="dcsset:OrderItemField">
-									<dcsset:field>Состояние</dcsset:field>
-									<dcsset:orderType>Asc</dcsset:orderType>
-								</dcsset:item>
-								<dcsset:item xsi:type="dcsset:OrderItemField">
-									<dcsset:field>Физлицо</dcsset:field>
-									<dcsset:orderType>Asc</dcsset:orderType>
-								</dcsset:item>
-								<dcsset:item xsi:type="dcsset:OrderItemField">
-									<dcsset:field>ВидЗанятости</dcsset:field>
-									<dcsset:orderType>Asc</dcsset:orderType>
-								</dcsset:item>
-								<dcsset:item xsi:type="dcsset:OrderItemField">
-									<dcsset:field>РаботаетПоГрафикуНеполнойРабочейНедели</dcsset:field>
-									<dcsset:orderType>Asc</dcsset:orderType>
-								</dcsset:item>
+								<dcsset:item xsi:type="dcsset:OrderItemAuto"/>
 							</dcsset:order>
 							<dcsset:selection>
 								<dcsset:item xsi:type="dcsset:SelectedItemField">
@@ -25233,14 +25337,7 @@
 								</dcsset:item>
 							</dcsset:filter>
 							<dcsset:order>
-								<dcsset:item xsi:type="dcsset:OrderItemField">
-									<dcsset:field>ПорядокПодразделение</dcsset:field>
-									<dcsset:orderType>Asc</dcsset:orderType>
-								</dcsset:item>
-								<dcsset:item xsi:type="dcsset:OrderItemField">
-									<dcsset:field>ПорядокШтатное</dcsset:field>
-									<dcsset:orderType>Asc</dcsset:orderType>
-								</dcsset:item>
+								<dcsset:item xsi:type="dcsset:OrderItemAuto"/>
 								<dcsset:item xsi:type="dcsset:OrderItemField">
 									<dcsset:use>false</dcsset:use>
 									<dcsset:field>Сотрудник.Наименование</dcsset:field>
@@ -25470,6 +25567,22 @@
 										<dcsset:comparisonType>Greater</dcsset:comparisonType>
 										<dcsset:right xsi:type="xs:decimal">0</dcsset:right>
 									</dcsset:item>
+									<dcsset:item xsi:type="dcsset:FilterItemComparison">
+										<dcsset:left xsi:type="dcscor:Field">СтавокИтогоВакансия</dcsset:left>
+										<dcsset:comparisonType>Filled</dcsset:comparisonType>
+									</dcsset:item>
+									<dcsset:item xsi:type="dcsset:FilterItemComparison">
+										<dcsset:left xsi:type="dcscor:Field">СтавокБюджетВакансия</dcsset:left>
+										<dcsset:comparisonType>Filled</dcsset:comparisonType>
+									</dcsset:item>
+									<dcsset:item xsi:type="dcsset:FilterItemComparison">
+										<dcsset:left xsi:type="dcscor:Field">СтавокВнебюджетВакансия</dcsset:left>
+										<dcsset:comparisonType>Filled</dcsset:comparisonType>
+									</dcsset:item>
+									<dcsset:item xsi:type="dcsset:FilterItemComparison">
+										<dcsset:left xsi:type="dcscor:Field">СтавокИныеЦелиВакансия</dcsset:left>
+										<dcsset:comparisonType>Filled</dcsset:comparisonType>
+									</dcsset:item>
 								</dcsset:item>
 								<dcsset:item xsi:type="dcsset:FilterItemComparison">
 									<dcsset:left xsi:type="dcscor:Field">ПараметрыДанных.ТолькоФакт</dcsset:left>
@@ -25478,18 +25591,7 @@
 								</dcsset:item>
 							</dcsset:filter>
 							<dcsset:order>
-								<dcsset:item xsi:type="dcsset:OrderItemField">
-									<dcsset:field>ПорядокПодразделение</dcsset:field>
-									<dcsset:orderType>Asc</dcsset:orderType>
-								</dcsset:item>
-								<dcsset:item xsi:type="dcsset:OrderItemField">
-									<dcsset:field>ПорядокШтатное</dcsset:field>
-									<dcsset:orderType>Asc</dcsset:orderType>
-								</dcsset:item>
-								<dcsset:item xsi:type="dcsset:OrderItemField">
-									<dcsset:field>Должность</dcsset:field>
-									<dcsset:orderType>Asc</dcsset:orderType>
-								</dcsset:item>
+								<dcsset:item xsi:type="dcsset:OrderItemAuto"/>
 								<dcsset:item xsi:type="dcsset:OrderItemField">
 									<dcsset:field>КвалификационнаяГруппа</dcsset:field>
 									<dcsset:orderType>Asc</dcsset:orderType>
@@ -25587,25 +25689,10 @@
 								</dcsset:item>
 							</dcsset:filter>
 							<dcsset:order>
-								<dcsset:item xsi:type="dcsset:OrderItemField">
-									<dcsset:field>ПорядокПодразделение</dcsset:field>
-									<dcsset:orderType>Asc</dcsset:orderType>
-								</dcsset:item>
-								<dcsset:item xsi:type="dcsset:OrderItemField">
-									<dcsset:field>ПорядокШтатное</dcsset:field>
-									<dcsset:orderType>Asc</dcsset:orderType>
-								</dcsset:item>
+								<dcsset:item xsi:type="dcsset:OrderItemAuto"/>
 								<dcsset:item xsi:type="dcsset:OrderItemField">
 									<dcsset:use>false</dcsset:use>
 									<dcsset:field>Сотрудник.Наименование</dcsset:field>
-									<dcsset:orderType>Asc</dcsset:orderType>
-								</dcsset:item>
-								<dcsset:item xsi:type="dcsset:OrderItemField">
-									<dcsset:field>Сотрудник</dcsset:field>
-									<dcsset:orderType>Asc</dcsset:orderType>
-								</dcsset:item>
-								<dcsset:item xsi:type="dcsset:OrderItemField">
-									<dcsset:field>Должность</dcsset:field>
 									<dcsset:orderType>Asc</dcsset:orderType>
 								</dcsset:item>
 								<dcsset:item xsi:type="dcsset:OrderItemField">
@@ -25713,18 +25800,7 @@
 								</dcsset:item>
 							</dcsset:filter>
 							<dcsset:order>
-								<dcsset:item xsi:type="dcsset:OrderItemField">
-									<dcsset:field>ПорядокПодразделение</dcsset:field>
-									<dcsset:orderType>Asc</dcsset:orderType>
-								</dcsset:item>
-								<dcsset:item xsi:type="dcsset:OrderItemField">
-									<dcsset:field>ПорядокШтатное</dcsset:field>
-									<dcsset:orderType>Asc</dcsset:orderType>
-								</dcsset:item>
-								<dcsset:item xsi:type="dcsset:OrderItemField">
-									<dcsset:field>Должность</dcsset:field>
-									<dcsset:orderType>Asc</dcsset:orderType>
-								</dcsset:item>
+								<dcsset:item xsi:type="dcsset:OrderItemAuto"/>
 								<dcsset:item xsi:type="dcsset:OrderItemField">
 									<dcsset:field>КвалификационнаяГруппа</dcsset:field>
 									<dcsset:orderType>Asc</dcsset:orderType>
@@ -26022,6 +26098,15 @@
 							<dcsset:orderType>Asc</dcsset:orderType>
 						</dcsset:item>
 						<dcsset:item xsi:type="dcsset:OrderItemField">
+							<dcsset:use>false</dcsset:use>
+							<dcsset:field>ХарактерВыплаты</dcsset:field>
+							<dcsset:orderType>Asc</dcsset:orderType>
+						</dcsset:item>
+						<dcsset:item xsi:type="dcsset:OrderItemField">
+							<dcsset:field>НадбавкаКФО</dcsset:field>
+							<dcsset:orderType>Desc</dcsset:orderType>
+						</dcsset:item>
+						<dcsset:item xsi:type="dcsset:OrderItemField">
 							<dcsset:field>ПорядокКод</dcsset:field>
 							<dcsset:orderType>Asc</dcsset:orderType>
 						</dcsset:item>
@@ -26082,7 +26167,7 @@
 					<dcsset:groupItems>
 						<dcsset:item xsi:type="dcsset:GroupItemField">
 							<dcsset:field>ПодразделениеОрганизации</dcsset:field>
-							<dcsset:groupType>Hierarchy</dcsset:groupType>
+							<dcsset:groupType>Items</dcsset:groupType>
 							<dcsset:periodAdditionType>None</dcsset:periodAdditionType>
 							<dcsset:periodAdditionBegin xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionBegin>
 							<dcsset:periodAdditionEnd xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionEnd>
