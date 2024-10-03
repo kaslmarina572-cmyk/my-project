@@ -194,8 +194,8 @@
 			<Enum>ургюу_ДниНедели</Enum>
 			<Enum>ургюу_УсловияТруда</Enum>
 			<Report>Доработка_СтатистикаПерсонала</Report>
-			<Report>СписокШтатныхРаботниковСВыплатами</Report>
 			<Report>ШтатноеРасписаниеНачисления</Report>
+			<Report>ургюу_СписокШтатныхРаботников</Report>
 			<DataProcessor>УниверсальныйОбменДаннымиXML</DataProcessor>
 			<InformationRegister>НаличиеФайлов</InformationRegister>
 			<InformationRegister>РаботникиОрганизаций</InformationRegister>

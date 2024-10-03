@@ -8,7 +8,7 @@
 			<Comment/>
 			<ExtendedConfigurationObject>a5a25ee2-3726-45f8-97df-5117a40d8022</ExtendedConfigurationObject>
 			<Content>
-				<xr:Item xsi:type="xr:MDObjectRef">Report.СписокШтатныхРаботниковСВыплатами</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">ed577781-73d0-423d-9515-6b3adb7afbb8</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Catalog.ургюу_РежимРаботы</xr:Item>
 			</Content>
 		</Properties>
