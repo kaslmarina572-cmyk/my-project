@@ -163,6 +163,10 @@
 			<Document>ургюу_ДокументОтчет</Document>
 			<Document>ургюу_ПоручениеДополнительнойРаботыДС</Document>
 			<Document>УтверждениеТарифнойСетки</Document>
+			<Document>ГрафикОтпусков</Document>
+			<Document>ОтпускВоеннослужащего</Document>
+			<Document>ПереносОтпуска</Document>
+			<Document>СборГрафиковОтпусков</Document>
 			<Enum>ВариантыИспользованияПериодаНачисления</Enum>
 			<Enum>ВидыДоговоровССотрудниками</Enum>
 			<Enum>ВидыЗанятости</Enum>
