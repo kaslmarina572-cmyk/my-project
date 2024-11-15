@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.18">
+	<Document uuid="86483c38-0c20-4970-93a1-3a8709043d1c">
+		<InternalInfo>
+			<xr:GeneratedType name="DocumentObject.ПереносОтпуска" category="Object">
+				<xr:TypeId>1bedd497-9696-4e2d-b247-6f8632b7b93f</xr:TypeId>
+				<xr:ValueId>620242d0-219b-4a21-9415-d6e3ce8ba2e8</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentRef.ПереносОтпуска" category="Ref">
+				<xr:TypeId>2f27039f-238b-45ba-ac55-6f794c08c37c</xr:TypeId>
+				<xr:ValueId>3a351256-66f8-40c0-9367-7b4d75e69904</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentSelection.ПереносОтпуска" category="Selection">
+				<xr:TypeId>d844d9d5-bbc9-435a-ac31-e1e004b320f2</xr:TypeId>
+				<xr:ValueId>45898840-193e-40cf-bfff-3f720bfcefdf</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentList.ПереносОтпуска" category="List">
+				<xr:TypeId>abc634d4-de10-4b0c-bb6e-db4b3887b6f7</xr:TypeId>
+				<xr:ValueId>0de6aae1-9df7-4589-baf0-eb049120fc27</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentManager.ПереносОтпуска" category="Manager">
+				<xr:TypeId>4656672e-0235-4de3-91b3-81e30cbab9ae</xr:TypeId>
+				<xr:ValueId>b783fa33-62c2-4e0e-b983-550833d988c8</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ПереносОтпуска</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>a21d1242-0232-4337-aba3-8ac36358d414</ExtendedConfigurationObject>
+			<RegisterRecords/>
+		</Properties>
+		<ChildObjects/>
+	</Document>
+</MetaDataObject>
