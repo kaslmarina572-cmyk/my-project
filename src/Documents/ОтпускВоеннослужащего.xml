@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.18">
+	<Document uuid="222b43ab-1678-4302-ac97-c8c12cc77f4d">
+		<InternalInfo>
+			<xr:GeneratedType name="DocumentObject.ОтпускВоеннослужащего" category="Object">
+				<xr:TypeId>05ecf9d9-04f6-4e48-9093-64dc7dce825c</xr:TypeId>
+				<xr:ValueId>0a8a5423-a020-4c6b-ae0c-b60414cb4023</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentRef.ОтпускВоеннослужащего" category="Ref">
+				<xr:TypeId>9d3e7ffe-72df-4e48-8324-7d4e6ae8bdde</xr:TypeId>
+				<xr:ValueId>9183940d-f065-49af-a144-461950070d26</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentSelection.ОтпускВоеннослужащего" category="Selection">
+				<xr:TypeId>c29f6309-20d9-4f71-9940-041906973e06</xr:TypeId>
+				<xr:ValueId>729adaea-db4c-4f4b-bb8e-67b56edea0b3</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentList.ОтпускВоеннослужащего" category="List">
+				<xr:TypeId>a193d4ab-7383-452e-850d-79893abe6873</xr:TypeId>
+				<xr:ValueId>bf987af6-9c9a-4a50-8e99-41eaa6f1b99c</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentManager.ОтпускВоеннослужащего" category="Manager">
+				<xr:TypeId>01e5f224-1874-4cfb-96bd-06a2389da460</xr:TypeId>
+				<xr:ValueId>10a75d34-247f-4dab-ac17-72f17c42a826</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ОтпускВоеннослужащего</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>f643cb91-c1f2-404d-ae9e-1e1d3dbe717e</ExtendedConfigurationObject>
+			<RegisterRecords/>
+		</Properties>
+		<ChildObjects/>
+	</Document>
+</MetaDataObject>

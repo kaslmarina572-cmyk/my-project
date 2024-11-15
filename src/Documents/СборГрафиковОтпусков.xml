@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.18">
+	<Document uuid="d268ef22-98b8-4409-b518-431309baac43">
+		<InternalInfo>
+			<xr:GeneratedType name="DocumentObject.СборГрафиковОтпусков" category="Object">
+				<xr:TypeId>b7270f6a-0c44-4aa7-a6b9-9060158b736a</xr:TypeId>
+				<xr:ValueId>019011c5-4564-4c3e-8bc1-bd035290285d</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentRef.СборГрафиковОтпусков" category="Ref">
+				<xr:TypeId>14f4a1cf-d89e-4b1c-b492-2401e037c8fa</xr:TypeId>
+				<xr:ValueId>ad42e752-368d-45e8-9ec5-7cc9e14bfcc0</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentSelection.СборГрафиковОтпусков" category="Selection">
+				<xr:TypeId>1a946dca-f674-43fa-b58c-75699171aca7</xr:TypeId>
+				<xr:ValueId>2c3de6f8-1d75-4408-8638-c6f71f7f118d</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentList.СборГрафиковОтпусков" category="List">
+				<xr:TypeId>f8b58794-25a7-4f4f-a6a4-14aed0ace3e0</xr:TypeId>
+				<xr:ValueId>8eafc142-3155-4c0a-abe9-e3159d4f5daa</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentManager.СборГрафиковОтпусков" category="Manager">
+				<xr:TypeId>1fbcabd0-82d3-421c-acc3-9182478f29db</xr:TypeId>
+				<xr:ValueId>95cf3b57-a5a5-4255-8bcd-c898005efeb4</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>СборГрафиковОтпусков</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>b2d75b1d-a262-4a20-9c93-a196f67f4364</ExtendedConfigurationObject>
+			<RegisterRecords/>
+		</Properties>
+		<ChildObjects/>
+	</Document>
+</MetaDataObject>
