@@ -98,6 +98,7 @@
 			<CommonModule>УчетПособийСоциальногоСтрахования</CommonModule>
 			<CommonModule>ФизическиеЛицаЗарплатаКадрыКлиентСервер</CommonModule>
 			<CommonModule>ЭлектронныеТрудовыеКнижки</CommonModule>
+			<CommonModule>ургюу_Отпуска</CommonModule>
 			<SettingsStorage>ХранилищеВариантовОтчетов</SettingsStorage>
 			<DefinedType>ВладелецПрисоединенныхФайлов</DefinedType>
 			<DefinedType>ЗаявлениеОВеденииТрудовойКнижки</DefinedType>
