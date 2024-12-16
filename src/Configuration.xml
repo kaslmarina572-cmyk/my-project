@@ -88,7 +88,6 @@
 			<Role>ургюу_Отчеты</Role>
 			<Role>ургюу_ФЭУ</Role>
 			<CommonModule>ЗарплатаКадры</CommonModule>
-			<CommonModule>КадровыйУчет</CommonModule>
 			<CommonModule>РасчетЗарплатыРасширенныйКлиент</CommonModule>
 			<CommonModule>СтатистикаПерсоналаРасширенный</CommonModule>
 			<CommonModule>УправлениеКонтактнойИнформациейЛокализация</CommonModule>
