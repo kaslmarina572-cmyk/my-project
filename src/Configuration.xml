@@ -88,17 +88,16 @@
 			<Role>ургюу_Отчеты</Role>
 			<Role>ургюу_ФЭУ</Role>
 			<CommonModule>ЗарплатаКадры</CommonModule>
-			<CommonModule>КадровыйУчет</CommonModule>
 			<CommonModule>РасчетЗарплатыРасширенныйКлиент</CommonModule>
 			<CommonModule>СтатистикаПерсоналаРасширенный</CommonModule>
 			<CommonModule>УправлениеКонтактнойИнформациейЛокализация</CommonModule>
 			<CommonModule>УправлениеПечатьюПереопределяемый</CommonModule>
 			<CommonModule>ургюу_КонстантыПовтИсп</CommonModule>
+			<CommonModule>ургюу_Отпуска</CommonModule>
 			<CommonModule>ургюу_Печать</CommonModule>
 			<CommonModule>УчетПособийСоциальногоСтрахования</CommonModule>
 			<CommonModule>ФизическиеЛицаЗарплатаКадрыКлиентСервер</CommonModule>
 			<CommonModule>ЭлектронныеТрудовыеКнижки</CommonModule>
-			<CommonModule>ургюу_Отпуска</CommonModule>
 			<SettingsStorage>ХранилищеВариантовОтчетов</SettingsStorage>
 			<DefinedType>ВладелецПрисоединенныхФайлов</DefinedType>
 			<DefinedType>ЗаявлениеОВеденииТрудовойКнижки</DefinedType>
@@ -150,24 +149,24 @@
 			<Catalog>УченыеСтепени</Catalog>
 			<Catalog>ФизическиеЛица</Catalog>
 			<Catalog>ШтатноеРасписание</Catalog>
+			<Document>ГрафикОтпусков</Document>
 			<Document>ДоговорЗаймаСотруднику</Document>
 			<Document>ДоговорРаботыУслуги</Document>
 			<Document>ИзменениеШтатногоРасписания</Document>
 			<Document>КадровыйПеревод</Document>
 			<Document>Отпуск</Document>
 			<Document>ОтпускаСотрудников</Document>
+			<Document>ОтпускВоеннослужащего</Document>
 			<Document>ОтпускПоУходуЗаРебенком</Document>
+			<Document>ПереносОтпуска</Document>
 			<Document>ПриемНаРаботу</Document>
 			<Document>ПрогулНеявка</Document>
+			<Document>СборГрафиковОтпусков</Document>
 			<Document>СведенияОТрудовойДеятельностиРаботниковСЗВ_ТД</Document>
 			<Document>Увольнение</Document>
 			<Document>ургюу_ДокументОтчет</Document>
 			<Document>ургюу_ПоручениеДополнительнойРаботыДС</Document>
 			<Document>УтверждениеТарифнойСетки</Document>
-			<Document>ГрафикОтпусков</Document>
-			<Document>ОтпускВоеннослужащего</Document>
-			<Document>ПереносОтпуска</Document>
-			<Document>СборГрафиковОтпусков</Document>
 			<Enum>ВариантыИспользованияПериодаНачисления</Enum>
 			<Enum>ВидыДоговоровССотрудниками</Enum>
 			<Enum>ВидыЗанятости</Enum>
