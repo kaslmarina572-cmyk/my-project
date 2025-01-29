@@ -36,11 +36,11 @@
 		<ChildObjects>
 			<Attribute uuid="ce967186-5afc-4ac1-a8f3-24f495258143">
 				<Properties>
-					<Name>ургюу_ДатаНачалаОказанияУслуг</Name>
+					<Name>ургюу_ДатаНачалаДоговора</Name>
 					<Synonym>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>Дата начала оказания услуг</v8:content>
+							<v8:content>Дата начала договора</v8:content>
 						</v8:item>
 					</Synonym>
 					<Comment/>
@@ -78,11 +78,11 @@
 			</Attribute>
 			<Attribute uuid="7cec291c-3e2f-4e53-9851-41df3f5a41a5">
 				<Properties>
-					<Name>ургюу_ДатаОкончанияОказанияУслуг</Name>
+					<Name>ургюу_ДатаОкончанияДоговора</Name>
 					<Synonym>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>Дата окончания оказания услуг</v8:content>
+							<v8:content>Дата окончания договора</v8:content>
 						</v8:item>
 					</Synonym>
 					<Comment/>
