@@ -485,6 +485,32 @@
 								</Table>
 							</ChildItems>
 						</UsualGroup>
+						<UsualGroup name="ГруппаИтоги" id="279">
+							<GroupHorizontalAlign>Right</GroupHorizontalAlign>
+							<Group>AlwaysHorizontal</Group>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<BackColor>style:ИтогиФонГруппы</BackColor>
+							<ExtendedTooltip name="ГруппаИтогиРасширеннаяПодсказка" id="280"/>
+							<ChildItems>
+								<InputField name="ИтогФондЗаПериод" id="281">
+									<DataPath>Items.ФормированиеФондов.CurrentData.ФондЗаПериод</DataPath>
+									<ChoiceButton>false</ChoiceButton>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<TextEdit>false</TextEdit>
+									<ContextMenu name="ИтогФондЗаПериодКонтекстноеМеню" id="282"/>
+									<ExtendedTooltip name="ИтогФондЗаПериодРасширеннаяПодсказка" id="283"/>
+								</InputField>
+								<InputField name="ИтогЕжемесячныйФонд" id="284">
+									<DataPath>Items.ФормированиеФондов.CurrentData.ЕжемесячныйФонд</DataPath>
+									<ChoiceButton>false</ChoiceButton>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<TextEdit>false</TextEdit>
+									<ContextMenu name="ИтогЕжемесячныйФондКонтекстноеМеню" id="285"/>
+									<ExtendedTooltip name="ИтогЕжемесячныйФондРасширеннаяПодсказка" id="286"/>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
 					</ChildItems>
 				</Page>
 				<Page name="СтраницаНастройки" id="217">
@@ -523,12 +549,14 @@
 							<ChildItems>
 								<InputField name="БазоваяСтавка" id="262">
 									<DataPath>Объект.БазоваяСтавка</DataPath>
+									<Width>15</Width>
 									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
 									<ContextMenu name="БазоваяСтавкаКонтекстноеМеню" id="263"/>
 									<ExtendedTooltip name="БазоваяСтавкаРасширеннаяПодсказка" id="264"/>
 								</InputField>
 								<InputField name="Процент" id="265">
 									<DataPath>Объект.Процент</DataPath>
+									<Width>15</Width>
 									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
 									<ContextMenu name="ПроцентКонтекстноеМеню" id="266"/>
 									<ExtendedTooltip name="ПроцентРасширеннаяПодсказка" id="267"/>
@@ -539,6 +567,13 @@
 									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="ГруппироватьПоМестуВСтруктуреКонтекстноеМеню" id="269"/>
 									<ExtendedTooltip name="ГруппироватьПоМестуВСтруктуреРасширеннаяПодсказка" id="270"/>
+								</CheckBoxField>
+								<CheckBoxField name="СобиратьФондПоМесяцам" id="276">
+									<DataPath>Объект.СобиратьФондПоМесяцам</DataPath>
+									<TitleLocation>Right</TitleLocation>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="СобиратьФондПоМесяцамКонтекстноеМеню" id="277"/>
+									<ExtendedTooltip name="СобиратьФондПоМесяцамРасширеннаяПодсказка" id="278"/>
 								</CheckBoxField>
 							</ChildItems>
 						</UsualGroup>
