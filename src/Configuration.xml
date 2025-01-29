@@ -66,6 +66,7 @@
 		<ChildObjects>
 			<Language>Русский</Language>
 			<Subsystem>Кадры</Subsystem>
+			<Subsystem>ургюу_Основная</Subsystem>
 			<StyleItem>ГиперссылкаЦвет</StyleItem>
 			<StyleItem>ИтогиФонГруппы</StyleItem>
 			<StyleItem>ОбъединенныеЭлементыФормыФон</StyleItem>
@@ -98,6 +99,8 @@
 			<CommonModule>УчетПособийСоциальногоСтрахования</CommonModule>
 			<CommonModule>ФизическиеЛицаЗарплатаКадрыКлиентСервер</CommonModule>
 			<CommonModule>ЭлектронныеТрудовыеКнижки</CommonModule>
+			<CommonModule>ургюу_ОбщегоНазначения</CommonModule>
+			<EventSubscription>ЗаписатьВерсиюДокументаЗарплатаКадрыРасширенная</EventSubscription>
 			<SettingsStorage>ХранилищеВариантовОтчетов</SettingsStorage>
 			<DefinedType>ВладелецПрисоединенныхФайлов</DefinedType>
 			<DefinedType>ЗаявлениеОВеденииТрудовойКнижки</DefinedType>
@@ -106,6 +109,7 @@
 			<DefinedType>ОснованиеПодписи</DefinedType>
 			<DefinedType>ОснованиеУдержания</DefinedType>
 			<DefinedType>ТерриторияВыполненияРаботВОрганизации</DefinedType>
+			<Constant>СтруктураПредприятияНеСоответствуетСтруктуреЮридическихЛиц</Constant>
 			<Catalog>ВидыВычетовНДФЛ</Catalog>
 			<Catalog>ВидыДокументовОбОбразовании</Catalog>
 			<Catalog>ВидыИспользованияРабочегоВремени</Catalog>
@@ -149,6 +153,9 @@
 			<Catalog>УченыеСтепени</Catalog>
 			<Catalog>ФизическиеЛица</Catalog>
 			<Catalog>ШтатноеРасписание</Catalog>
+			<Catalog>ургюу_ВидыПремиальныхФондов</Catalog>
+			<Catalog>СтруктураПредприятия</Catalog>
+			<Catalog>ургюу_ОтборыПремиальныйФондов</Catalog>
 			<Document>ГрафикОтпусков</Document>
 			<Document>ДоговорЗаймаСотруднику</Document>
 			<Document>ДоговорРаботыУслуги</Document>
@@ -167,6 +174,7 @@
 			<Document>ургюу_ДокументОтчет</Document>
 			<Document>ургюу_ПоручениеДополнительнойРаботыДС</Document>
 			<Document>УтверждениеТарифнойСетки</Document>
+			<Document>ургюу_ФормированиеПремиальныхФондов</Document>
 			<Enum>ВариантыИспользованияПериодаНачисления</Enum>
 			<Enum>ВидыДоговоровССотрудниками</Enum>
 			<Enum>ВидыЗанятости</Enum>
