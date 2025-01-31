@@ -51,59 +51,78 @@
 							<ContextMenu name="ЗаключенСоСтудентомРаботающимВСтудотрядеКонтекстноеМеню" id="72"/>
 							<ExtendedTooltip name="ЗаключенСоСтудентомРаботающимВСтудотрядеExtendedTooltip" id="79"/>
 						</CheckBoxField>
+						<UsualGroup name="ургюу_ДатаДоговора" id="337">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Дата договора</v8:content>
+								</v8:item>
+							</Title>
+							<Group>AlwaysHorizontal</Group>
+							<Representation>None</Representation>
+							<ThroughAlign>Use</ThroughAlign>
+							<ExtendedTooltip name="ургюу_ДатаДоговораРасширеннаяПодсказка" id="338"/>
+							<ChildItems>
+								<InputField name="ургюу_ДатаНачалаДоговора" id="339">
+									<DataPath>Объект.ургюу_ДатаНачалаДоговора</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>С</v8:content>
+										</v8:item>
+									</Title>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ургюу_ДатаНачалаДоговораКонтекстноеМеню" id="340"/>
+									<ExtendedTooltip name="ургюу_ДатаНачалаДоговораРасширеннаяПодсказка" id="341"/>
+								</InputField>
+								<InputField name="ургюу_ДатаОкончанияДоговора" id="342">
+									<DataPath>Объект.ургюу_ДатаОкончанияДоговора</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>По</v8:content>
+										</v8:item>
+									</Title>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ургюу_ДатаОкончанияДоговораКонтекстноеМеню" id="343"/>
+									<ExtendedTooltip name="ургюу_ДатаОкончанияДоговораРасширеннаяПодсказка" id="344"/>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
 						<UsualGroup name="Даты" id="38">
 							<Title>
 								<v8:item>
 									<v8:lang>ru</v8:lang>
-									<v8:content>Даты</v8:content>
+									<v8:content>Дата оказания услуг</v8:content>
 								</v8:item>
 							</Title>
 							<Group>Horizontal</Group>
 							<Behavior>Usual</Behavior>
 							<Representation>None</Representation>
-							<ShowTitle>false</ShowTitle>
+							<ThroughAlign>Use</ThroughAlign>
 							<ExtendedTooltip name="ДатыExtendedTooltip" id="80"/>
 							<ChildItems>
 								<InputField name="ДатаНачала" id="39">
 									<DataPath>Объект.ДатаНачала</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>С</v8:content>
+										</v8:item>
+									</Title>
 									<ContextMenu name="ДатаНачалаКонтекстноеМеню" id="40"/>
 									<ExtendedTooltip name="ДатаНачалаExtendedTooltip" id="81"/>
 								</InputField>
 								<InputField name="ДатаОкончания" id="41">
 									<DataPath>Объект.ДатаОкончания</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>По</v8:content>
+										</v8:item>
+									</Title>
 									<ContextMenu name="ДатаОкончанияКонтекстноеМеню" id="42"/>
 									<ExtendedTooltip name="ДатаОкончанияExtendedTooltip" id="82"/>
-								</InputField>
-							</ChildItems>
-						</UsualGroup>
-						<UsualGroup name="ДатаОказания" id="337">
-							<Title>
-								<v8:item>
-									<v8:lang>ru</v8:lang>
-									<v8:content>Дата оказания</v8:content>
-								</v8:item>
-							</Title>
-							<ToolTip>
-								<v8:item>
-									<v8:lang>ru</v8:lang>
-									<v8:content>Дата оказания</v8:content>
-								</v8:item>
-							</ToolTip>
-							<Group>AlwaysHorizontal</Group>
-							<ShowTitle>false</ShowTitle>
-							<ExtendedTooltip name="ДатаОказанияРасширеннаяПодсказка" id="338"/>
-							<ChildItems>
-								<InputField name="Ургюу_ДатаНачалаОказанияУслуг" id="339">
-									<DataPath>Объект.ургюу_ДатаНачалаОказанияУслуг</DataPath>
-									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
-									<ContextMenu name="Ургюу_ДатаНачалаОказанияУслугКонтекстноеМеню" id="340"/>
-									<ExtendedTooltip name="Ургюу_ДатаНачалаОказанияУслугРасширеннаяПодсказка" id="341"/>
-								</InputField>
-								<InputField name="Ургюу_ДатаОкончанияОказанияУслуг" id="342">
-									<DataPath>Объект.ургюу_ДатаОкончанияОказанияУслуг</DataPath>
-									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
-									<ContextMenu name="Ургюу_ДатаОкончанияОказанияУслугКонтекстноеМеню" id="343"/>
-									<ExtendedTooltip name="Ургюу_ДатаОкончанияОказанияУслугРасширеннаяПодсказка" id="344"/>
 								</InputField>
 							</ChildItems>
 						</UsualGroup>
@@ -272,114 +291,6 @@
 							<ShowTitle>false</ShowTitle>
 							<ExtendedTooltip name="НастройкаБухучетаРасширеннаяПодсказка" id="137"/>
 							<ChildItems>
-								<UsualGroup name="ИсточникФинансирования" id="138">
-									<Title>
-										<v8:item>
-											<v8:lang>ru</v8:lang>
-											<v8:content>Источник финансирования</v8:content>
-										</v8:item>
-									</Title>
-									<Group>Horizontal</Group>
-									<Behavior>Usual</Behavior>
-									<Representation>None</Representation>
-									<ShowTitle>false</ShowTitle>
-									<ExtendedTooltip name="ИсточникФинансированияРасширеннаяПодсказка" id="139"/>
-									<ChildItems>
-										<InputField name="СтатьяФинансирования" id="100">
-											<DataPath>Объект.СтатьяФинансирования</DataPath>
-											<Title>
-												<v8:item>
-													<v8:lang>ru</v8:lang>
-													<v8:content>Финансирование</v8:content>
-												</v8:item>
-											</Title>
-											<InputHint>
-												<v8:item>
-													<v8:lang>ru</v8:lang>
-													<v8:content>Подбирается автоматически</v8:content>
-												</v8:item>
-											</InputHint>
-											<ContextMenu name="СтатьяФинансированияКонтекстноеМеню" id="101"/>
-											<ExtendedTooltip name="СтатьяФинансированияРасширеннаяПодсказка" id="102"/>
-										</InputField>
-										<InputField name="СтатьяРасходов" id="103">
-											<DataPath>Объект.СтатьяРасходов</DataPath>
-											<TitleLocation>None</TitleLocation>
-											<HorizontalStretch>false</HorizontalStretch>
-											<InputHint>
-												<v8:item>
-													<v8:lang>ru</v8:lang>
-													<v8:content>211</v8:content>
-												</v8:item>
-											</InputHint>
-											<ContextMenu name="СтатьяРасходовКонтекстноеМеню" id="104"/>
-											<ExtendedTooltip name="СтатьяРасходовРасширеннаяПодсказка" id="105"/>
-										</InputField>
-									</ChildItems>
-								</UsualGroup>
-								<InputField name="СпособОтраженияЗарплатыВБухучете" id="57">
-									<DataPath>Объект.СпособОтраженияЗарплатыВБухучете</DataPath>
-									<InputHint>
-										<v8:item>
-											<v8:lang>ru</v8:lang>
-											<v8:content>Подбирается автоматически</v8:content>
-										</v8:item>
-									</InputHint>
-									<ContextMenu name="СпособОтраженияЗарплатыВБухучетеКонтекстноеМеню" id="58"/>
-									<ExtendedTooltip name="СпособОтраженияЗарплатыВБухучетеExtendedTooltip" id="94"/>
-								</InputField>
-								<InputField name="ОтношениеКЕНВД" id="59">
-									<DataPath>Объект.ОтношениеКЕНВД</DataPath>
-									<Title>
-										<v8:item>
-											<v8:lang>ru</v8:lang>
-											<v8:content>ЕНВД</v8:content>
-										</v8:item>
-									</Title>
-									<HorizontalStretch>false</HorizontalStretch>
-									<ListChoiceMode>true</ListChoiceMode>
-									<ChooseType>false</ChooseType>
-									<ChoiceList>
-										<xr:Item>
-											<xr:Presentation/>
-											<xr:CheckState>0</xr:CheckState>
-											<xr:Value xsi:type="FormChoiceListDesTimeValue">
-												<Presentation/>
-												<Value xsi:type="xr:DesignTimeRef">Enum.ОтношениеКЕНВДЗатратНаЗарплату.EnumValue.ЕНВД</Value>
-											</xr:Value>
-										</xr:Item>
-										<xr:Item>
-											<xr:Presentation/>
-											<xr:CheckState>0</xr:CheckState>
-											<xr:Value xsi:type="FormChoiceListDesTimeValue">
-												<Presentation/>
-												<Value xsi:type="xr:DesignTimeRef">Enum.ОтношениеКЕНВДЗатратНаЗарплату.EnumValue.НеЕНВД</Value>
-											</xr:Value>
-										</xr:Item>
-										<xr:Item>
-											<xr:Presentation/>
-											<xr:CheckState>0</xr:CheckState>
-											<xr:Value xsi:type="FormChoiceListDesTimeValue">
-												<Presentation>
-													<v8:item>
-														<v8:lang>ru</v8:lang>
-														<v8:content>Распределяется</v8:content>
-													</v8:item>
-												</Presentation>
-												<Value xsi:type="xr:DesignTimeRef">Enum.ОтношениеКЕНВДЗатратНаЗарплату.EnumValue.ОпределяетсяЕжемесячноПроцентом</Value>
-											</xr:Value>
-										</xr:Item>
-									</ChoiceList>
-									<ChoiceListButton>true</ChoiceListButton>
-									<InputHint>
-										<v8:item>
-											<v8:lang>ru</v8:lang>
-											<v8:content>Подбирается автоматически</v8:content>
-										</v8:item>
-									</InputHint>
-									<ContextMenu name="ОтношениеКЕНВДКонтекстноеМеню" id="60"/>
-									<ExtendedTooltip name="ОтношениеКЕНВДExtendedTooltip" id="95"/>
-								</InputField>
 								<InputField name="Подразделение" id="46">
 									<DataPath>Объект.Подразделение</DataPath>
 									<InputHint>
@@ -420,6 +331,203 @@
 										</Title>
 									</ExtendedTooltip>
 								</InputField>
+								<RadioButtonField name="ВариантУказанияБухучета" id="352">
+									<TitleLocation>None</TitleLocation>
+									<RadioButtonType>Auto</RadioButtonType>
+									<ChoiceList>
+										<xr:Item>
+											<xr:Presentation/>
+											<xr:CheckState>0</xr:CheckState>
+											<xr:Value xsi:type="FormChoiceListDesTimeValue">
+												<Presentation>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Отразить на счете, субконто</v8:content>
+													</v8:item>
+												</Presentation>
+												<Value xsi:type="xs:decimal">0</Value>
+											</xr:Value>
+										</xr:Item>
+										<xr:Item>
+											<xr:Presentation/>
+											<xr:CheckState>0</xr:CheckState>
+											<xr:Value xsi:type="FormChoiceListDesTimeValue">
+												<Presentation>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Распределять</v8:content>
+													</v8:item>
+												</Presentation>
+												<Value xsi:type="xs:decimal">1</Value>
+											</xr:Value>
+										</xr:Item>
+									</ChoiceList>
+									<ContextMenu name="ВариантУказанияБухучетаКонтекстноеМеню" id="360"/>
+									<ExtendedTooltip name="ВариантУказанияБухучетаРасширеннаяПодсказка" id="361"/>
+								</RadioButtonField>
+								<Pages name="СтраницыБухучет" id="358">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Страницы бухучет</v8:content>
+										</v8:item>
+									</Title>
+									<PagesRepresentation>None</PagesRepresentation>
+									<ExtendedTooltip name="СтраницыБухучетРасширеннаяПодсказка" id="362"/>
+									<ChildItems>
+										<Page name="СтраницаБухучет" id="355">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Страница бухучет</v8:content>
+												</v8:item>
+											</Title>
+											<ExtendedTooltip name="СтраницаБухучетРасширеннаяПодсказка" id="363"/>
+											<ChildItems>
+												<UsualGroup name="ИсточникФинансирования" id="138">
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Источник финансирования</v8:content>
+														</v8:item>
+													</Title>
+													<Group>Horizontal</Group>
+													<Behavior>Usual</Behavior>
+													<Representation>None</Representation>
+													<ShowTitle>false</ShowTitle>
+													<ExtendedTooltip name="ИсточникФинансированияРасширеннаяПодсказка" id="139"/>
+													<ChildItems>
+														<InputField name="СтатьяФинансирования" id="100">
+															<DataPath>Объект.СтатьяФинансирования</DataPath>
+															<Title>
+																<v8:item>
+																	<v8:lang>ru</v8:lang>
+																	<v8:content>Финансирование</v8:content>
+																</v8:item>
+															</Title>
+															<InputHint>
+																<v8:item>
+																	<v8:lang>ru</v8:lang>
+																	<v8:content>Подбирается автоматически</v8:content>
+																</v8:item>
+															</InputHint>
+															<ContextMenu name="СтатьяФинансированияКонтекстноеМеню" id="101"/>
+															<ExtendedTooltip name="СтатьяФинансированияРасширеннаяПодсказка" id="102"/>
+														</InputField>
+														<InputField name="СтатьяРасходов" id="103">
+															<DataPath>Объект.СтатьяРасходов</DataPath>
+															<TitleLocation>None</TitleLocation>
+															<HorizontalStretch>false</HorizontalStretch>
+															<InputHint>
+																<v8:item>
+																	<v8:lang>ru</v8:lang>
+																	<v8:content>211</v8:content>
+																</v8:item>
+															</InputHint>
+															<ContextMenu name="СтатьяРасходовКонтекстноеМеню" id="104"/>
+															<ExtendedTooltip name="СтатьяРасходовРасширеннаяПодсказка" id="105"/>
+														</InputField>
+													</ChildItems>
+												</UsualGroup>
+												<InputField name="СпособОтраженияЗарплатыВБухучете" id="57">
+													<DataPath>Объект.СпособОтраженияЗарплатыВБухучете</DataPath>
+													<InputHint>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Подбирается автоматически</v8:content>
+														</v8:item>
+													</InputHint>
+													<ContextMenu name="СпособОтраженияЗарплатыВБухучетеКонтекстноеМеню" id="58"/>
+													<ExtendedTooltip name="СпособОтраженияЗарплатыВБухучетеExtendedTooltip" id="94"/>
+												</InputField>
+												<InputField name="ОтношениеКЕНВД" id="59">
+													<DataPath>Объект.ОтношениеКЕНВД</DataPath>
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>ЕНВД</v8:content>
+														</v8:item>
+													</Title>
+													<HorizontalStretch>false</HorizontalStretch>
+													<ListChoiceMode>true</ListChoiceMode>
+													<ChooseType>false</ChooseType>
+													<ChoiceList>
+														<xr:Item>
+															<xr:Presentation/>
+															<xr:CheckState>0</xr:CheckState>
+															<xr:Value xsi:type="FormChoiceListDesTimeValue">
+																<Presentation/>
+																<Value xsi:type="xr:DesignTimeRef">Enum.ОтношениеКЕНВДЗатратНаЗарплату.EnumValue.ЕНВД</Value>
+															</xr:Value>
+														</xr:Item>
+														<xr:Item>
+															<xr:Presentation/>
+															<xr:CheckState>0</xr:CheckState>
+															<xr:Value xsi:type="FormChoiceListDesTimeValue">
+																<Presentation/>
+																<Value xsi:type="xr:DesignTimeRef">Enum.ОтношениеКЕНВДЗатратНаЗарплату.EnumValue.НеЕНВД</Value>
+															</xr:Value>
+														</xr:Item>
+														<xr:Item>
+															<xr:Presentation/>
+															<xr:CheckState>0</xr:CheckState>
+															<xr:Value xsi:type="FormChoiceListDesTimeValue">
+																<Presentation>
+																	<v8:item>
+																		<v8:lang>ru</v8:lang>
+																		<v8:content>Распределяется</v8:content>
+																	</v8:item>
+																</Presentation>
+																<Value xsi:type="xr:DesignTimeRef">Enum.ОтношениеКЕНВДЗатратНаЗарплату.EnumValue.ОпределяетсяЕжемесячноПроцентом</Value>
+															</xr:Value>
+														</xr:Item>
+													</ChoiceList>
+													<ChoiceListButton>true</ChoiceListButton>
+													<InputHint>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Подбирается автоматически</v8:content>
+														</v8:item>
+													</InputHint>
+													<ContextMenu name="ОтношениеКЕНВДКонтекстноеМеню" id="60"/>
+													<ExtendedTooltip name="ОтношениеКЕНВДExtendedTooltip" id="95"/>
+												</InputField>
+											</ChildItems>
+										</Page>
+										<Page name="СтраницаБухучетРаспределение" id="357">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Страница бухучет распределение</v8:content>
+												</v8:item>
+											</Title>
+											<Group>AlwaysHorizontal</Group>
+											<ExtendedTooltip name="СтраницаБухучетРаспределениеРасширеннаяПодсказка" id="345"/>
+											<ChildItems>
+												<LabelDecoration name="ДекорацияОтступ" id="346">
+													<Width>1</Width>
+													<Height>1</Height>
+													<ContextMenu name="ДекорацияОтступКонтекстноеМеню" id="347"/>
+													<ExtendedTooltip name="ДекорацияОтступРасширеннаяПодсказка" id="348"/>
+												</LabelDecoration>
+												<LabelDecoration name="ПредставлениеРаспределенияБухучета" id="349">
+													<AutoMaxWidth>false</AutoMaxWidth>
+													<TextColor>style:ТекстИнформационнойНадписи</TextColor>
+													<Title formatted="false">
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>0000001 / 401.20 Расходы текущего финансового года / 10,000
+0000004 / Расходы учреждения по текущей деятельности / 12,000</v8:content>
+														</v8:item>
+													</Title>
+													<Hyperlink>true</Hyperlink>
+													<ContextMenu name="ПредставлениеРаспределенияБухучетаКонтекстноеМеню" id="350"/>
+													<ExtendedTooltip name="ПредставлениеРаспределенияБухучетаРасширеннаяПодсказка" id="351"/>
+												</LabelDecoration>
+											</ChildItems>
+										</Page>
+									</ChildItems>
+								</Pages>
 							</ChildItems>
 						</UsualGroup>
 						<UsualGroup name="НастройкаФинансовогоУчета" id="315">
@@ -1248,125 +1356,6 @@
 								<ShowTitle>false</ShowTitle>
 								<ExtendedTooltip name="НастройкаБухучетаРасширеннаяПодсказка" id="137"/>
 								<ChildItems>
-									<UsualGroup name="ИсточникФинансирования" id="138">
-										<Title>
-											<v8:item>
-												<v8:lang>ru</v8:lang>
-												<v8:content>Источник финансирования</v8:content>
-											</v8:item>
-										</Title>
-										<Group>Horizontal</Group>
-										<Behavior>Usual</Behavior>
-										<Representation>None</Representation>
-										<ShowTitle>false</ShowTitle>
-										<ExtendedTooltip name="ИсточникФинансированияРасширеннаяПодсказка" id="139"/>
-										<ChildItems>
-											<InputField name="СтатьяФинансирования" id="100">
-												<DataPath>Объект.СтатьяФинансирования</DataPath>
-												<Title>
-													<v8:item>
-														<v8:lang>ru</v8:lang>
-														<v8:content>Финансирование</v8:content>
-													</v8:item>
-												</Title>
-												<InputHint>
-													<v8:item>
-														<v8:lang>ru</v8:lang>
-														<v8:content>Подбирается автоматически</v8:content>
-													</v8:item>
-												</InputHint>
-												<ContextMenu name="СтатьяФинансированияКонтекстноеМеню" id="101"/>
-												<ExtendedTooltip name="СтатьяФинансированияРасширеннаяПодсказка" id="102"/>
-											</InputField>
-											<InputField name="СтатьяРасходов" id="103">
-												<DataPath>Объект.СтатьяРасходов</DataPath>
-												<TitleLocation>None</TitleLocation>
-												<HorizontalStretch>false</HorizontalStretch>
-												<InputHint>
-													<v8:item>
-														<v8:lang>ru</v8:lang>
-														<v8:content>211</v8:content>
-													</v8:item>
-												</InputHint>
-												<ContextMenu name="СтатьяРасходовКонтекстноеМеню" id="104"/>
-												<ExtendedTooltip name="СтатьяРасходовРасширеннаяПодсказка" id="105"/>
-											</InputField>
-										</ChildItems>
-									</UsualGroup>
-									<InputField name="СпособОтраженияЗарплатыВБухучете" id="57">
-										<DataPath>Объект.СпособОтраженияЗарплатыВБухучете</DataPath>
-										<InputHint>
-											<v8:item>
-												<v8:lang>ru</v8:lang>
-												<v8:content>Подбирается автоматически</v8:content>
-											</v8:item>
-										</InputHint>
-										<ContextMenu name="СпособОтраженияЗарплатыВБухучетеКонтекстноеМеню" id="58"/>
-										<ExtendedTooltip name="СпособОтраженияЗарплатыВБухучетеExtendedTooltip" id="94"/>
-									</InputField>
-									<InputField name="ОтношениеКЕНВД" id="59">
-										<DataPath>Объект.ОтношениеКЕНВД</DataPath>
-										<Title>
-											<v8:item>
-												<v8:lang>ru</v8:lang>
-												<v8:content>ЕНВД</v8:content>
-											</v8:item>
-										</Title>
-										<HorizontalStretch>false</HorizontalStretch>
-										<ListChoiceMode>true</ListChoiceMode>
-										<ChooseType>false</ChooseType>
-										<ChoiceList>
-											<xr:Item>
-												<xr:Presentation/>
-												<xr:CheckState>0</xr:CheckState>
-												<xr:Value xsi:type="FormChoiceListDesTimeValue">
-													<Presentation/>
-													<Value xsi:type="xr:DesignTimeRef">Enum.ОтношениеКЕНВДЗатратНаЗарплату.EnumValue.ЕНВД</Value>
-												</xr:Value>
-											</xr:Item>
-											<xr:Item>
-												<xr:Presentation/>
-												<xr:CheckState>0</xr:CheckState>
-												<xr:Value xsi:type="FormChoiceListDesTimeValue">
-													<Presentation/>
-													<Value xsi:type="xr:DesignTimeRef">Enum.ОтношениеКЕНВДЗатратНаЗарплату.EnumValue.НеЕНВД</Value>
-												</xr:Value>
-											</xr:Item>
-											<xr:Item>
-												<xr:Presentation/>
-												<xr:CheckState>0</xr:CheckState>
-												<xr:Value xsi:type="FormChoiceListDesTimeValue">
-													<Presentation>
-														<v8:item>
-															<v8:lang>ru</v8:lang>
-															<v8:content>Распределяется</v8:content>
-														</v8:item>
-													</Presentation>
-													<Value xsi:type="xr:DesignTimeRef">Enum.ОтношениеКЕНВДЗатратНаЗарплату.EnumValue.ОпределяетсяЕжемесячноПроцентом</Value>
-												</xr:Value>
-											</xr:Item>
-										</ChoiceList>
-										<ChoiceListButton>true</ChoiceListButton>
-										<InputHint>
-											<v8:item>
-												<v8:lang>ru</v8:lang>
-												<v8:content>Подбирается автоматически</v8:content>
-											</v8:item>
-										</InputHint>
-										<ContextMenu name="ОтношениеКЕНВДКонтекстноеМеню" id="60"/>
-										<ExtendedTooltip name="ОтношениеКЕНВДExtendedTooltip" id="95"/>
-									</InputField>
-									<InputField name="Подразделение" id="46">
-										<DataPath>Объект.Подразделение</DataPath>
-										<InputHint>
-											<v8:item>
-												<v8:lang>ru</v8:lang>
-												<v8:content>Подразделение для учета затрат</v8:content>
-											</v8:item>
-										</InputHint>
-										<ContextMenu name="ПодразделениеКонтекстноеМеню" id="47"/>
-										<ExtendedTooltip name="ПодразделениеExtendedTooltip" id="93"/>
-									</InputField>
 									<InputField name="СпособРасчетовСФизическимиЛицами" id="312">
 										<DataPath>Объект.СпособРасчетовСФизическимиЛицами</DataPath>
 										<Title>
@@ -1396,6 +1385,214 @@
 											</Title>
 										</ExtendedTooltip>
 									</InputField>
+									<InputField name="Подразделение" id="46">
+										<DataPath>Объект.Подразделение</DataPath>
+										<InputHint>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Подразделение для учета затрат</v8:content>
+											</v8:item>
+										</InputHint>
+										<ContextMenu name="ПодразделениеКонтекстноеМеню" id="47"/>
+										<ExtendedTooltip name="ПодразделениеExtendedTooltip" id="93"/>
+									</InputField>
+									<RadioButtonField name="ВариантУказанияБухучета" id="337">
+										<TitleLocation>None</TitleLocation>
+										<RadioButtonType>Auto</RadioButtonType>
+										<ChoiceList>
+											<xr:Item>
+												<xr:Presentation/>
+												<xr:CheckState>0</xr:CheckState>
+												<xr:Value xsi:type="FormChoiceListDesTimeValue">
+													<Presentation>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Отразить на счете, субконто</v8:content>
+														</v8:item>
+													</Presentation>
+													<Value xsi:type="xs:decimal">0</Value>
+												</xr:Value>
+											</xr:Item>
+											<xr:Item>
+												<xr:Presentation/>
+												<xr:CheckState>0</xr:CheckState>
+												<xr:Value xsi:type="FormChoiceListDesTimeValue">
+													<Presentation>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Распределять</v8:content>
+														</v8:item>
+													</Presentation>
+													<Value xsi:type="xs:decimal">1</Value>
+												</xr:Value>
+											</xr:Item>
+										</ChoiceList>
+										<ContextMenu name="ВариантУказанияБухучетаКонтекстноеМеню" id="338"/>
+										<ExtendedTooltip name="ВариантУказанияБухучетаРасширеннаяПодсказка" id="339"/>
+									</RadioButtonField>
+									<Pages name="СтраницыБухучет" id="340">
+										<Title>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Страницы бухучет</v8:content>
+											</v8:item>
+										</Title>
+										<PagesRepresentation>None</PagesRepresentation>
+										<ExtendedTooltip name="СтраницыБухучетРасширеннаяПодсказка" id="341"/>
+										<ChildItems>
+											<Page name="СтраницаБухучет" id="342">
+												<Title>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Страница бухучет</v8:content>
+													</v8:item>
+												</Title>
+												<ExtendedTooltip name="СтраницаБухучетРасширеннаяПодсказка" id="343"/>
+												<ChildItems>
+													<UsualGroup name="ИсточникФинансирования" id="138">
+														<Title>
+															<v8:item>
+																<v8:lang>ru</v8:lang>
+																<v8:content>Источник финансирования</v8:content>
+															</v8:item>
+														</Title>
+														<Group>Horizontal</Group>
+														<Behavior>Usual</Behavior>
+														<Representation>None</Representation>
+														<ShowTitle>false</ShowTitle>
+														<ExtendedTooltip name="ИсточникФинансированияРасширеннаяПодсказка" id="139"/>
+														<ChildItems>
+															<InputField name="СтатьяФинансирования" id="100">
+																<DataPath>Объект.СтатьяФинансирования</DataPath>
+																<Title>
+																	<v8:item>
+																		<v8:lang>ru</v8:lang>
+																		<v8:content>Финансирование</v8:content>
+																	</v8:item>
+																</Title>
+																<InputHint>
+																	<v8:item>
+																		<v8:lang>ru</v8:lang>
+																		<v8:content>Подбирается автоматически</v8:content>
+																	</v8:item>
+																</InputHint>
+																<ContextMenu name="СтатьяФинансированияКонтекстноеМеню" id="101"/>
+																<ExtendedTooltip name="СтатьяФинансированияРасширеннаяПодсказка" id="102"/>
+															</InputField>
+															<InputField name="СтатьяРасходов" id="103">
+																<DataPath>Объект.СтатьяРасходов</DataPath>
+																<TitleLocation>None</TitleLocation>
+																<HorizontalStretch>false</HorizontalStretch>
+																<InputHint>
+																	<v8:item>
+																		<v8:lang>ru</v8:lang>
+																		<v8:content>211</v8:content>
+																	</v8:item>
+																</InputHint>
+																<ContextMenu name="СтатьяРасходовКонтекстноеМеню" id="104"/>
+																<ExtendedTooltip name="СтатьяРасходовРасширеннаяПодсказка" id="105"/>
+															</InputField>
+														</ChildItems>
+													</UsualGroup>
+													<InputField name="СпособОтраженияЗарплатыВБухучете" id="57">
+														<DataPath>Объект.СпособОтраженияЗарплатыВБухучете</DataPath>
+														<InputHint>
+															<v8:item>
+																<v8:lang>ru</v8:lang>
+																<v8:content>Подбирается автоматически</v8:content>
+															</v8:item>
+														</InputHint>
+														<ContextMenu name="СпособОтраженияЗарплатыВБухучетеКонтекстноеМеню" id="58"/>
+														<ExtendedTooltip name="СпособОтраженияЗарплатыВБухучетеExtendedTooltip" id="94"/>
+													</InputField>
+													<InputField name="ОтношениеКЕНВД" id="59">
+														<DataPath>Объект.ОтношениеКЕНВД</DataPath>
+														<Title>
+															<v8:item>
+																<v8:lang>ru</v8:lang>
+																<v8:content>ЕНВД</v8:content>
+															</v8:item>
+														</Title>
+														<HorizontalStretch>false</HorizontalStretch>
+														<ListChoiceMode>true</ListChoiceMode>
+														<ChooseType>false</ChooseType>
+														<ChoiceList>
+															<xr:Item>
+																<xr:Presentation/>
+																<xr:CheckState>0</xr:CheckState>
+																<xr:Value xsi:type="FormChoiceListDesTimeValue">
+																	<Presentation/>
+																	<Value xsi:type="xr:DesignTimeRef">Enum.ОтношениеКЕНВДЗатратНаЗарплату.EnumValue.ЕНВД</Value>
+																</xr:Value>
+															</xr:Item>
+															<xr:Item>
+																<xr:Presentation/>
+																<xr:CheckState>0</xr:CheckState>
+																<xr:Value xsi:type="FormChoiceListDesTimeValue">
+																	<Presentation/>
+																	<Value xsi:type="xr:DesignTimeRef">Enum.ОтношениеКЕНВДЗатратНаЗарплату.EnumValue.НеЕНВД</Value>
+																</xr:Value>
+															</xr:Item>
+															<xr:Item>
+																<xr:Presentation/>
+																<xr:CheckState>0</xr:CheckState>
+																<xr:Value xsi:type="FormChoiceListDesTimeValue">
+																	<Presentation>
+																		<v8:item>
+																			<v8:lang>ru</v8:lang>
+																			<v8:content>Распределяется</v8:content>
+																		</v8:item>
+																	</Presentation>
+																	<Value xsi:type="xr:DesignTimeRef">Enum.ОтношениеКЕНВДЗатратНаЗарплату.EnumValue.ОпределяетсяЕжемесячноПроцентом</Value>
+																</xr:Value>
+															</xr:Item>
+														</ChoiceList>
+														<ChoiceListButton>true</ChoiceListButton>
+														<InputHint>
+															<v8:item>
+																<v8:lang>ru</v8:lang>
+																<v8:content>Подбирается автоматически</v8:content>
+															</v8:item>
+														</InputHint>
+														<ContextMenu name="ОтношениеКЕНВДКонтекстноеМеню" id="60"/>
+														<ExtendedTooltip name="ОтношениеКЕНВДExtendedTooltip" id="95"/>
+													</InputField>
+												</ChildItems>
+											</Page>
+											<Page name="СтраницаБухучетРаспределение" id="344">
+												<Title>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Страница бухучет распределение</v8:content>
+													</v8:item>
+												</Title>
+												<Group>AlwaysHorizontal</Group>
+												<ExtendedTooltip name="СтраницаБухучетРаспределениеРасширеннаяПодсказка" id="345"/>
+												<ChildItems>
+													<LabelDecoration name="ДекорацияОтступ" id="346">
+														<Width>1</Width>
+														<Height>1</Height>
+														<ContextMenu name="ДекорацияОтступКонтекстноеМеню" id="347"/>
+														<ExtendedTooltip name="ДекорацияОтступРасширеннаяПодсказка" id="348"/>
+													</LabelDecoration>
+													<LabelDecoration name="ПредставлениеРаспределенияБухучета" id="349">
+														<AutoMaxWidth>false</AutoMaxWidth>
+														<TextColor>style:ТекстИнформационнойНадписи</TextColor>
+														<Title formatted="false">
+															<v8:item>
+																<v8:lang>ru</v8:lang>
+																<v8:content>0000001 / 401.20 Расходы текущего финансового года / 10,000
+0000004 / Расходы учреждения по текущей деятельности / 12,000</v8:content>
+															</v8:item>
+														</Title>
+														<Hyperlink>true</Hyperlink>
+														<ContextMenu name="ПредставлениеРаспределенияБухучетаКонтекстноеМеню" id="350"/>
+														<ExtendedTooltip name="ПредставлениеРаспределенияБухучетаРасширеннаяПодсказка" id="351"/>
+													</LabelDecoration>
+												</ChildItems>
+											</Page>
+										</ChildItems>
+									</Pages>
 								</ChildItems>
 							</UsualGroup>
 							<UsualGroup name="НастройкаФинансовогоУчета" id="315">
