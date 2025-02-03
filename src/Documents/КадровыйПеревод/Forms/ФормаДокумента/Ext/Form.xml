@@ -3490,6 +3490,24 @@
 											<ContextMenu name="ОснованиеПереводаКонтекстноеМеню" id="267"/>
 											<ExtendedTooltip name="ОснованиеПереводаExtendedTooltip" id="445"/>
 										</InputField>
+										<InputField name="ургюу_ЗамещаемыйСотрудник" id="1144">
+											<DataPath>Объект.ургюу_ЗамещаемыйСотрудник</DataPath>
+											<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+											<ContextMenu name="ургюу_ЗамещаемыйСотрудникКонтекстноеМеню" id="1145"/>
+											<ExtendedTooltip name="ургюу_ЗамещаемыйСотрудникРасширеннаяПодсказка" id="1146"/>
+										</InputField>
+										<InputField name="ургюу_РежимРаботы" id="1147">
+											<DataPath>Объект.ургюу_РежимРаботы</DataPath>
+											<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+											<ContextMenu name="ургюу_РежимРаботыКонтекстноеМеню" id="1148"/>
+											<ExtendedTooltip name="ургюу_РежимРаботыРасширеннаяПодсказка" id="1149"/>
+										</InputField>
+										<InputField name="ургюу_УсловияТруда" id="1156">
+											<DataPath>Объект.ургюу_УсловияТруда</DataPath>
+											<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+											<ContextMenu name="ургюу_УсловияТрудаКонтекстноеМеню" id="1157"/>
+											<ExtendedTooltip name="ургюу_УсловияТрудаРасширеннаяПодсказка" id="1158"/>
+										</InputField>
 									</ChildItems>
 								</UsualGroup>
 							</ChildItems>
