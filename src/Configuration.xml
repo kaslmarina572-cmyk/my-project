@@ -66,6 +66,7 @@
 		<ChildObjects>
 			<Language>Русский</Language>
 			<Subsystem>Кадры</Subsystem>
+			<Subsystem>ургюу_Основная</Subsystem>
 			<StyleItem>ГиперссылкаЦвет</StyleItem>
 			<StyleItem>ИтогиФонГруппы</StyleItem>
 			<StyleItem>ОбъединенныеЭлементыФормыФон</StyleItem>
