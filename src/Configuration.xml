@@ -88,6 +88,8 @@
 			<Role>ургюу_ОсновнаяРоль</Role>
 			<Role>ургюу_Отчеты</Role>
 			<Role>ургюу_ФЭУ</Role>
+			<Role>ургюу_ЧтениеПросмотрПоказателиВПО1</Role>
+			<Role>ургюу_ДобавлениеИзменениеПоказателиВПО1</Role>
 			<CommonModule>ЗарплатаКадры</CommonModule>
 			<CommonModule>РасчетЗарплатыРасширенныйКлиент</CommonModule>
 			<CommonModule>СтатистикаПерсоналаРасширенный</CommonModule>
@@ -107,6 +109,7 @@
 			<DefinedType>ОснованиеПодписи</DefinedType>
 			<DefinedType>ОснованиеУдержания</DefinedType>
 			<DefinedType>ТерриторияВыполненияРаботВОрганизации</DefinedType>
+			<DefinedType>ОбъектСНастраиваемымПорядком</DefinedType>
 			<Catalog>ВидыВычетовНДФЛ</Catalog>
 			<Catalog>ВидыДокументовОбОбразовании</Catalog>
 			<Catalog>ВидыИспользованияРабочегоВремени</Catalog>
@@ -150,6 +153,7 @@
 			<Catalog>УченыеСтепени</Catalog>
 			<Catalog>ФизическиеЛица</Catalog>
 			<Catalog>ШтатноеРасписание</Catalog>
+			<Catalog>ургюу_ПоказателиВПО1</Catalog>
 			<Document>ГрафикОтпусков</Document>
 			<Document>ДоговорЗаймаСотруднику</Document>
 			<Document>ДоговорРаботыУслуги</Document>
