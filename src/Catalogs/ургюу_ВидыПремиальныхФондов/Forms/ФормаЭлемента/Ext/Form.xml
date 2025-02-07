@@ -37,14 +37,87 @@
 				</InputField>
 			</ChildItems>
 		</UsualGroup>
-		<CheckBoxField name="ГруппироватьТолькоПоПодразделению" id="7">
-			<DataPath>1/0:58e9815d-b25b-47be-a4df-9efd52bb7403</DataPath>
-			<TitleLocation>Right</TitleLocation>
-			<EditMode>EnterOnInput</EditMode>
+		<InputField name="БазоваяСтавка" id="40">
+			<DataPath>Объект.БазоваяСтавка</DataPath>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="БазоваяСтавкаКонтекстноеМеню" id="41"/>
+			<ExtendedTooltip name="БазоваяСтавкаРасширеннаяПодсказка" id="42"/>
+		</InputField>
+		<InputField name="Процент" id="43">
+			<DataPath>Объект.Процент</DataPath>
+			<Width>14</Width>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="ПроцентКонтекстноеМеню" id="44"/>
+			<ExtendedTooltip name="ПроцентРасширеннаяПодсказка" id="45"/>
+		</InputField>
+		<CheckBoxField name="ГруппироватьПоМестуВСтруктуре" id="34">
+			<DataPath>Объект.ГруппироватьПоМестуВСтруктуре</DataPath>
 			<CheckBoxType>Auto</CheckBoxType>
-			<ContextMenu name="ГруппироватьТолькоПоПодразделениюКонтекстноеМеню" id="8"/>
-			<ExtendedTooltip name="ГруппироватьТолькоПоПодразделениюРасширеннаяПодсказка" id="9"/>
+			<ContextMenu name="ГруппироватьПоМестуВСтруктуреКонтекстноеМеню" id="35"/>
+			<ExtendedTooltip name="ГруппироватьПоМестуВСтруктуреРасширеннаяПодсказка" id="36"/>
 		</CheckBoxField>
+		<CheckBoxField name="СобиратьФондПоМесяцам" id="37">
+			<DataPath>Объект.СобиратьФондПоМесяцам</DataPath>
+			<CheckBoxType>Auto</CheckBoxType>
+			<ContextMenu name="СобиратьФондПоМесяцамКонтекстноеМеню" id="38"/>
+			<ExtendedTooltip name="СобиратьФондПоМесяцамРасширеннаяПодсказка" id="39"/>
+		</CheckBoxField>
+		<Table name="Отборы" id="12">
+			<AutoInsertNewRow>true</AutoInsertNewRow>
+			<EnableStartDrag>true</EnableStartDrag>
+			<EnableDrag>true</EnableDrag>
+			<DataPath>Объект.Отборы</DataPath>
+			<RowFilter xsi:nil="true"/>
+			<ContextMenu name="ОтборыКонтекстноеМеню" id="13"/>
+			<AutoCommandBar name="ОтборыКоманднаяПанель" id="14"/>
+			<ExtendedTooltip name="ОтборыРасширеннаяПодсказка" id="15"/>
+			<SearchStringAddition name="ОтборыСтрокаПоиска" id="16">
+				<AdditionSource>
+					<Item>Отборы</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ОтборыСтрокаПоискаКонтекстноеМеню" id="17"/>
+				<ExtendedTooltip name="ОтборыСтрокаПоискаРасширеннаяПодсказка" id="18"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="ОтборыСостояниеПросмотра" id="19">
+				<AdditionSource>
+					<Item>Отборы</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ОтборыСостояниеПросмотраКонтекстноеМеню" id="20"/>
+				<ExtendedTooltip name="ОтборыСостояниеПросмотраРасширеннаяПодсказка" id="21"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="ОтборыУправлениеПоиском" id="22">
+				<AdditionSource>
+					<Item>Отборы</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="ОтборыУправлениеПоискомКонтекстноеМеню" id="23"/>
+				<ExtendedTooltip name="ОтборыУправлениеПоискомРасширеннаяПодсказка" id="24"/>
+			</SearchControlAddition>
+			<ChildItems>
+				<LabelField name="ОтборыНомерСтроки" id="25">
+					<DataPath>Объект.Отборы.LineNumber</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ОтборыНомерСтрокиКонтекстноеМеню" id="26"/>
+					<ExtendedTooltip name="ОтборыНомерСтрокиРасширеннаяПодсказка" id="27"/>
+				</LabelField>
+				<InputField name="ОтборыОтбор" id="28">
+					<DataPath>Объект.Отборы.Отбор</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ОтборыОтборКонтекстноеМеню" id="29"/>
+					<ExtendedTooltip name="ОтборыОтборРасширеннаяПодсказка" id="30"/>
+				</InputField>
+				<InputField name="ОтборыПроцент" id="31">
+					<DataPath>Объект.Отборы.Процент</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ОтборыПроцентКонтекстноеМеню" id="32"/>
+					<ExtendedTooltip name="ОтборыПроцентРасширеннаяПодсказка" id="33"/>
+				</InputField>
+			</ChildItems>
+		</Table>
 	</ChildItems>
 	<Attributes>
 		<Attribute name="Объект" id="1">

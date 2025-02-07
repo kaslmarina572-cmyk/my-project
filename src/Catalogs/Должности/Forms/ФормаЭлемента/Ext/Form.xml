@@ -960,6 +960,12 @@
 													<ContextMenu name="СтрокаОтчетностиРасходовИЧисленностиЛичногоСоставаКонтекстноеМеню" id="331"/>
 													<ExtendedTooltip name="СтрокаОтчетностиРасходовИЧисленностиЛичногоСоставаРасширеннаяПодсказка" id="332"/>
 												</InputField>
+												<InputField name="ургюу_ПоказательВПО1" id="440">
+													<DataPath>Объект.ургюу_ПоказательВПО1</DataPath>
+													<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+													<ContextMenu name="ургюу_ПоказательВПО1КонтекстноеМеню" id="441"/>
+													<ExtendedTooltip name="ургюу_ПоказательВПО1РасширеннаяПодсказка" id="442"/>
+												</InputField>
 												<UsualGroup name="ГруппаОКПДТР" id="313">
 													<ReadOnly>true</ReadOnly>
 													<Title>

@@ -62,6 +62,13 @@
 		</right>
 	</object>
 	<object>
+		<name>Subsystem.ургюу_Основная</name>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
 		<name>Catalog.ургюу_Константы</name>
 		<right>
 			<name>Read</name>
@@ -89,6 +96,13 @@
 			<name>Read</name>
 			<value>true</value>
 		</right>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>Subsystem.ургюу_Основная.Subsystem.ВПО1</name>
 		<right>
 			<name>View</name>
 			<value>true</value>

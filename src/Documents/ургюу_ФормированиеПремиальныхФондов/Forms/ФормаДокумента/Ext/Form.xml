@@ -75,6 +75,9 @@
 							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
 							<ContextMenu name="ВидПремиальногоФондаКонтекстноеМеню" id="125"/>
 							<ExtendedTooltip name="ВидПремиальногоФондаРасширеннаяПодсказка" id="126"/>
+							<Events>
+								<Event name="OnChange">ВидПремиальногоФондаПриИзменении</Event>
+							</Events>
 						</InputField>
 						<UsualGroup name="ГруппаПериодФормирования" id="122">
 							<Title>
@@ -118,12 +121,6 @@
 								</InputField>
 							</ChildItems>
 						</UsualGroup>
-						<InputField name="БазовыйРазмер" id="129">
-							<DataPath>1/0:01fa28e7-8e8f-4c96-a619-6ba9767ccbf8</DataPath>
-							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
-							<ContextMenu name="БазовыйРазмерКонтекстноеМеню" id="130"/>
-							<ExtendedTooltip name="БазовыйРазмерРасширеннаяПодсказка" id="131"/>
-						</InputField>
 					</ChildItems>
 				</UsualGroup>
 				<UsualGroup name="ГруппаДаты" id="23">
@@ -227,444 +224,288 @@
 				</UsualGroup>
 			</ChildItems>
 		</UsualGroup>
-		<Pages name="Страницы" id="215">
+		<UsualGroup name="ГруппаТаблицы" id="114">
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
-					<v8:content>Страницы</v8:content>
+					<v8:content>Группа таблицы</v8:content>
 				</v8:item>
 			</Title>
 			<ToolTip>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
-					<v8:content>Страницы</v8:content>
+					<v8:content>Группа таблицы</v8:content>
 				</v8:item>
 			</ToolTip>
-			<ExtendedTooltip name="СтраницыРасширеннаяПодсказка" id="216"/>
+			<Group>AlwaysHorizontal</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаТаблицыРасширеннаяПодсказка" id="115"/>
 			<ChildItems>
-				<Page name="СтраницаТаблицы" id="232">
-					<Title>
-						<v8:item>
-							<v8:lang>ru</v8:lang>
-							<v8:content>Таблицы</v8:content>
-						</v8:item>
-					</Title>
-					<ToolTip>
-						<v8:item>
-							<v8:lang>ru</v8:lang>
-							<v8:content>Страница таблицы</v8:content>
-						</v8:item>
-					</ToolTip>
-					<ExtendedTooltip name="СтраницаТаблицыРасширеннаяПодсказка" id="233"/>
+				<Table name="ФормированиеФондов" id="132">
+					<ChangeRowSet>false</ChangeRowSet>
+					<ChangeRowOrder>false</ChangeRowOrder>
+					<AutoInsertNewRow>true</AutoInsertNewRow>
+					<EnableStartDrag>true</EnableStartDrag>
+					<EnableDrag>true</EnableDrag>
+					<DataPath>Объект.ФормированиеФондов</DataPath>
+					<CommandSet>
+						<ExcludedCommand>Add</ExcludedCommand>
+						<ExcludedCommand>Change</ExcludedCommand>
+						<ExcludedCommand>Copy</ExcludedCommand>
+						<ExcludedCommand>Delete</ExcludedCommand>
+					</CommandSet>
+					<RowFilter xsi:nil="true"/>
+					<ContextMenu name="ФормированиеФондовКонтекстноеМеню" id="133"/>
+					<AutoCommandBar name="ФормированиеФондовКоманднаяПанель" id="134"/>
+					<ExtendedTooltip name="ФормированиеФондовРасширеннаяПодсказка" id="135"/>
+					<SearchStringAddition name="ФормированиеФондовСтрокаПоиска" id="136">
+						<AdditionSource>
+							<Item>ФормированиеФондов</Item>
+							<Type>SearchStringRepresentation</Type>
+						</AdditionSource>
+						<ContextMenu name="ФормированиеФондовСтрокаПоискаКонтекстноеМеню" id="137"/>
+						<ExtendedTooltip name="ФормированиеФондовСтрокаПоискаРасширеннаяПодсказка" id="138"/>
+					</SearchStringAddition>
+					<ViewStatusAddition name="ФормированиеФондовСостояниеПросмотра" id="139">
+						<AdditionSource>
+							<Item>ФормированиеФондов</Item>
+							<Type>ViewStatusRepresentation</Type>
+						</AdditionSource>
+						<ContextMenu name="ФормированиеФондовСостояниеПросмотраКонтекстноеМеню" id="140"/>
+						<ExtendedTooltip name="ФормированиеФондовСостояниеПросмотраРасширеннаяПодсказка" id="141"/>
+					</ViewStatusAddition>
+					<SearchControlAddition name="ФормированиеФондовУправлениеПоиском" id="142">
+						<AdditionSource>
+							<Item>ФормированиеФондов</Item>
+							<Type>SearchControl</Type>
+						</AdditionSource>
+						<ContextMenu name="ФормированиеФондовУправлениеПоискомКонтекстноеМеню" id="143"/>
+						<ExtendedTooltip name="ФормированиеФондовУправлениеПоискомРасширеннаяПодсказка" id="144"/>
+					</SearchControlAddition>
+					<Events>
+						<Event name="OnActivateRow">ФормированиеФондовПриАктивизацииСтроки</Event>
+					</Events>
 					<ChildItems>
-						<UsualGroup name="ГруппаТаблицы" id="114">
-							<Title>
-								<v8:item>
-									<v8:lang>ru</v8:lang>
-									<v8:content>Группа таблицы</v8:content>
-								</v8:item>
-							</Title>
-							<ToolTip>
-								<v8:item>
-									<v8:lang>ru</v8:lang>
-									<v8:content>Группа таблицы</v8:content>
-								</v8:item>
-							</ToolTip>
-							<Group>AlwaysHorizontal</Group>
-							<Representation>None</Representation>
-							<ShowTitle>false</ShowTitle>
-							<ExtendedTooltip name="ГруппаТаблицыРасширеннаяПодсказка" id="115"/>
-							<ChildItems>
-								<Table name="ФормированиеФондов" id="132">
-									<ChangeRowSet>false</ChangeRowSet>
-									<ChangeRowOrder>false</ChangeRowOrder>
-									<AutoInsertNewRow>true</AutoInsertNewRow>
-									<EnableStartDrag>true</EnableStartDrag>
-									<EnableDrag>true</EnableDrag>
-									<DataPath>Объект.ФормированиеФондов</DataPath>
-									<CommandSet>
-										<ExcludedCommand>Add</ExcludedCommand>
-										<ExcludedCommand>Change</ExcludedCommand>
-										<ExcludedCommand>Copy</ExcludedCommand>
-										<ExcludedCommand>Delete</ExcludedCommand>
-									</CommandSet>
-									<RowFilter xsi:nil="true"/>
-									<ContextMenu name="ФормированиеФондовКонтекстноеМеню" id="133"/>
-									<AutoCommandBar name="ФормированиеФондовКоманднаяПанель" id="134"/>
-									<ExtendedTooltip name="ФормированиеФондовРасширеннаяПодсказка" id="135"/>
-									<SearchStringAddition name="ФормированиеФондовСтрокаПоиска" id="136">
-										<AdditionSource>
-											<Item>ФормированиеФондов</Item>
-											<Type>SearchStringRepresentation</Type>
-										</AdditionSource>
-										<ContextMenu name="ФормированиеФондовСтрокаПоискаКонтекстноеМеню" id="137"/>
-										<ExtendedTooltip name="ФормированиеФондовСтрокаПоискаРасширеннаяПодсказка" id="138"/>
-									</SearchStringAddition>
-									<ViewStatusAddition name="ФормированиеФондовСостояниеПросмотра" id="139">
-										<AdditionSource>
-											<Item>ФормированиеФондов</Item>
-											<Type>ViewStatusRepresentation</Type>
-										</AdditionSource>
-										<ContextMenu name="ФормированиеФондовСостояниеПросмотраКонтекстноеМеню" id="140"/>
-										<ExtendedTooltip name="ФормированиеФондовСостояниеПросмотраРасширеннаяПодсказка" id="141"/>
-									</ViewStatusAddition>
-									<SearchControlAddition name="ФормированиеФондовУправлениеПоиском" id="142">
-										<AdditionSource>
-											<Item>ФормированиеФондов</Item>
-											<Type>SearchControl</Type>
-										</AdditionSource>
-										<ContextMenu name="ФормированиеФондовУправлениеПоискомКонтекстноеМеню" id="143"/>
-										<ExtendedTooltip name="ФормированиеФондовУправлениеПоискомРасширеннаяПодсказка" id="144"/>
-									</SearchControlAddition>
-									<Events>
-										<Event name="OnActivateRow">ФормированиеФондовПриАктивизацииСтроки</Event>
-									</Events>
-									<ChildItems>
-										<LabelField name="ФормированиеФондовНомерСтроки" id="145">
-											<DataPath>Объект.ФормированиеФондов.LineNumber</DataPath>
-											<EditMode>EnterOnInput</EditMode>
-											<ContextMenu name="ФормированиеФондовНомерСтрокиКонтекстноеМеню" id="146"/>
-											<ExtendedTooltip name="ФормированиеФондовНомерСтрокиРасширеннаяПодсказка" id="147"/>
-										</LabelField>
-										<InputField name="ФормированиеФондовМестоВСтруктуреПредприятия" id="273">
-											<DataPath>Объект.ФормированиеФондов.МестоВСтруктуреПредприятия</DataPath>
-											<ReadOnly>true</ReadOnly>
-											<EditMode>EnterOnInput</EditMode>
-											<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
-											<ContextMenu name="ФормированиеФондовМестоВСтруктуреПредприятияКонтекстноеМеню" id="274"/>
-											<ExtendedTooltip name="ФормированиеФондовМестоВСтруктуреПредприятияРасширеннаяПодсказка" id="275"/>
-										</InputField>
-										<InputField name="ФормированиеФондовПодразделениеОрганизации" id="151">
-											<DataPath>Объект.ФормированиеФондов.Подразделение</DataPath>
-											<ReadOnly>true</ReadOnly>
-											<EditMode>EnterOnInput</EditMode>
-											<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
-											<ContextMenu name="ФормированиеФондовПодразделениеОрганизацииКонтекстноеМеню" id="152"/>
-											<ExtendedTooltip name="ФормированиеФондовПодразделениеОрганизацииРасширеннаяПодсказка" id="153"/>
-										</InputField>
-										<InputField name="ФормированиеФондовПроцент" id="154">
-											<DataPath>1/0:5cd90640-dafc-474a-8ebb-4b76b7339f7e/0:fc43acef-53f3-4a30-8f9b-0bf4a113e5ae</DataPath>
-											<ReadOnly>true</ReadOnly>
-											<EditMode>EnterOnInput</EditMode>
-											<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
-											<ContextMenu name="ФормированиеФондовПроцентКонтекстноеМеню" id="155"/>
-											<ExtendedTooltip name="ФормированиеФондовПроцентРасширеннаяПодсказка" id="156"/>
-										</InputField>
-										<InputField name="ФормированиеФондовБаза" id="157">
-											<DataPath>1/0:5cd90640-dafc-474a-8ebb-4b76b7339f7e/0:6f81c6f0-7ece-4abb-8cf0-d953de1a7701</DataPath>
-											<ReadOnly>true</ReadOnly>
-											<EditMode>EnterOnInput</EditMode>
-											<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
-											<ContextMenu name="ФормированиеФондовБазаКонтекстноеМеню" id="158"/>
-											<ExtendedTooltip name="ФормированиеФондовБазаРасширеннаяПодсказка" id="159"/>
-										</InputField>
-										<InputField name="ФормированиеФондовКоличествоСтавок" id="160">
-											<DataPath>Объект.ФормированиеФондов.КоличествоСтавок</DataPath>
-											<ReadOnly>true</ReadOnly>
-											<EditMode>EnterOnInput</EditMode>
-											<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
-											<ContextMenu name="ФормированиеФондовКоличествоСтавокКонтекстноеМеню" id="161"/>
-											<ExtendedTooltip name="ФормированиеФондовКоличествоСтавокРасширеннаяПодсказка" id="162"/>
-										</InputField>
-										<InputField name="ФормированиеФондовФондЗаПериод" id="163">
-											<DataPath>Объект.ФормированиеФондов.ФондЗаПериод</DataPath>
-											<ReadOnly>true</ReadOnly>
-											<EditMode>EnterOnInput</EditMode>
-											<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
-											<ContextMenu name="ФормированиеФондовФондЗаПериодКонтекстноеМеню" id="164"/>
-											<ExtendedTooltip name="ФормированиеФондовФондЗаПериодРасширеннаяПодсказка" id="165"/>
-										</InputField>
-										<InputField name="ФормированиеФондовЕжемесячныйФонд" id="166">
-											<DataPath>Объект.ФормированиеФондов.ЕжемесячныйФонд</DataPath>
-											<ReadOnly>true</ReadOnly>
-											<EditMode>EnterOnInput</EditMode>
-											<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
-											<ContextMenu name="ФормированиеФондовЕжемесячныйФондКонтекстноеМеню" id="167"/>
-											<ExtendedTooltip name="ФормированиеФондовЕжемесячныйФондРасширеннаяПодсказка" id="168"/>
-										</InputField>
-									</ChildItems>
-								</Table>
-								<Table name="Расшифровка" id="172">
-									<AutoInsertNewRow>true</AutoInsertNewRow>
-									<EnableStartDrag>true</EnableStartDrag>
-									<EnableDrag>true</EnableDrag>
-									<DataPath>Объект.Расшифровка</DataPath>
-									<RowFilter xsi:nil="true"/>
-									<ContextMenu name="РасшифровкаКонтекстноеМеню" id="173"/>
-									<AutoCommandBar name="РасшифровкаКоманднаяПанель" id="174"/>
-									<ExtendedTooltip name="РасшифровкаРасширеннаяПодсказка" id="175"/>
-									<SearchStringAddition name="РасшифровкаСтрокаПоиска" id="176">
-										<AdditionSource>
-											<Item>Расшифровка</Item>
-											<Type>SearchStringRepresentation</Type>
-										</AdditionSource>
-										<ContextMenu name="РасшифровкаСтрокаПоискаКонтекстноеМеню" id="177"/>
-										<ExtendedTooltip name="РасшифровкаСтрокаПоискаРасширеннаяПодсказка" id="178"/>
-									</SearchStringAddition>
-									<ViewStatusAddition name="РасшифровкаСостояниеПросмотра" id="179">
-										<AdditionSource>
-											<Item>Расшифровка</Item>
-											<Type>ViewStatusRepresentation</Type>
-										</AdditionSource>
-										<ContextMenu name="РасшифровкаСостояниеПросмотраКонтекстноеМеню" id="180"/>
-										<ExtendedTooltip name="РасшифровкаСостояниеПросмотраРасширеннаяПодсказка" id="181"/>
-									</ViewStatusAddition>
-									<SearchControlAddition name="РасшифровкаУправлениеПоиском" id="182">
-										<AdditionSource>
-											<Item>Расшифровка</Item>
-											<Type>SearchControl</Type>
-										</AdditionSource>
-										<ContextMenu name="РасшифровкаУправлениеПоискомКонтекстноеМеню" id="183"/>
-										<ExtendedTooltip name="РасшифровкаУправлениеПоискомРасширеннаяПодсказка" id="184"/>
-									</SearchControlAddition>
-									<Events>
-										<Event name="OnChange">РасшифровкаПриИзменении</Event>
-									</Events>
-									<ChildItems>
-										<InputField name="РасшифровкаМестоВСтруктуреПредприятия" id="259">
-											<DataPath>Объект.Расшифровка.МестоВСтруктуреПредприятия</DataPath>
-											<Visible>false</Visible>
-											<EditMode>EnterOnInput</EditMode>
-											<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
-											<ContextMenu name="РасшифровкаМестоВСтруктуреПредприятияКонтекстноеМеню" id="260"/>
-											<ExtendedTooltip name="РасшифровкаМестоВСтруктуреПредприятияРасширеннаяПодсказка" id="261"/>
-										</InputField>
-										<InputField name="РасшифровкаПодразделениеОрганизации" id="194">
-											<DataPath>Объект.Расшифровка.Подразделение</DataPath>
-											<EditMode>EnterOnInput</EditMode>
-											<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
-											<ContextMenu name="РасшифровкаПодразделениеОрганизацииКонтекстноеМеню" id="195"/>
-											<ExtendedTooltip name="РасшифровкаПодразделениеОрганизацииРасширеннаяПодсказка" id="196"/>
-										</InputField>
-										<InputField name="РасшифровкаПозицияШтатногоРасписания" id="256">
-											<DataPath>Объект.Расшифровка.ПозицияШтатногоРасписания</DataPath>
-											<EditMode>EnterOnInput</EditMode>
-											<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
-											<ContextMenu name="РасшифровкаПозицияШтатногоРасписанияКонтекстноеМеню" id="257"/>
-											<ExtendedTooltip name="РасшифровкаПозицияШтатногоРасписанияРасширеннаяПодсказка" id="258"/>
-										</InputField>
-										<InputField name="РасшифровкаКоличествоСтавок" id="200">
-											<DataPath>Объект.Расшифровка.КоличествоСтавок</DataPath>
-											<EditMode>EnterOnInput</EditMode>
-											<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
-											<ContextMenu name="РасшифровкаКоличествоСтавокКонтекстноеМеню" id="201"/>
-											<ExtendedTooltip name="РасшифровкаКоличествоСтавокРасширеннаяПодсказка" id="202"/>
-											<Events>
-												<Event name="OnChange">РасшифровкаКоличествоСтавокПриИзменении</Event>
-											</Events>
-										</InputField>
-										<InputField name="РасшифровкаРасчетнаяБаза" id="203">
-											<DataPath>1/0:9a6ca083-8249-42a0-9f58-b5767e37f39d/0:d456b423-3ba3-4aba-9766-f8ef8e5f204d</DataPath>
-											<EditMode>EnterOnInput</EditMode>
-											<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
-											<ContextMenu name="РасшифровкаРасчетнаяБазаКонтекстноеМеню" id="204"/>
-											<ExtendedTooltip name="РасшифровкаРасчетнаяБазаРасширеннаяПодсказка" id="205"/>
-										</InputField>
-										<InputField name="РасшифровкаПроцент" id="212">
-											<DataPath>Объект.Расшифровка.Процент</DataPath>
-											<EditMode>EnterOnInput</EditMode>
-											<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
-											<ContextMenu name="РасшифровкаПроцентКонтекстноеМеню" id="213"/>
-											<ExtendedTooltip name="РасшифровкаПроцентРасширеннаяПодсказка" id="214"/>
-										</InputField>
-										<InputField name="РасшифровкаВсегоНаСтавку" id="206">
-											<DataPath>Объект.Расшифровка.ВсегоНаСтавку</DataPath>
-											<EditMode>EnterOnInput</EditMode>
-											<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
-											<ContextMenu name="РасшифровкаВсегоНаСтавкуКонтекстноеМеню" id="207"/>
-											<ExtendedTooltip name="РасшифровкаВсегоНаСтавкуРасширеннаяПодсказка" id="208"/>
-										</InputField>
-										<InputField name="РасшифровкаИтого" id="209">
-											<DataPath>Объект.Расшифровка.Сумма</DataPath>
-											<EditMode>EnterOnInput</EditMode>
-											<FooterDataPath>Объект.Расшифровка.TotalСумма</FooterDataPath>
-											<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
-											<ContextMenu name="РасшифровкаИтогоКонтекстноеМеню" id="210"/>
-											<ExtendedTooltip name="РасшифровкаИтогоРасширеннаяПодсказка" id="211"/>
-										</InputField>
-									</ChildItems>
-								</Table>
-							</ChildItems>
-						</UsualGroup>
-						<UsualGroup name="ГруппаИтоги" id="279">
-							<GroupHorizontalAlign>Right</GroupHorizontalAlign>
-							<Group>AlwaysHorizontal</Group>
-							<Representation>None</Representation>
-							<ShowTitle>false</ShowTitle>
-							<BackColor>style:ИтогиФонГруппы</BackColor>
-							<ExtendedTooltip name="ГруппаИтогиРасширеннаяПодсказка" id="280"/>
-							<ChildItems>
-								<InputField name="ИтогКоличествоСтавок" id="287">
-									<DataPath>Объект.ФормированиеФондов.TotalКоличествоСтавок</DataPath>
-									<Title>
-										<v8:item>
-											<v8:lang>ru</v8:lang>
-											<v8:content>Количество ставок</v8:content>
-										</v8:item>
-									</Title>
-									<ChoiceButton>false</ChoiceButton>
-									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
-									<ContextMenu name="ИтогКоличествоСтавокКонтекстноеМеню" id="288"/>
-									<ExtendedTooltip name="ИтогКоличествоСтавокРасширеннаяПодсказка" id="289"/>
-								</InputField>
-								<InputField name="ИтогФондЗаПериод" id="281">
-									<DataPath>Объект.ФормированиеФондов.TotalФондЗаПериод</DataPath>
-									<ReadOnly>true</ReadOnly>
-									<Title>
-										<v8:item>
-											<v8:lang>ru</v8:lang>
-											<v8:content>Фонд за период</v8:content>
-										</v8:item>
-									</Title>
-									<ChoiceButton>false</ChoiceButton>
-									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
-									<TextEdit>false</TextEdit>
-									<ContextMenu name="ИтогФондЗаПериодКонтекстноеМеню" id="282"/>
-									<ExtendedTooltip name="ИтогФондЗаПериодРасширеннаяПодсказка" id="283"/>
-								</InputField>
-								<InputField name="ИтогЕжемесячныйФонд" id="284">
-									<DataPath>Объект.ФормированиеФондов.TotalЕжемесячныйФонд</DataPath>
-									<ReadOnly>true</ReadOnly>
-									<Title>
-										<v8:item>
-											<v8:lang>ru</v8:lang>
-											<v8:content>Фонд</v8:content>
-										</v8:item>
-									</Title>
-									<ChoiceButton>false</ChoiceButton>
-									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
-									<TextEdit>false</TextEdit>
-									<ContextMenu name="ИтогЕжемесячныйФондКонтекстноеМеню" id="285"/>
-									<ExtendedTooltip name="ИтогЕжемесячныйФондРасширеннаяПодсказка" id="286"/>
-								</InputField>
-							</ChildItems>
-						</UsualGroup>
+						<LabelField name="ФормированиеФондовНомерСтроки" id="145">
+							<DataPath>Объект.ФормированиеФондов.LineNumber</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="ФормированиеФондовНомерСтрокиКонтекстноеМеню" id="146"/>
+							<ExtendedTooltip name="ФормированиеФондовНомерСтрокиРасширеннаяПодсказка" id="147"/>
+						</LabelField>
+						<InputField name="ФормированиеФондовМестоВСтруктуреПредприятия" id="273">
+							<DataPath>Объект.ФормированиеФондов.МестоВСтруктуреПредприятия</DataPath>
+							<ReadOnly>true</ReadOnly>
+							<EditMode>EnterOnInput</EditMode>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="ФормированиеФондовМестоВСтруктуреПредприятияКонтекстноеМеню" id="274"/>
+							<ExtendedTooltip name="ФормированиеФондовМестоВСтруктуреПредприятияРасширеннаяПодсказка" id="275"/>
+						</InputField>
+						<InputField name="ФормированиеФондовПодразделениеОрганизации" id="151">
+							<DataPath>Объект.ФормированиеФондов.Подразделение</DataPath>
+							<ReadOnly>true</ReadOnly>
+							<EditMode>EnterOnInput</EditMode>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="ФормированиеФондовПодразделениеОрганизацииКонтекстноеМеню" id="152"/>
+							<ExtendedTooltip name="ФормированиеФондовПодразделениеОрганизацииРасширеннаяПодсказка" id="153"/>
+						</InputField>
+						<InputField name="ФормированиеФондовПроцент" id="154">
+							<DataPath>1/0:5cd90640-dafc-474a-8ebb-4b76b7339f7e/0:fc43acef-53f3-4a30-8f9b-0bf4a113e5ae</DataPath>
+							<ReadOnly>true</ReadOnly>
+							<EditMode>EnterOnInput</EditMode>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="ФормированиеФондовПроцентКонтекстноеМеню" id="155"/>
+							<ExtendedTooltip name="ФормированиеФондовПроцентРасширеннаяПодсказка" id="156"/>
+						</InputField>
+						<InputField name="ФормированиеФондовБаза" id="157">
+							<DataPath>1/0:5cd90640-dafc-474a-8ebb-4b76b7339f7e/0:6f81c6f0-7ece-4abb-8cf0-d953de1a7701</DataPath>
+							<ReadOnly>true</ReadOnly>
+							<EditMode>EnterOnInput</EditMode>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="ФормированиеФондовБазаКонтекстноеМеню" id="158"/>
+							<ExtendedTooltip name="ФормированиеФондовБазаРасширеннаяПодсказка" id="159"/>
+						</InputField>
+						<InputField name="ФормированиеФондовКоличествоСтавок" id="160">
+							<DataPath>Объект.ФормированиеФондов.КоличествоСтавок</DataPath>
+							<ReadOnly>true</ReadOnly>
+							<EditMode>EnterOnInput</EditMode>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="ФормированиеФондовКоличествоСтавокКонтекстноеМеню" id="161"/>
+							<ExtendedTooltip name="ФормированиеФондовКоличествоСтавокРасширеннаяПодсказка" id="162"/>
+						</InputField>
+						<InputField name="ФормированиеФондовФондЗаПериод" id="163">
+							<DataPath>Объект.ФормированиеФондов.ФондЗаПериод</DataPath>
+							<ReadOnly>true</ReadOnly>
+							<EditMode>EnterOnInput</EditMode>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="ФормированиеФондовФондЗаПериодКонтекстноеМеню" id="164"/>
+							<ExtendedTooltip name="ФормированиеФондовФондЗаПериодРасширеннаяПодсказка" id="165"/>
+						</InputField>
+						<InputField name="ФормированиеФондовЕжемесячныйФонд" id="166">
+							<DataPath>Объект.ФормированиеФондов.ЕжемесячныйФонд</DataPath>
+							<ReadOnly>true</ReadOnly>
+							<EditMode>EnterOnInput</EditMode>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="ФормированиеФондовЕжемесячныйФондКонтекстноеМеню" id="167"/>
+							<ExtendedTooltip name="ФормированиеФондовЕжемесячныйФондРасширеннаяПодсказка" id="168"/>
+						</InputField>
 					</ChildItems>
-				</Page>
-				<Page name="СтраницаНастройки" id="217">
-					<Title>
-						<v8:item>
-							<v8:lang>ru</v8:lang>
-							<v8:content>Настройки</v8:content>
-						</v8:item>
-					</Title>
-					<ToolTip>
-						<v8:item>
-							<v8:lang>ru</v8:lang>
-							<v8:content>Страница настройки</v8:content>
-						</v8:item>
-					</ToolTip>
-					<Group>AlwaysHorizontal</Group>
-					<ExtendedTooltip name="СтраницаНастройкиРасширеннаяПодсказка" id="218"/>
+				</Table>
+				<Table name="Расшифровка" id="172">
+					<AutoInsertNewRow>true</AutoInsertNewRow>
+					<EnableStartDrag>true</EnableStartDrag>
+					<EnableDrag>true</EnableDrag>
+					<DataPath>Объект.Расшифровка</DataPath>
+					<RowFilter xsi:nil="true"/>
+					<ContextMenu name="РасшифровкаКонтекстноеМеню" id="173"/>
+					<AutoCommandBar name="РасшифровкаКоманднаяПанель" id="174"/>
+					<ExtendedTooltip name="РасшифровкаРасширеннаяПодсказка" id="175"/>
+					<SearchStringAddition name="РасшифровкаСтрокаПоиска" id="176">
+						<AdditionSource>
+							<Item>Расшифровка</Item>
+							<Type>SearchStringRepresentation</Type>
+						</AdditionSource>
+						<ContextMenu name="РасшифровкаСтрокаПоискаКонтекстноеМеню" id="177"/>
+						<ExtendedTooltip name="РасшифровкаСтрокаПоискаРасширеннаяПодсказка" id="178"/>
+					</SearchStringAddition>
+					<ViewStatusAddition name="РасшифровкаСостояниеПросмотра" id="179">
+						<AdditionSource>
+							<Item>Расшифровка</Item>
+							<Type>ViewStatusRepresentation</Type>
+						</AdditionSource>
+						<ContextMenu name="РасшифровкаСостояниеПросмотраКонтекстноеМеню" id="180"/>
+						<ExtendedTooltip name="РасшифровкаСостояниеПросмотраРасширеннаяПодсказка" id="181"/>
+					</ViewStatusAddition>
+					<SearchControlAddition name="РасшифровкаУправлениеПоиском" id="182">
+						<AdditionSource>
+							<Item>Расшифровка</Item>
+							<Type>SearchControl</Type>
+						</AdditionSource>
+						<ContextMenu name="РасшифровкаУправлениеПоискомКонтекстноеМеню" id="183"/>
+						<ExtendedTooltip name="РасшифровкаУправлениеПоискомРасширеннаяПодсказка" id="184"/>
+					</SearchControlAddition>
+					<Events>
+						<Event name="OnChange">РасшифровкаПриИзменении</Event>
+					</Events>
 					<ChildItems>
-						<UsualGroup name="ГруппаНастройки" id="271">
-							<Title>
-								<v8:item>
-									<v8:lang>ru</v8:lang>
-									<v8:content>Группа настройки</v8:content>
-								</v8:item>
-							</Title>
-							<ToolTip>
-								<v8:item>
-									<v8:lang>ru</v8:lang>
-									<v8:content>Группа настройки</v8:content>
-								</v8:item>
-							</ToolTip>
-							<Group>Vertical</Group>
-							<Representation>None</Representation>
-							<ShowTitle>false</ShowTitle>
-							<ExtendedTooltip name="ГруппаНастройкиРасширеннаяПодсказка" id="272"/>
-							<ChildItems>
-								<InputField name="БазоваяСтавка" id="262">
-									<DataPath>Объект.БазоваяСтавка</DataPath>
-									<Width>15</Width>
-									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
-									<ContextMenu name="БазоваяСтавкаКонтекстноеМеню" id="263"/>
-									<ExtendedTooltip name="БазоваяСтавкаРасширеннаяПодсказка" id="264"/>
-								</InputField>
-								<InputField name="Процент" id="265">
-									<DataPath>Объект.Процент</DataPath>
-									<Width>15</Width>
-									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
-									<ContextMenu name="ПроцентКонтекстноеМеню" id="266"/>
-									<ExtendedTooltip name="ПроцентРасширеннаяПодсказка" id="267"/>
-								</InputField>
-								<CheckBoxField name="ГруппироватьПоМестуВСтруктуре" id="268">
-									<DataPath>Объект.ГруппироватьПоМестуВСтруктуре</DataPath>
-									<TitleLocation>Right</TitleLocation>
-									<CheckBoxType>Auto</CheckBoxType>
-									<ContextMenu name="ГруппироватьПоМестуВСтруктуреКонтекстноеМеню" id="269"/>
-									<ExtendedTooltip name="ГруппироватьПоМестуВСтруктуреРасширеннаяПодсказка" id="270"/>
-								</CheckBoxField>
-								<CheckBoxField name="СобиратьФондПоМесяцам" id="276">
-									<DataPath>Объект.СобиратьФондПоМесяцам</DataPath>
-									<TitleLocation>Right</TitleLocation>
-									<CheckBoxType>Auto</CheckBoxType>
-									<ContextMenu name="СобиратьФондПоМесяцамКонтекстноеМеню" id="277"/>
-									<ExtendedTooltip name="СобиратьФондПоМесяцамРасширеннаяПодсказка" id="278"/>
-								</CheckBoxField>
-							</ChildItems>
-						</UsualGroup>
-						<Table name="Отборы" id="234">
-							<AutoInsertNewRow>true</AutoInsertNewRow>
-							<EnableStartDrag>true</EnableStartDrag>
-							<EnableDrag>true</EnableDrag>
-							<DataPath>Объект.Отборы</DataPath>
-							<RowFilter xsi:nil="true"/>
-							<ContextMenu name="ОтборыКонтекстноеМеню" id="235"/>
-							<AutoCommandBar name="ОтборыКоманднаяПанель" id="236"/>
-							<ExtendedTooltip name="ОтборыРасширеннаяПодсказка" id="237"/>
-							<SearchStringAddition name="ОтборыСтрокаПоиска" id="238">
-								<AdditionSource>
-									<Item>Отборы</Item>
-									<Type>SearchStringRepresentation</Type>
-								</AdditionSource>
-								<ContextMenu name="ОтборыСтрокаПоискаКонтекстноеМеню" id="239"/>
-								<ExtendedTooltip name="ОтборыСтрокаПоискаРасширеннаяПодсказка" id="240"/>
-							</SearchStringAddition>
-							<ViewStatusAddition name="ОтборыСостояниеПросмотра" id="241">
-								<AdditionSource>
-									<Item>Отборы</Item>
-									<Type>ViewStatusRepresentation</Type>
-								</AdditionSource>
-								<ContextMenu name="ОтборыСостояниеПросмотраКонтекстноеМеню" id="242"/>
-								<ExtendedTooltip name="ОтборыСостояниеПросмотраРасширеннаяПодсказка" id="243"/>
-							</ViewStatusAddition>
-							<SearchControlAddition name="ОтборыУправлениеПоиском" id="244">
-								<AdditionSource>
-									<Item>Отборы</Item>
-									<Type>SearchControl</Type>
-								</AdditionSource>
-								<ContextMenu name="ОтборыУправлениеПоискомКонтекстноеМеню" id="245"/>
-								<ExtendedTooltip name="ОтборыУправлениеПоискомРасширеннаяПодсказка" id="246"/>
-							</SearchControlAddition>
-							<ChildItems>
-								<LabelField name="ОтборыНомерСтроки" id="247">
-									<DataPath>Объект.Отборы.LineNumber</DataPath>
-									<EditMode>EnterOnInput</EditMode>
-									<ContextMenu name="ОтборыНомерСтрокиКонтекстноеМеню" id="248"/>
-									<ExtendedTooltip name="ОтборыНомерСтрокиРасширеннаяПодсказка" id="249"/>
-								</LabelField>
-								<InputField name="ОтборыОтбор" id="250">
-									<DataPath>Объект.Отборы.Отбор</DataPath>
-									<EditMode>EnterOnInput</EditMode>
-									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
-									<ContextMenu name="ОтборыОтборКонтекстноеМеню" id="251"/>
-									<ExtendedTooltip name="ОтборыОтборРасширеннаяПодсказка" id="252"/>
-								</InputField>
-								<InputField name="ОтборыПроцент" id="253">
-									<DataPath>Объект.Отборы.Процент</DataPath>
-									<EditMode>EnterOnInput</EditMode>
-									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
-									<ContextMenu name="ОтборыПроцентКонтекстноеМеню" id="254"/>
-									<ExtendedTooltip name="ОтборыПроцентРасширеннаяПодсказка" id="255"/>
-								</InputField>
-							</ChildItems>
-						</Table>
+						<InputField name="РасшифровкаМестоВСтруктуреПредприятия" id="259">
+							<DataPath>Объект.Расшифровка.МестоВСтруктуреПредприятия</DataPath>
+							<Visible>false</Visible>
+							<EditMode>EnterOnInput</EditMode>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="РасшифровкаМестоВСтруктуреПредприятияКонтекстноеМеню" id="260"/>
+							<ExtendedTooltip name="РасшифровкаМестоВСтруктуреПредприятияРасширеннаяПодсказка" id="261"/>
+						</InputField>
+						<InputField name="РасшифровкаПодразделениеОрганизации" id="194">
+							<DataPath>Объект.Расшифровка.Подразделение</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="РасшифровкаПодразделениеОрганизацииКонтекстноеМеню" id="195"/>
+							<ExtendedTooltip name="РасшифровкаПодразделениеОрганизацииРасширеннаяПодсказка" id="196"/>
+						</InputField>
+						<InputField name="РасшифровкаПозицияШтатногоРасписания" id="256">
+							<DataPath>Объект.Расшифровка.ПозицияШтатногоРасписания</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="РасшифровкаПозицияШтатногоРасписанияКонтекстноеМеню" id="257"/>
+							<ExtendedTooltip name="РасшифровкаПозицияШтатногоРасписанияРасширеннаяПодсказка" id="258"/>
+						</InputField>
+						<InputField name="РасшифровкаКоличествоСтавок" id="200">
+							<DataPath>Объект.Расшифровка.КоличествоСтавок</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="РасшифровкаКоличествоСтавокКонтекстноеМеню" id="201"/>
+							<ExtendedTooltip name="РасшифровкаКоличествоСтавокРасширеннаяПодсказка" id="202"/>
+							<Events>
+								<Event name="OnChange">РасшифровкаКоличествоСтавокПриИзменении</Event>
+							</Events>
+						</InputField>
+						<InputField name="РасшифровкаРасчетнаяБаза" id="203">
+							<DataPath>1/0:9a6ca083-8249-42a0-9f58-b5767e37f39d/0:d456b423-3ba3-4aba-9766-f8ef8e5f204d</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="РасшифровкаРасчетнаяБазаКонтекстноеМеню" id="204"/>
+							<ExtendedTooltip name="РасшифровкаРасчетнаяБазаРасширеннаяПодсказка" id="205"/>
+						</InputField>
+						<InputField name="РасшифровкаПроцент" id="212">
+							<DataPath>Объект.Расшифровка.Процент</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="РасшифровкаПроцентКонтекстноеМеню" id="213"/>
+							<ExtendedTooltip name="РасшифровкаПроцентРасширеннаяПодсказка" id="214"/>
+						</InputField>
+						<InputField name="РасшифровкаВсегоНаСтавку" id="206">
+							<DataPath>Объект.Расшифровка.ВсегоНаСтавку</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="РасшифровкаВсегоНаСтавкуКонтекстноеМеню" id="207"/>
+							<ExtendedTooltip name="РасшифровкаВсегоНаСтавкуРасширеннаяПодсказка" id="208"/>
+						</InputField>
+						<InputField name="РасшифровкаИтого" id="209">
+							<DataPath>Объект.Расшифровка.Сумма</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<FooterDataPath>Объект.Расшифровка.TotalСумма</FooterDataPath>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="РасшифровкаИтогоКонтекстноеМеню" id="210"/>
+							<ExtendedTooltip name="РасшифровкаИтогоРасширеннаяПодсказка" id="211"/>
+						</InputField>
 					</ChildItems>
-				</Page>
+				</Table>
 			</ChildItems>
-		</Pages>
+		</UsualGroup>
+		<UsualGroup name="ГруппаИтоги" id="279">
+			<GroupHorizontalAlign>Right</GroupHorizontalAlign>
+			<Group>AlwaysHorizontal</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<BackColor>style:ИтогиФонГруппы</BackColor>
+			<ExtendedTooltip name="ГруппаИтогиРасширеннаяПодсказка" id="280"/>
+			<ChildItems>
+				<InputField name="ИтогКоличествоСтавок" id="287">
+					<DataPath>Объект.ФормированиеФондов.TotalКоличествоСтавок</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Количество ставок</v8:content>
+						</v8:item>
+					</Title>
+					<ChoiceButton>false</ChoiceButton>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ИтогКоличествоСтавокКонтекстноеМеню" id="288"/>
+					<ExtendedTooltip name="ИтогКоличествоСтавокРасширеннаяПодсказка" id="289"/>
+				</InputField>
+				<InputField name="ИтогФондЗаПериод" id="281">
+					<DataPath>Объект.ФормированиеФондов.TotalФондЗаПериод</DataPath>
+					<ReadOnly>true</ReadOnly>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Фонд за период</v8:content>
+						</v8:item>
+					</Title>
+					<ChoiceButton>false</ChoiceButton>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<TextEdit>false</TextEdit>
+					<ContextMenu name="ИтогФондЗаПериодКонтекстноеМеню" id="282"/>
+					<ExtendedTooltip name="ИтогФондЗаПериодРасширеннаяПодсказка" id="283"/>
+				</InputField>
+				<InputField name="ИтогЕжемесячныйФонд" id="284">
+					<DataPath>Объект.ФормированиеФондов.TotalЕжемесячныйФонд</DataPath>
+					<ReadOnly>true</ReadOnly>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Фонд</v8:content>
+						</v8:item>
+					</Title>
+					<ChoiceButton>false</ChoiceButton>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<TextEdit>false</TextEdit>
+					<ContextMenu name="ИтогЕжемесячныйФондКонтекстноеМеню" id="285"/>
+					<ExtendedTooltip name="ИтогЕжемесячныйФондРасширеннаяПодсказка" id="286"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
 		<UsualGroup name="ГруппаПодвал" id="108">
 			<Title>
 				<v8:item>
@@ -748,6 +589,60 @@
 				</AdditionalColumns>
 			</Columns>
 		</Attribute>
+		<Attribute name="ГруппироватьПоМестуВСтруктуре" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группировать по месту в структуре</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="СобиратьФондПоМесяцам" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Собирать фонд по месяцам</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="БазоваяСтавка" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Базовая ставка</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>15</v8:Digits>
+					<v8:FractionDigits>2</v8:FractionDigits>
+					<v8:AllowedSign>Nonnegative</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="Процент" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Процент</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>15</v8:Digits>
+					<v8:FractionDigits>2</v8:FractionDigits>
+					<v8:AllowedSign>Nonnegative</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
 		<ConditionalAppearance>
 			<dcsset:item>
 				<dcsset:selection>
@@ -757,7 +652,7 @@
 				</dcsset:selection>
 				<dcsset:filter>
 					<dcsset:item xsi:type="dcsset:FilterItemComparison">
-						<dcsset:left xsi:type="dcscor:Field">Объект.ГруппироватьПоМестуВСтруктуре</dcsset:left>
+						<dcsset:left xsi:type="dcscor:Field">ГруппироватьПоМестуВСтруктуре</dcsset:left>
 						<dcsset:comparisonType>Equal</dcsset:comparisonType>
 						<dcsset:right xsi:type="xs:boolean">false</dcsset:right>
 					</dcsset:item>
@@ -777,7 +672,7 @@
 				</dcsset:selection>
 				<dcsset:filter>
 					<dcsset:item xsi:type="dcsset:FilterItemComparison">
-						<dcsset:left xsi:type="dcscor:Field">Объект.ГруппироватьПоМестуВСтруктуре</dcsset:left>
+						<dcsset:left xsi:type="dcscor:Field">ГруппироватьПоМестуВСтруктуре</dcsset:left>
 						<dcsset:comparisonType>Equal</dcsset:comparisonType>
 						<dcsset:right xsi:type="xs:boolean">true</dcsset:right>
 					</dcsset:item>
