@@ -17,11 +17,10 @@
 			<Picture/>
 			<Content>
 				<xr:Item xsi:type="xr:MDObjectRef">Document.ургюу_ФормированиеПремиальныхФондов</xr:Item>
-				<xr:Item xsi:type="xr:MDObjectRef">0ed9703e-3d78-4adf-bd24-fe9d652d194d</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Catalog.ургюу_ВидыПремиальныхФондов</xr:Item>
-				<xr:Item xsi:type="xr:MDObjectRef">0ed53550-8fac-4703-8813-cbd67b53165d</xr:Item>
-				<xr:Item xsi:type="xr:MDObjectRef">613356ee-62ca-4ce0-8890-3600a722f187</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Catalog.ургюу_ОтборыПремиальныйФондов</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Role.ургюу_ЧтениеПросмотрФормированиеПремиальныхФондов</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Role.ургюу_ДобавлениеИзменениеФормированиеПремиальныхФондов1</xr:Item>
 			</Content>
 		</Properties>
 		<ChildObjects/>
