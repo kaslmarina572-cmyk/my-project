@@ -162,6 +162,7 @@
 			<Catalog>СтруктураПредприятия</Catalog>
 			<Catalog>ургюу_ОтборыПремиальныйФондов</Catalog>
 			<Catalog>ургюу_ПоказателиВПО1</Catalog>
+			<Catalog>ургюу_ГруппыПремиальныхФондов</Catalog>
 			<Document>ГрафикОтпусков</Document>
 			<Document>ДоговорЗаймаСотруднику</Document>
 			<Document>ДоговорРаботыУслуги</Document>

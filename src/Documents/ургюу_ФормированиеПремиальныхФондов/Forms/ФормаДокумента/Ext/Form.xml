@@ -245,7 +245,6 @@
 			<ChildItems>
 				<Table name="ФормированиеФондов" id="132">
 					<ChangeRowSet>false</ChangeRowSet>
-					<ChangeRowOrder>false</ChangeRowOrder>
 					<AutoInsertNewRow>true</AutoInsertNewRow>
 					<EnableStartDrag>true</EnableStartDrag>
 					<EnableDrag>true</EnableDrag>
@@ -294,13 +293,13 @@
 							<ContextMenu name="ФормированиеФондовНомерСтрокиКонтекстноеМеню" id="146"/>
 							<ExtendedTooltip name="ФормированиеФондовНомерСтрокиРасширеннаяПодсказка" id="147"/>
 						</LabelField>
-						<InputField name="ФормированиеФондовМестоВСтруктуреПредприятия" id="273">
-							<DataPath>Объект.ФормированиеФондов.МестоВСтруктуреПредприятия</DataPath>
+						<InputField name="ФормированиеФондовГруппа" id="273">
+							<DataPath>Объект.ФормированиеФондов.Группа</DataPath>
 							<ReadOnly>true</ReadOnly>
 							<EditMode>EnterOnInput</EditMode>
 							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
-							<ContextMenu name="ФормированиеФондовМестоВСтруктуреПредприятияКонтекстноеМеню" id="274"/>
-							<ExtendedTooltip name="ФормированиеФондовМестоВСтруктуреПредприятияРасширеннаяПодсказка" id="275"/>
+							<ContextMenu name="ФормированиеФондовГруппаКонтекстноеМеню" id="274"/>
+							<ExtendedTooltip name="ФормированиеФондовГруппаРасширеннаяПодсказка" id="275"/>
 						</InputField>
 						<InputField name="ФормированиеФондовПодразделениеОрганизации" id="151">
 							<DataPath>Объект.ФормированиеФондов.Подразделение</DataPath>
@@ -389,13 +388,13 @@
 						<Event name="OnChange">РасшифровкаПриИзменении</Event>
 					</Events>
 					<ChildItems>
-						<InputField name="РасшифровкаМестоВСтруктуреПредприятия" id="259">
-							<DataPath>Объект.Расшифровка.МестоВСтруктуреПредприятия</DataPath>
+						<InputField name="РасшифровкаГруппа" id="259">
+							<DataPath>Объект.Расшифровка.Группа</DataPath>
 							<Visible>false</Visible>
 							<EditMode>EnterOnInput</EditMode>
 							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
-							<ContextMenu name="РасшифровкаМестоВСтруктуреПредприятияКонтекстноеМеню" id="260"/>
-							<ExtendedTooltip name="РасшифровкаМестоВСтруктуреПредприятияРасширеннаяПодсказка" id="261"/>
+							<ContextMenu name="РасшифровкаГруппаКонтекстноеМеню" id="260"/>
+							<ExtendedTooltip name="РасшифровкаГруппаРасширеннаяПодсказка" id="261"/>
 						</InputField>
 						<InputField name="РасшифровкаПодразделениеОрганизации" id="194">
 							<DataPath>Объект.Расшифровка.Подразделение</DataPath>
@@ -403,6 +402,13 @@
 							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
 							<ContextMenu name="РасшифровкаПодразделениеОрганизацииКонтекстноеМеню" id="195"/>
 							<ExtendedTooltip name="РасшифровкаПодразделениеОрганизацииРасширеннаяПодсказка" id="196"/>
+						</InputField>
+						<InputField name="РасшифровкаДолжность" id="290">
+							<DataPath>Объект.Расшифровка.Должность</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="РасшифровкаДолжностьКонтекстноеМеню" id="291"/>
+							<ExtendedTooltip name="РасшифровкаДолжностьРасширеннаяПодсказка" id="292"/>
 						</InputField>
 						<InputField name="РасшифровкаПозицияШтатногоРасписания" id="256">
 							<DataPath>Объект.Расшифровка.ПозицияШтатногоРасписания</DataPath>
@@ -590,11 +596,11 @@
 				</AdditionalColumns>
 			</Columns>
 		</Attribute>
-		<Attribute name="ГруппироватьПоМестуВСтруктуре" id="2">
+		<Attribute name="Группировать" id="2">
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
-					<v8:content>Группировать по месту в структуре</v8:content>
+					<v8:content>Группировать</v8:content>
 				</v8:item>
 			</Title>
 			<Type>
@@ -648,12 +654,12 @@
 			<dcsset:item>
 				<dcsset:selection>
 					<dcsset:item>
-						<dcsset:field>ФормированиеФондовМестоВСтруктуреПредприятия</dcsset:field>
+						<dcsset:field>ФормированиеФондовГруппа</dcsset:field>
 					</dcsset:item>
 				</dcsset:selection>
 				<dcsset:filter>
 					<dcsset:item xsi:type="dcsset:FilterItemComparison">
-						<dcsset:left xsi:type="dcscor:Field">ГруппироватьПоМестуВСтруктуре</dcsset:left>
+						<dcsset:left xsi:type="dcscor:Field">Группировать</dcsset:left>
 						<dcsset:comparisonType>Equal</dcsset:comparisonType>
 						<dcsset:right xsi:type="xs:boolean">false</dcsset:right>
 					</dcsset:item>
@@ -673,7 +679,7 @@
 				</dcsset:selection>
 				<dcsset:filter>
 					<dcsset:item xsi:type="dcsset:FilterItemComparison">
-						<dcsset:left xsi:type="dcscor:Field">ГруппироватьПоМестуВСтруктуре</dcsset:left>
+						<dcsset:left xsi:type="dcscor:Field">Группировать</dcsset:left>
 						<dcsset:comparisonType>Equal</dcsset:comparisonType>
 						<dcsset:right xsi:type="xs:boolean">true</dcsset:right>
 					</dcsset:item>

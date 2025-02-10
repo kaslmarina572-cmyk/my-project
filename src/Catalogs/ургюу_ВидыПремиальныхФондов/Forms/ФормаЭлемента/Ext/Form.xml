@@ -50,11 +50,11 @@
 			<ContextMenu name="ПроцентКонтекстноеМеню" id="44"/>
 			<ExtendedTooltip name="ПроцентРасширеннаяПодсказка" id="45"/>
 		</InputField>
-		<CheckBoxField name="ГруппироватьПоМестуВСтруктуре" id="34">
-			<DataPath>Объект.ГруппироватьПоМестуВСтруктуре</DataPath>
+		<CheckBoxField name="Группировать" id="34">
+			<DataPath>Объект.Группировать</DataPath>
 			<CheckBoxType>Auto</CheckBoxType>
-			<ContextMenu name="ГруппироватьПоМестуВСтруктуреКонтекстноеМеню" id="35"/>
-			<ExtendedTooltip name="ГруппироватьПоМестуВСтруктуреРасширеннаяПодсказка" id="36"/>
+			<ContextMenu name="ГруппироватьКонтекстноеМеню" id="35"/>
+			<ExtendedTooltip name="ГруппироватьРасширеннаяПодсказка" id="36"/>
 		</CheckBoxField>
 		<CheckBoxField name="СобиратьФондПоМесяцам" id="37">
 			<DataPath>Объект.СобиратьФондПоМесяцам</DataPath>
@@ -102,6 +102,13 @@
 					<ContextMenu name="ОтборыНомерСтрокиКонтекстноеМеню" id="26"/>
 					<ExtendedTooltip name="ОтборыНомерСтрокиРасширеннаяПодсказка" id="27"/>
 				</LabelField>
+				<InputField name="ОтборыГруппа" id="46">
+					<DataPath>Объект.Отборы.Группа</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ОтборыГруппаКонтекстноеМеню" id="47"/>
+					<ExtendedTooltip name="ОтборыГруппаРасширеннаяПодсказка" id="48"/>
+				</InputField>
 				<InputField name="ОтборыОтбор" id="28">
 					<DataPath>Объект.Отборы.Отбор</DataPath>
 					<EditMode>EnterOnInput</EditMode>

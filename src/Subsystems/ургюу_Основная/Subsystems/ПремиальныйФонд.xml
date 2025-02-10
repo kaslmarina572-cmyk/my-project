@@ -21,6 +21,7 @@
 				<xr:Item xsi:type="xr:MDObjectRef">Catalog.ургюу_ОтборыПремиальныйФондов</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Role.ургюу_ЧтениеПросмотрФормированиеПремиальныхФондов</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Role.ургюу_ДобавлениеИзменениеФормированиеПремиальныхФондов1</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Catalog.ургюу_ГруппыПремиальныхФондов</xr:Item>
 			</Content>
 		</Properties>
 		<ChildObjects/>
