@@ -15,10 +15,11 @@
 			<UseOneCommand>false</UseOneCommand>
 			<Explanation/>
 			<Picture/>
-			<Content>
-				<xr:Item xsi:type="xr:MDObjectRef">3444709a-9f79-4553-bb9c-c078d63b6a31</xr:Item>
-			</Content>
+			<Content/>
 		</Properties>
-		<ChildObjects/>
+		<ChildObjects>
+			<Subsystem>ПремиальныйФонд</Subsystem>
+			<Subsystem>ВПО1</Subsystem>
+		</ChildObjects>
 	</Subsystem>
 </MetaDataObject>
