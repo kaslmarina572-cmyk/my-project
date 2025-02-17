@@ -313,7 +313,6 @@
 							<ExtendedTooltip name="ФормированиеФондовПодразделениеОрганизацииРасширеннаяПодсказка" id="153"/>
 						</InputField>
 						<InputField name="ФормированиеФондовПроцент" id="154">
-							<DataPath>1/0:5cd90640-dafc-474a-8ebb-4b76b7339f7e/0:fc43acef-53f3-4a30-8f9b-0bf4a113e5ae</DataPath>
 							<ReadOnly>true</ReadOnly>
 							<EditMode>EnterOnInput</EditMode>
 							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
@@ -321,7 +320,6 @@
 							<ExtendedTooltip name="ФормированиеФондовПроцентРасширеннаяПодсказка" id="156"/>
 						</InputField>
 						<InputField name="ФормированиеФондовБаза" id="157">
-							<DataPath>1/0:5cd90640-dafc-474a-8ebb-4b76b7339f7e/0:6f81c6f0-7ece-4abb-8cf0-d953de1a7701</DataPath>
 							<ReadOnly>true</ReadOnly>
 							<EditMode>EnterOnInput</EditMode>
 							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
@@ -431,7 +429,6 @@
 							</Events>
 						</InputField>
 						<InputField name="РасшифровкаРасчетнаяБаза" id="203">
-							<DataPath>1/0:9a6ca083-8249-42a0-9f58-b5767e37f39d/0:d456b423-3ba3-4aba-9766-f8ef8e5f204d</DataPath>
 							<EditMode>EnterOnInput</EditMode>
 							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
 							<ContextMenu name="РасшифровкаРасчетнаяБазаКонтекстноеМеню" id="204"/>
