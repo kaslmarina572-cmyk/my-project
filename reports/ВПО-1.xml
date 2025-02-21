@@ -1,0 +1,761 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Settings xmlns="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<userFields>
+		<item xsi:type="UserFieldCase">
+			<dataPath>ПользовательскиеПоля.Поле2</dataPath>
+			<title>Высшее образование</title>
+			<cases>
+				<item>
+					<filter>
+						<item xsi:type="FilterItemComparison">
+							<left xsi:type="dcscor:Field">ЛичныеДанные.Образования.Образование1ВидОбразования</left>
+							<comparisonType>InList</comparisonType>
+							<right xsi:type="dcscor:DesignTimeValue">Справочник.ВидыОбразованияФизическихЛиц.ВысшееОбразованиеБакалавриат</right>
+							<right xsi:type="dcscor:DesignTimeValue">Справочник.ВидыОбразованияФизическихЛиц.ВысшееОбразованиеПодготовкаКадровВысшейКвалификации</right>
+							<right xsi:type="dcscor:DesignTimeValue">Справочник.ВидыОбразованияФизическихЛиц.ВысшееОбразованиеСпециалитетМагистратура</right>
+							<right xsi:type="dcscor:DesignTimeValue">Справочник.ВидыОбразованияФизическихЛиц.ВысшееОбразование</right>
+						</item>
+					</filter>
+					<value xsi:type="xs:decimal">1</value>
+					<presentationValue>Высшее</presentationValue>
+				</item>
+			</cases>
+		</item>
+		<item xsi:type="UserFieldCase">
+			<dataPath>ПользовательскиеПоля.Поле1</dataPath>
+			<title>Ученая степень</title>
+			<cases>
+				<item>
+					<filter>
+						<item xsi:type="FilterItemComparison">
+							<left xsi:type="dcscor:Field">ЛичныеДанные.Образования.Образование1ВидОбразования</left>
+							<comparisonType>InList</comparisonType>
+							<right xsi:type="dcscor:DesignTimeValue">Справочник.ВидыОбразованияФизическихЛиц.ВысшееОбразованиеБакалавриат</right>
+							<right xsi:type="dcscor:DesignTimeValue">Справочник.ВидыОбразованияФизическихЛиц.ВысшееОбразованиеПодготовкаКадровВысшейКвалификации</right>
+							<right xsi:type="dcscor:DesignTimeValue">Справочник.ВидыОбразованияФизическихЛиц.ВысшееОбразованиеСпециалитетМагистратура</right>
+							<right xsi:type="dcscor:DesignTimeValue">Справочник.ВидыОбразованияФизическихЛиц.ВысшееОбразование</right>
+						</item>
+						<item xsi:type="FilterItemComparison">
+							<left xsi:type="dcscor:Field">ЛичныеДанные.УченаяСтепень.УченаяСтепень</left>
+							<comparisonType>InHierarchy</comparisonType>
+							<right xmlns:d8p1="http://v8.1c.ru/8.1/data/enterprise/current-config" xsi:type="d8p1:CatalogRef.УченыеСтепени">ec6dcc80-6e7c-11ee-8e60-005056a6ba71</right>
+						</item>
+					</filter>
+					<value xsi:type="xs:decimal">1</value>
+					<presentationValue>Доктор наук</presentationValue>
+				</item>
+				<item>
+					<filter>
+						<item xsi:type="FilterItemComparison">
+							<left xsi:type="dcscor:Field">ЛичныеДанные.Образования.Образование1ВидОбразования</left>
+							<comparisonType>InList</comparisonType>
+							<right xsi:type="dcscor:DesignTimeValue">Справочник.ВидыОбразованияФизическихЛиц.ВысшееОбразованиеБакалавриат</right>
+							<right xsi:type="dcscor:DesignTimeValue">Справочник.ВидыОбразованияФизическихЛиц.ВысшееОбразованиеПодготовкаКадровВысшейКвалификации</right>
+							<right xsi:type="dcscor:DesignTimeValue">Справочник.ВидыОбразованияФизическихЛиц.ВысшееОбразованиеСпециалитетМагистратура</right>
+							<right xsi:type="dcscor:DesignTimeValue">Справочник.ВидыОбразованияФизическихЛиц.ВысшееОбразование</right>
+						</item>
+						<item xsi:type="FilterItemComparison">
+							<left xsi:type="dcscor:Field">ЛичныеДанные.УченаяСтепень.УченаяСтепень</left>
+							<comparisonType>InHierarchy</comparisonType>
+							<right xmlns:d8p1="http://v8.1c.ru/8.1/data/enterprise/current-config" xsi:type="d8p1:CatalogRef.УченыеСтепени">ec6f70da-6e7c-11ee-8e60-005056a6ba71</right>
+						</item>
+					</filter>
+					<value xsi:type="xs:decimal">2</value>
+					<presentationValue>Кандидат наук</presentationValue>
+				</item>
+			</cases>
+		</item>
+		<item xsi:type="UserFieldCase">
+			<dataPath>ПользовательскиеПоля.Поле3</dataPath>
+			<title>Ученое звание</title>
+			<cases>
+				<item>
+					<filter>
+						<item xsi:type="FilterItemComparison">
+							<left xsi:type="dcscor:Field">ЛичныеДанные.Образования.Образование1ВидОбразования</left>
+							<comparisonType>InList</comparisonType>
+							<right xsi:type="dcscor:DesignTimeValue">Справочник.ВидыОбразованияФизическихЛиц.ВысшееОбразованиеБакалавриат</right>
+							<right xsi:type="dcscor:DesignTimeValue">Справочник.ВидыОбразованияФизическихЛиц.ВысшееОбразованиеПодготовкаКадровВысшейКвалификации</right>
+							<right xsi:type="dcscor:DesignTimeValue">Справочник.ВидыОбразованияФизическихЛиц.ВысшееОбразованиеСпециалитетМагистратура</right>
+							<right xsi:type="dcscor:DesignTimeValue">Справочник.ВидыОбразованияФизическихЛиц.ВысшееОбразование</right>
+						</item>
+						<item xsi:type="FilterItemComparison">
+							<left xsi:type="dcscor:Field">ЛичныеДанные.УченоеЗвание.УченоеЗвание</left>
+							<comparisonType>InHierarchy</comparisonType>
+							<right xmlns:d8p1="http://v8.1c.ru/8.1/data/enterprise/current-config" xsi:type="d8p1:CatalogRef.УченыеЗвания">ec3609ee-6e7c-11ee-8e60-005056a6ba71</right>
+						</item>
+					</filter>
+					<value xsi:type="xs:decimal">1</value>
+					<presentationValue>Профессор</presentationValue>
+				</item>
+				<item>
+					<filter>
+						<item xsi:type="FilterItemComparison">
+							<left xsi:type="dcscor:Field">ЛичныеДанные.Образования.Образование1ВидОбразования</left>
+							<comparisonType>InList</comparisonType>
+							<right xsi:type="dcscor:DesignTimeValue">Справочник.ВидыОбразованияФизическихЛиц.ВысшееОбразованиеБакалавриат</right>
+							<right xsi:type="dcscor:DesignTimeValue">Справочник.ВидыОбразованияФизическихЛиц.ВысшееОбразованиеПодготовкаКадровВысшейКвалификации</right>
+							<right xsi:type="dcscor:DesignTimeValue">Справочник.ВидыОбразованияФизическихЛиц.ВысшееОбразованиеСпециалитетМагистратура</right>
+							<right xsi:type="dcscor:DesignTimeValue">Справочник.ВидыОбразованияФизическихЛиц.ВысшееОбразование</right>
+						</item>
+						<item xsi:type="FilterItemComparison">
+							<left xsi:type="dcscor:Field">ЛичныеДанные.УченоеЗвание.УченоеЗвание</left>
+							<comparisonType>InHierarchy</comparisonType>
+							<right xmlns:d8p1="http://v8.1c.ru/8.1/data/enterprise/current-config" xsi:type="d8p1:CatalogRef.УченыеЗвания">ec37a8e4-6e7c-11ee-8e60-005056a6ba71</right>
+						</item>
+					</filter>
+					<value xsi:type="xs:decimal">2</value>
+					<presentationValue>Доцент</presentationValue>
+				</item>
+			</cases>
+		</item>
+		<item xsi:type="UserFieldCase">
+			<dataPath>ПользовательскиеПоля.Поле4</dataPath>
+			<title>СПО</title>
+			<cases>
+				<item>
+					<filter>
+						<item xsi:type="FilterItemComparison">
+							<left xsi:type="dcscor:Field">ЛичныеДанные.Образования.Образование1ВидОбразования</left>
+							<comparisonType>InList</comparisonType>
+							<right xsi:type="dcscor:DesignTimeValue">Справочник.ВидыОбразованияФизическихЛиц.СреднееПрофессиональноеОбразование</right>
+						</item>
+					</filter>
+					<value xsi:type="xs:decimal">1</value>
+					<presentationValue>Специалисты среднего звена</presentationValue>
+				</item>
+				<item>
+					<filter>
+						<item xsi:type="FilterItemComparison">
+							<left xsi:type="dcscor:Field">ЛичныеДанные.Образования.Образование1ВидОбразования</left>
+							<comparisonType>Equal</comparisonType>
+							<right xsi:type="dcscor:DesignTimeValue">Справочник.ВидыОбразованияФизическихЛиц.НачальноеПрофессиональноеОбразование</right>
+						</item>
+					</filter>
+					<value xsi:type="xs:decimal">2</value>
+					<presentationValue>Программы подготовки</presentationValue>
+				</item>
+			</cases>
+		</item>
+		<item xsi:type="UserFieldCase">
+			<dataPath>ПользовательскиеПоля.Поле5</dataPath>
+			<title>Женщины</title>
+			<cases>
+				<item>
+					<filter>
+						<item xsi:type="FilterItemComparison">
+							<left xsi:type="dcscor:Field">ЛичныеДанные.Пол</left>
+							<comparisonType>Equal</comparisonType>
+							<right xsi:type="dcscor:DesignTimeValue">Перечисление.ПолФизическогоЛица.Женский</right>
+						</item>
+					</filter>
+					<value xsi:type="xs:decimal">1</value>
+					<presentationValue>Женский</presentationValue>
+				</item>
+			</cases>
+		</item>
+		<item xsi:type="UserFieldExpression">
+			<dataPath>ПользовательскиеПоля.Поле6</dataPath>
+			<title>Родитель</title>
+			<detailExpression>Выбор
+	Когда Уровень() = 0
+		Тогда Неопределено
+	Иначе ВычислитьВыражение("Показатель", , "Иерархия")
+Конец</detailExpression>
+			<detailExpressionPresentation>Выбор
+	Когда Уровень() = 0
+		Тогда Неопределено
+	Иначе ВычислитьВыражение("Показатель", , "Иерархия")
+Конец</detailExpressionPresentation>
+			<totalExpression>Выбор
+	Когда Уровень() = 0
+		Тогда Неопределено
+	Иначе ВычислитьВыражение("Показатель", , "Иерархия")
+Конец</totalExpression>
+			<totalExpressionPresentation>Выбор
+	Когда Уровень() = 0
+		Тогда Неопределено
+	Иначе ВычислитьВыражение("Показатель", , "Иерархия")
+Конец</totalExpressionPresentation>
+		</item>
+	</userFields>
+	<selection>
+		<item xsi:type="SelectedItemField">
+			<field>Показатель</field>
+		</item>
+		<item xsi:type="SelectedItemField">
+			<field>СистемныеПоля.НомерПоПорядку</field>
+		</item>
+	</selection>
+	<dataParameters>
+		<dcscor:item xsi:type="SettingsParameterValue">
+			<dcscor:parameter>Период</dcscor:parameter>
+			<dcscor:value xsi:type="v8:StandardBeginningDate">
+				<v8:variant xsi:type="v8:StandardBeginningDateVariant">Custom</v8:variant>
+				<v8:date>2024-09-30T00:00:00</v8:date>
+			</dcscor:value>
+			<userSettingID>23af60e6-49ca-4986-b1da-9c9544f3d91d</userSettingID>
+		</dcscor:item>
+		<dcscor:item xsi:type="SettingsParameterValue">
+			<dcscor:parameter>ВидыЗанятостиОтбор</dcscor:parameter>
+			<dcscor:value xsi:type="dcscor:DesignTimeValue">Перечисление.ВидыЗанятости.ОсновноеМестоРаботы</dcscor:value>
+			<userSettingID>08cdc898-6948-41e9-b259-669c6d3d9a8c</userSettingID>
+		</dcscor:item>
+	</dataParameters>
+	<order>
+		<item xsi:type="OrderItemField">
+			<field>Показатель.РеквизитДопУпорядочиванияИерархического</field>
+			<orderType>Asc</orderType>
+		</item>
+	</order>
+	<conditionalAppearance>
+		<item>
+			<use>false</use>
+			<selection>
+				<item>
+					<field>СтатистическиеДанные.КоличествоФизическихЛиц</field>
+				</item>
+			</selection>
+			<filter/>
+			<appearance>
+				<dcscor:item xsi:type="SettingsParameterValue">
+					<dcscor:parameter>МинимальнаяШирина</dcscor:parameter>
+					<dcscor:value xsi:type="xs:decimal">10</dcscor:value>
+				</dcscor:item>
+				<dcscor:item xsi:type="SettingsParameterValue">
+					<dcscor:parameter>МаксимальнаяШирина</dcscor:parameter>
+					<dcscor:value xsi:type="xs:decimal">10</dcscor:value>
+				</dcscor:item>
+			</appearance>
+		</item>
+	</conditionalAppearance>
+	<outputParameters>
+		<dcscor:item xsi:type="SettingsParameterValue">
+			<dcscor:parameter>ВыводитьЗаголовок</dcscor:parameter>
+			<dcscor:value xsi:type="DataCompositionTextOutputType">Auto</dcscor:value>
+			<viewMode>Inaccessible</viewMode>
+		</dcscor:item>
+		<dcscor:item xsi:type="SettingsParameterValue">
+			<dcscor:parameter>Заголовок</dcscor:parameter>
+			<dcscor:value xsi:type="xs:string">Распределение численности персонала по уровню образования и полу</dcscor:value>
+			<viewMode>Normal</viewMode>
+		</dcscor:item>
+		<dcscor:item xsi:type="SettingsParameterValue">
+			<dcscor:parameter>ВыводитьПараметрыДанных</dcscor:parameter>
+			<dcscor:value xsi:type="DataCompositionTextOutputType">DontOutput</dcscor:value>
+			<viewMode>Normal</viewMode>
+		</dcscor:item>
+		<dcscor:item xsi:type="SettingsParameterValue">
+			<dcscor:parameter>ВыводитьОтбор</dcscor:parameter>
+			<dcscor:value xsi:type="DataCompositionTextOutputType">DontOutput</dcscor:value>
+			<viewMode>Inaccessible</viewMode>
+		</dcscor:item>
+	</outputParameters>
+	<item xsi:type="StructureItemTable">
+		<column>
+			<order>
+				<item xsi:type="OrderItemAuto"/>
+			</order>
+			<selection>
+				<item xsi:type="SelectedItemField">
+					<field>СтатистическиеДанные.КоличествоФизическихЛиц</field>
+				</item>
+			</selection>
+			<outputParameters>
+				<dcscor:item xsi:type="SettingsParameterValue">
+					<dcscor:parameter>РасположениеОбщихИтогов</dcscor:parameter>
+					<dcscor:value xsi:type="dcscor:DataCompositionTotalPlacement">None</dcscor:value>
+				</dcscor:item>
+			</outputParameters>
+		</column>
+		<column>
+			<groupItems>
+				<item xsi:type="GroupItemField">
+					<field>ПользовательскиеПоля.Поле2</field>
+					<groupType>Items</groupType>
+					<periodAdditionType>None</periodAdditionType>
+					<periodAdditionBegin xsi:type="xs:dateTime">0001-01-01T00:00:00</periodAdditionBegin>
+					<periodAdditionEnd xsi:type="xs:dateTime">0001-01-01T00:00:00</periodAdditionEnd>
+				</item>
+			</groupItems>
+			<filter>
+				<item xsi:type="FilterItemComparison">
+					<left xsi:type="dcscor:Field">ПользовательскиеПоля.Поле2</left>
+					<comparisonType>Filled</comparisonType>
+					<right xsi:type="xs:decimal">0</right>
+					<viewMode>Normal</viewMode>
+					<userSettingID>a8926112-4b89-40b1-9bc9-0d99c7d4a443</userSettingID>
+				</item>
+			</filter>
+			<order>
+				<item xsi:type="OrderItemAuto"/>
+			</order>
+			<selection>
+				<item xsi:type="SelectedItemField">
+					<field>ПользовательскиеПоля.Поле2</field>
+				</item>
+				<item xsi:type="SelectedItemField">
+					<field>СтатистическиеДанные.КоличествоФизическихЛиц</field>
+				</item>
+			</selection>
+			<outputParameters>
+				<dcscor:item xsi:type="SettingsParameterValue">
+					<dcscor:parameter>РасположениеОбщихИтогов</dcscor:parameter>
+					<dcscor:value xsi:type="dcscor:DataCompositionTotalPlacement">None</dcscor:value>
+				</dcscor:item>
+			</outputParameters>
+		</column>
+		<column>
+			<name>Всего</name>
+			<groupItems>
+				<item xsi:type="GroupItemField">
+					<field>ПользовательскиеПоля.Поле1</field>
+					<groupType>Items</groupType>
+					<periodAdditionType>None</periodAdditionType>
+					<periodAdditionBegin xsi:type="xs:dateTime">0001-01-01T00:00:00</periodAdditionBegin>
+					<periodAdditionEnd xsi:type="xs:dateTime">0001-01-01T00:00:00</periodAdditionEnd>
+				</item>
+			</groupItems>
+			<filter>
+				<item xsi:type="FilterItemComparison">
+					<left xsi:type="dcscor:Field">ПользовательскиеПоля.Поле1</left>
+					<comparisonType>Filled</comparisonType>
+					<right xsi:type="xs:decimal">0</right>
+					<viewMode>Normal</viewMode>
+					<userSettingID>47d73325-8c21-4cc0-889e-879d1153b847</userSettingID>
+				</item>
+			</filter>
+			<order>
+				<item xsi:type="OrderItemAuto"/>
+			</order>
+			<selection>
+				<item xsi:type="SelectedItemField">
+					<field>ПользовательскиеПоля.Поле1</field>
+				</item>
+				<item xsi:type="SelectedItemField">
+					<field>СтатистическиеДанные.КоличествоФизическихЛиц</field>
+				</item>
+			</selection>
+			<outputParameters>
+				<dcscor:item xsi:type="SettingsParameterValue">
+					<dcscor:parameter>РасположениеОбщихИтогов</dcscor:parameter>
+					<dcscor:value xsi:type="dcscor:DataCompositionTotalPlacement">None</dcscor:value>
+				</dcscor:item>
+			</outputParameters>
+		</column>
+		<column>
+			<groupItems>
+				<item xsi:type="GroupItemField">
+					<field>ПользовательскиеПоля.Поле3</field>
+					<groupType>Items</groupType>
+					<periodAdditionType>None</periodAdditionType>
+					<periodAdditionBegin xsi:type="xs:dateTime">0001-01-01T00:00:00</periodAdditionBegin>
+					<periodAdditionEnd xsi:type="xs:dateTime">0001-01-01T00:00:00</periodAdditionEnd>
+				</item>
+			</groupItems>
+			<filter>
+				<item xsi:type="FilterItemComparison">
+					<left xsi:type="dcscor:Field">ПользовательскиеПоля.Поле3</left>
+					<comparisonType>Filled</comparisonType>
+					<right xsi:type="xs:decimal">0</right>
+					<viewMode>Normal</viewMode>
+					<userSettingID>7e8ffc82-4ba0-45a5-bc20-a6f4cc883232</userSettingID>
+				</item>
+			</filter>
+			<order>
+				<item xsi:type="OrderItemAuto"/>
+			</order>
+			<selection>
+				<item xsi:type="SelectedItemField">
+					<field>ПользовательскиеПоля.Поле3</field>
+				</item>
+				<item xsi:type="SelectedItemField">
+					<field>СтатистическиеДанные.КоличествоФизическихЛиц</field>
+				</item>
+			</selection>
+			<outputParameters>
+				<dcscor:item xsi:type="SettingsParameterValue">
+					<dcscor:parameter>РасположениеОбщихИтогов</dcscor:parameter>
+					<dcscor:value xsi:type="dcscor:DataCompositionTotalPlacement">None</dcscor:value>
+				</dcscor:item>
+			</outputParameters>
+		</column>
+		<column>
+			<groupItems>
+				<item xsi:type="GroupItemField">
+					<field>ПользовательскиеПоля.Поле4</field>
+					<groupType>Items</groupType>
+					<periodAdditionType>None</periodAdditionType>
+					<periodAdditionBegin xsi:type="xs:dateTime">0001-01-01T00:00:00</periodAdditionBegin>
+					<periodAdditionEnd xsi:type="xs:dateTime">0001-01-01T00:00:00</periodAdditionEnd>
+				</item>
+			</groupItems>
+			<filter>
+				<item xsi:type="FilterItemComparison">
+					<left xsi:type="dcscor:Field">ПользовательскиеПоля.Поле4</left>
+					<comparisonType>Filled</comparisonType>
+					<viewMode>Normal</viewMode>
+					<userSettingID>3c05b0db-b8a7-48bc-bb94-5f5382341cd9</userSettingID>
+				</item>
+			</filter>
+			<order>
+				<item xsi:type="OrderItemAuto"/>
+			</order>
+			<selection>
+				<item xsi:type="SelectedItemField">
+					<field>ПользовательскиеПоля.Поле4</field>
+				</item>
+				<item xsi:type="SelectedItemField">
+					<field>СтатистическиеДанные.КоличествоФизическихЛиц</field>
+				</item>
+			</selection>
+			<outputParameters>
+				<dcscor:item xsi:type="SettingsParameterValue">
+					<dcscor:parameter>РасположениеОбщихИтогов</dcscor:parameter>
+					<dcscor:value xsi:type="dcscor:DataCompositionTotalPlacement">None</dcscor:value>
+				</dcscor:item>
+			</outputParameters>
+		</column>
+		<column>
+			<groupItems>
+				<item xsi:type="GroupItemField">
+					<field>ПользовательскиеПоля.Поле5</field>
+					<groupType>Items</groupType>
+					<periodAdditionType>None</periodAdditionType>
+					<periodAdditionBegin xsi:type="xs:dateTime">0001-01-01T00:00:00</periodAdditionBegin>
+					<periodAdditionEnd xsi:type="xs:dateTime">0001-01-01T00:00:00</periodAdditionEnd>
+				</item>
+			</groupItems>
+			<filter>
+				<item xsi:type="FilterItemComparison">
+					<left xsi:type="dcscor:Field">ПользовательскиеПоля.Поле5</left>
+					<comparisonType>Filled</comparisonType>
+					<viewMode>Normal</viewMode>
+					<userSettingID>1e2bcfca-efc5-4727-a416-2bf6d65fd826</userSettingID>
+				</item>
+			</filter>
+			<order>
+				<item xsi:type="OrderItemAuto"/>
+			</order>
+			<selection>
+				<item xsi:type="SelectedItemField">
+					<field>ПользовательскиеПоля.Поле5</field>
+				</item>
+				<item xsi:type="SelectedItemField">
+					<field>СтатистическиеДанные.КоличествоФизическихЛиц</field>
+				</item>
+			</selection>
+			<outputParameters>
+				<dcscor:item xsi:type="SettingsParameterValue">
+					<dcscor:parameter>РасположениеОбщихИтогов</dcscor:parameter>
+					<dcscor:value xsi:type="dcscor:DataCompositionTotalPlacement">None</dcscor:value>
+				</dcscor:item>
+			</outputParameters>
+		</column>
+		<column>
+			<order>
+				<item xsi:type="OrderItemAuto"/>
+			</order>
+			<selection>
+				<item xsi:type="SelectedItemField">
+					<field>СтатистическиеДанные.ЧисленностьНаСтавку</field>
+				</item>
+			</selection>
+			<outputParameters>
+				<dcscor:item xsi:type="SettingsParameterValue">
+					<dcscor:parameter>РасположениеОбщихИтогов</dcscor:parameter>
+					<dcscor:value xsi:type="dcscor:DataCompositionTotalPlacement">None</dcscor:value>
+				</dcscor:item>
+			</outputParameters>
+		</column>
+		<row>
+			<groupItems>
+				<item xsi:type="GroupItemField">
+					<field>Показатель</field>
+					<groupType>Hierarchy</groupType>
+					<periodAdditionType>None</periodAdditionType>
+					<periodAdditionBegin xsi:type="xs:dateTime">0001-01-01T00:00:00</periodAdditionBegin>
+					<periodAdditionEnd xsi:type="xs:dateTime">0001-01-01T00:00:00</periodAdditionEnd>
+				</item>
+			</groupItems>
+			<filter>
+				<item xsi:type="FilterItemComparison">
+					<left xsi:type="dcscor:Field">Показатель</left>
+					<comparisonType>NotEqual</comparisonType>
+					<right xsi:type="dcscor:Field">ПользовательскиеПоля.Поле6</right>
+					<application>Hierarchy</application>
+				</item>
+			</filter>
+			<order>
+				<item xsi:type="OrderItemField">
+					<field>Показатель.РеквизитДопУпорядочивания</field>
+					<orderType>Asc</orderType>
+				</item>
+			</order>
+			<selection>
+				<item xsi:type="SelectedItemField">
+					<field>Показатель</field>
+				</item>
+				<item xsi:type="SelectedItemField">
+					<field>СистемныеПоля.НомерПоПорядку</field>
+				</item>
+			</selection>
+			<outputParameters>
+				<dcscor:item xsi:type="SettingsParameterValue">
+					<dcscor:use>false</dcscor:use>
+					<dcscor:parameter>РасположениеИтогов</dcscor:parameter>
+					<dcscor:value xsi:type="dcscor:DataCompositionTotalPlacement">None</dcscor:value>
+				</dcscor:item>
+				<dcscor:item xsi:type="SettingsParameterValue">
+					<dcscor:use>false</dcscor:use>
+					<dcscor:parameter>РасположениеГруппировки</dcscor:parameter>
+					<dcscor:value xsi:type="DataCompositionGroupPlacement">None</dcscor:value>
+				</dcscor:item>
+				<dcscor:item xsi:type="SettingsParameterValue">
+					<dcscor:use>false</dcscor:use>
+					<dcscor:parameter>РасположениеОбщихИтогов</dcscor:parameter>
+					<dcscor:value xsi:type="dcscor:DataCompositionTotalPlacement">None</dcscor:value>
+				</dcscor:item>
+				<dcscor:item xsi:type="SettingsParameterValue">
+					<dcscor:parameter>ВыводитьОтбор</dcscor:parameter>
+					<dcscor:value xsi:type="DataCompositionTextOutputType">DontOutput</dcscor:value>
+				</dcscor:item>
+			</outputParameters>
+		</row>
+		<selection>
+			<item xsi:type="SelectedItemAuto"/>
+		</selection>
+	</item>
+	<additionalProperties>
+		<v8:Property name="СтандартныеСвойстваПредопределенныхПараметровВывода">
+			<v8:Value xsi:type="v8:Array">
+				<v8:Value xsi:type="v8:Structure">
+					<v8:Property name="Идентификатор">
+						<v8:Value xsi:type="xs:string">TITLE</v8:Value>
+					</v8:Property>
+					<v8:Property name="Использование">
+						<v8:Value xsi:type="xs:boolean">true</v8:Value>
+					</v8:Property>
+					<v8:Property name="Значение">
+						<v8:Value xsi:type="xs:string">Распределение численности персонала по уровню образования и полу</v8:Value>
+					</v8:Property>
+				</v8:Value>
+				<v8:Value xsi:type="v8:Structure">
+					<v8:Property name="Идентификатор">
+						<v8:Value xsi:type="xs:string">TITLEOUTPUT</v8:Value>
+					</v8:Property>
+					<v8:Property name="Использование">
+						<v8:Value xsi:type="xs:boolean">true</v8:Value>
+					</v8:Property>
+					<v8:Property name="Значение">
+						<v8:Value xsi:type="DataCompositionTextOutputType">Auto</v8:Value>
+					</v8:Property>
+				</v8:Value>
+				<v8:Value xsi:type="v8:Structure">
+					<v8:Property name="Идентификатор">
+						<v8:Value xsi:type="xs:string">DATAPARAMETERSOUTPUT</v8:Value>
+					</v8:Property>
+					<v8:Property name="Использование">
+						<v8:Value xsi:type="xs:boolean">true</v8:Value>
+					</v8:Property>
+					<v8:Property name="Значение">
+						<v8:Value xsi:type="DataCompositionTextOutputType">DontOutput</v8:Value>
+					</v8:Property>
+				</v8:Value>
+				<v8:Value xsi:type="v8:Structure">
+					<v8:Property name="Идентификатор">
+						<v8:Value xsi:type="xs:string">FILTEROUTPUT</v8:Value>
+					</v8:Property>
+					<v8:Property name="Использование">
+						<v8:Value xsi:type="xs:boolean">true</v8:Value>
+					</v8:Property>
+					<v8:Property name="Значение">
+						<v8:Value xsi:type="DataCompositionTextOutputType">DontOutput</v8:Value>
+					</v8:Property>
+				</v8:Value>
+			</v8:Value>
+		</v8:Property>
+		<v8:Property name="АдресСхемы">
+			<v8:Value xsi:type="xs:string">e1cib/tempstorage/179d091d-c537-4d8b-bea4-f3ec11e59058?seanceId=Y2VjYWM0NzYtMDM1NS00MjBjLTljZDItNDM4MjA4MGRkNGM4fvVdyDz2hUSDYqEfAAlxNgAAAAA</v8:Value>
+		</v8:Property>
+		<v8:Property name="ПараметрыПодбора">
+			<v8:Value xsi:type="v8:Map">
+				<v8:pair>
+					<v8:Key xmlns:d6p1="http://v8.1c.ru/8.1/data/enterprise/current-config" xsi:type="v8:Type">d6p1:EnumRef.ВидыЗанятости</v8:Key>
+					<v8:Value xsi:type="xs:string">Перечисление.ВидыЗанятости.ФормаВыбора</v8:Value>
+				</v8:pair>
+			</v8:Value>
+		</v8:Property>
+		<v8:Property name="РасширенноеОписаниеТипов">
+			<v8:Value xsi:type="v8:Map">
+				<v8:pair>
+					<v8:Key xsi:type="xs:decimal">1</v8:Key>
+					<v8:Value xsi:type="v8:Structure">
+						<v8:Property name="СодержитТипТип">
+							<v8:Value xsi:type="xs:boolean">false</v8:Value>
+						</v8:Property>
+						<v8:Property name="СодержитТипДата">
+							<v8:Value xsi:type="xs:boolean">false</v8:Value>
+						</v8:Property>
+						<v8:Property name="СодержитТипБулево">
+							<v8:Value xsi:type="xs:boolean">false</v8:Value>
+						</v8:Property>
+						<v8:Property name="СодержитТипСтрока">
+							<v8:Value xsi:type="xs:boolean">false</v8:Value>
+						</v8:Property>
+						<v8:Property name="СодержитТипЧисло">
+							<v8:Value xsi:type="xs:boolean">false</v8:Value>
+						</v8:Property>
+						<v8:Property name="СодержитТипПериод">
+							<v8:Value xsi:type="xs:boolean">false</v8:Value>
+						</v8:Property>
+						<v8:Property name="СодержитТипУИД">
+							<v8:Value xsi:type="xs:boolean">false</v8:Value>
+						</v8:Property>
+						<v8:Property name="СодержитТипХранилище">
+							<v8:Value xsi:type="xs:boolean">false</v8:Value>
+						</v8:Property>
+						<v8:Property name="СодержитОбъектныеТипы">
+							<v8:Value xsi:type="xs:boolean">true</v8:Value>
+						</v8:Property>
+						<v8:Property name="ОграниченнойДлины">
+							<v8:Value xsi:type="xs:boolean">true</v8:Value>
+						</v8:Property>
+						<v8:Property name="КоличествоТипов">
+							<v8:Value xsi:type="xs:decimal">1</v8:Value>
+						</v8:Property>
+						<v8:Property name="КоличествоПримитивныхТипов">
+							<v8:Value xsi:type="xs:decimal">0</v8:Value>
+						</v8:Property>
+						<v8:Property name="ОбъектныеТипы">
+							<v8:Value xsi:type="v8:Array">
+								<v8:Value xmlns:d9p1="http://v8.1c.ru/8.1/data/enterprise/current-config" xsi:type="v8:Type">d9p1:EnumRef.ВидыЗанятости</v8:Value>
+							</v8:Value>
+						</v8:Property>
+						<v8:Property name="ОписаниеТиповИсходное">
+							<v8:Value xsi:type="v8:TypeDescription">
+								<v8:Type xmlns:d9p1="http://v8.1c.ru/8.1/data/enterprise/current-config">d9p1:EnumRef.ВидыЗанятости</v8:Type>
+							</v8:Value>
+						</v8:Property>
+						<v8:Property name="ОписаниеТиповДляФормы">
+							<v8:Value xsi:type="v8:TypeDescription">
+								<v8:Type xmlns:d9p1="http://v8.1c.ru/8.1/data/enterprise/current-config">d9p1:EnumRef.ВидыЗанятости</v8:Type>
+							</v8:Value>
+						</v8:Property>
+					</v8:Value>
+				</v8:pair>
+				<v8:pair>
+					<v8:Key xsi:type="xs:decimal">0</v8:Key>
+					<v8:Value xsi:type="v8:Structure">
+						<v8:Property name="СодержитТипТип">
+							<v8:Value xsi:type="xs:boolean">false</v8:Value>
+						</v8:Property>
+						<v8:Property name="СодержитТипДата">
+							<v8:Value xsi:type="xs:boolean">true</v8:Value>
+						</v8:Property>
+						<v8:Property name="СодержитТипБулево">
+							<v8:Value xsi:type="xs:boolean">false</v8:Value>
+						</v8:Property>
+						<v8:Property name="СодержитТипСтрока">
+							<v8:Value xsi:type="xs:boolean">false</v8:Value>
+						</v8:Property>
+						<v8:Property name="СодержитТипЧисло">
+							<v8:Value xsi:type="xs:boolean">false</v8:Value>
+						</v8:Property>
+						<v8:Property name="СодержитТипПериод">
+							<v8:Value xsi:type="xs:boolean">false</v8:Value>
+						</v8:Property>
+						<v8:Property name="СодержитТипУИД">
+							<v8:Value xsi:type="xs:boolean">false</v8:Value>
+						</v8:Property>
+						<v8:Property name="СодержитТипХранилище">
+							<v8:Value xsi:type="xs:boolean">false</v8:Value>
+						</v8:Property>
+						<v8:Property name="СодержитОбъектныеТипы">
+							<v8:Value xsi:type="xs:boolean">false</v8:Value>
+						</v8:Property>
+						<v8:Property name="ОграниченнойДлины">
+							<v8:Value xsi:type="xs:boolean">true</v8:Value>
+						</v8:Property>
+						<v8:Property name="КоличествоТипов">
+							<v8:Value xsi:type="xs:decimal">1</v8:Value>
+						</v8:Property>
+						<v8:Property name="КоличествоПримитивныхТипов">
+							<v8:Value xsi:type="xs:decimal">1</v8:Value>
+						</v8:Property>
+						<v8:Property name="ОбъектныеТипы">
+							<v8:Value xsi:type="v8:Array"/>
+						</v8:Property>
+						<v8:Property name="ОписаниеТиповИсходное">
+							<v8:Value xsi:type="v8:TypeDescription">
+								<v8:Type>xs:dateTime</v8:Type>
+								<v8:DateQualifiers>
+									<v8:DateFractions>Date</v8:DateFractions>
+								</v8:DateQualifiers>
+							</v8:Value>
+						</v8:Property>
+						<v8:Property name="ОписаниеТиповДляФормы">
+							<v8:Value xsi:type="v8:TypeDescription">
+								<v8:Type>xs:dateTime</v8:Type>
+								<v8:DateQualifiers>
+									<v8:DateFractions>Date</v8:DateFractions>
+								</v8:DateQualifiers>
+							</v8:Value>
+						</v8:Property>
+					</v8:Value>
+				</v8:pair>
+			</v8:Value>
+		</v8:Property>
+		<v8:Property name="ПорядокЭлементовНастроек">
+			<v8:Value xsi:type="v8:Map">
+				<v8:pair>
+					<v8:Key xsi:type="xs:string">08cdc898-6948-41e9-b259-669c6d3d9a8c</v8:Key>
+					<v8:Value xsi:type="xs:decimal">2</v8:Value>
+				</v8:pair>
+				<v8:pair>
+					<v8:Key xsi:type="xs:string">1e2bcfca-efc5-4727-a416-2bf6d65fd826</v8:Key>
+					<v8:Value xsi:type="xs:decimal">6</v8:Value>
+				</v8:pair>
+				<v8:pair>
+					<v8:Key xsi:type="xs:string">7e8ffc82-4ba0-45a5-bc20-a6f4cc883232</v8:Key>
+					<v8:Value xsi:type="xs:decimal">4</v8:Value>
+				</v8:pair>
+				<v8:pair>
+					<v8:Key xsi:type="xs:string">47d73325-8c21-4cc0-889e-879d1153b847</v8:Key>
+					<v8:Value xsi:type="xs:decimal">3</v8:Value>
+				</v8:pair>
+				<v8:pair>
+					<v8:Key xsi:type="xs:string">3c05b0db-b8a7-48bc-bb94-5f5382341cd9</v8:Key>
+					<v8:Value xsi:type="xs:decimal">5</v8:Value>
+				</v8:pair>
+				<v8:pair>
+					<v8:Key xsi:type="xs:string">a8926112-4b89-40b1-9bc9-0d99c7d4a443</v8:Key>
+					<v8:Value xsi:type="xs:decimal">2</v8:Value>
+				</v8:pair>
+				<v8:pair>
+					<v8:Key xsi:type="xs:string">23af60e6-49ca-4986-b1da-9c9544f3d91d</v8:Key>
+					<v8:Value xsi:type="xs:decimal">1</v8:Value>
+				</v8:pair>
+				<v8:pair>
+					<v8:Key xsi:type="xs:string">8c53d73c-2f70-4fa8-8eaf-fc794340f48e</v8:Key>
+					<v8:Value xsi:type="xs:decimal">2</v8:Value>
+				</v8:pair>
+			</v8:Value>
+		</v8:Property>
+		<v8:Property name="КлючВарианта">
+			<v8:Value xsi:type="xs:string">b827079f-37b0-404d-91c7-b90e1135dd59</v8:Value>
+		</v8:Property>
+		<v8:Property name="КлючПредопределенногоВарианта">
+			<v8:Value xsi:type="xs:string">РаспределениеЧисленностиПерсоналаПоУровнюОбразованияИПолу</v8:Value>
+		</v8:Property>
+		<v8:Property name="КонтекстВарианта">
+			<v8:Value xsi:type="xs:string"/>
+		</v8:Property>
+		<v8:Property name="ФормаПараметрыОтбор">
+			<v8:Value xsi:type="v8:Structure"/>
+		</v8:Property>
+		<v8:Property name="ВариантНаименование">
+			<v8:Value xsi:type="xs:string">(Тестовый) ВПО-1. Распределение численности персонала по уровню образования и полу</v8:Value>
+		</v8:Property>
+	</additionalProperties>
+</Settings>
