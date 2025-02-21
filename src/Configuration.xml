@@ -90,6 +90,8 @@
 			<Role>ургюу_ФЭУ</Role>
 			<Role>ургюу_ЧтениеПросмотрПоказателиВПО1</Role>
 			<Role>ургюу_ДобавлениеИзменениеПоказателиВПО1</Role>
+			<Role>ургюу_ЧтениеПросмотрФормированиеПремиальныхФондов</Role>
+			<Role>ургюу_ДобавлениеИзменениеФормированиеПремиальныхФондов</Role>
 			<CommonModule>ЗарплатаКадры</CommonModule>
 			<CommonModule>РасчетЗарплатыРасширенныйКлиент</CommonModule>
 			<CommonModule>СтатистикаПерсоналаРасширенный</CommonModule>
@@ -101,6 +103,8 @@
 			<CommonModule>УчетПособийСоциальногоСтрахования</CommonModule>
 			<CommonModule>ФизическиеЛицаЗарплатаКадрыКлиентСервер</CommonModule>
 			<CommonModule>ЭлектронныеТрудовыеКнижки</CommonModule>
+			<CommonModule>ургюу_ОбщегоНазначения</CommonModule>
+			<EventSubscription>ЗаписатьВерсиюДокументаЗарплатаКадрыРасширенная</EventSubscription>
 			<SettingsStorage>ХранилищеВариантовОтчетов</SettingsStorage>
 			<DefinedType>ВладелецПрисоединенныхФайлов</DefinedType>
 			<DefinedType>ЗаявлениеОВеденииТрудовойКнижки</DefinedType>
@@ -110,6 +114,7 @@
 			<DefinedType>ОснованиеУдержания</DefinedType>
 			<DefinedType>ТерриторияВыполненияРаботВОрганизации</DefinedType>
 			<DefinedType>ОбъектСНастраиваемымПорядком</DefinedType>
+			<Constant>СтруктураПредприятияНеСоответствуетСтруктуреЮридическихЛиц</Constant>
 			<Catalog>ВидыВычетовНДФЛ</Catalog>
 			<Catalog>ВидыДокументовОбОбразовании</Catalog>
 			<Catalog>ВидыИспользованияРабочегоВремени</Catalog>
@@ -153,7 +158,11 @@
 			<Catalog>УченыеСтепени</Catalog>
 			<Catalog>ФизическиеЛица</Catalog>
 			<Catalog>ШтатноеРасписание</Catalog>
+			<Catalog>ургюу_ВидыПремиальныхФондов</Catalog>
+			<Catalog>СтруктураПредприятия</Catalog>
+			<Catalog>ургюу_ОтборыПремиальныйФондов</Catalog>
 			<Catalog>ургюу_ПоказателиВПО1</Catalog>
+			<Catalog>ургюу_ГруппыПремиальныхФондов</Catalog>
 			<Document>ГрафикОтпусков</Document>
 			<Document>ДоговорЗаймаСотруднику</Document>
 			<Document>ДоговорРаботыУслуги</Document>
@@ -172,6 +181,7 @@
 			<Document>ургюу_ДокументОтчет</Document>
 			<Document>ургюу_ПоручениеДополнительнойРаботыДС</Document>
 			<Document>УтверждениеТарифнойСетки</Document>
+			<Document>ургюу_ФормированиеПремиальныхФондов</Document>
 			<Enum>ВариантыИспользованияПериодаНачисления</Enum>
 			<Enum>ВидыДоговоровССотрудниками</Enum>
 			<Enum>ВидыЗанятости</Enum>

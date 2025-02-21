@@ -18,6 +18,7 @@
 			<Content/>
 		</Properties>
 		<ChildObjects>
+			<Subsystem>ПремиальныйФонд</Subsystem>
 			<Subsystem>ВПО1</Subsystem>
 		</ChildObjects>
 	</Subsystem>
