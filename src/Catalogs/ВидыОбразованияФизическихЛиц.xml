@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.18">
+	<Catalog uuid="07a09e1a-cff4-467f-8c18-9b8ba81c5cbd">
+		<InternalInfo>
+			<xr:GeneratedType name="CatalogObject.ВидыОбразованияФизическихЛиц" category="Object">
+				<xr:TypeId>f3a1e8db-122f-4d43-b776-67d02f76852d</xr:TypeId>
+				<xr:ValueId>c653bbe9-91ee-439b-9983-5305240d903f</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogRef.ВидыОбразованияФизическихЛиц" category="Ref">
+				<xr:TypeId>a9174b1f-1696-431b-98a7-645856ea38a6</xr:TypeId>
+				<xr:ValueId>25d5974c-eae6-40ac-b115-94935bafe955</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogSelection.ВидыОбразованияФизическихЛиц" category="Selection">
+				<xr:TypeId>8fdc2128-9e77-4824-985d-9dfd3a9d002c</xr:TypeId>
+				<xr:ValueId>9df6d1ae-c042-4d9d-91db-a2c5f1204703</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogList.ВидыОбразованияФизическихЛиц" category="List">
+				<xr:TypeId>49f96197-a003-4214-96cc-57f4164a45e5</xr:TypeId>
+				<xr:ValueId>96a7a6eb-a415-4591-a782-34443d774266</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogManager.ВидыОбразованияФизическихЛиц" category="Manager">
+				<xr:TypeId>d1112023-e48b-45ee-8932-7fffd410449a</xr:TypeId>
+				<xr:ValueId>ac21c992-a405-4e5a-8640-3827f98831aa</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ВидыОбразованияФизическихЛиц</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>b205a1ea-891b-4d74-8547-caf8f53ef30a</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects/>
+	</Catalog>
+</MetaDataObject>
