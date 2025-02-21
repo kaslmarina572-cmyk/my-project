@@ -92,6 +92,7 @@
 			<Role>ургюу_ДобавлениеИзменениеПоказателиВПО1</Role>
 			<Role>ургюу_ЧтениеПросмотрФормированиеПремиальныхФондов</Role>
 			<Role>ургюу_ДобавлениеИзменениеФормированиеПремиальныхФондов</Role>
+			<Role>ургюу_ЧтениеПросмотрВидыОперацийПоИзменениюШтатногоРасписания</Role>
 			<CommonModule>ЗарплатаКадры</CommonModule>
 			<CommonModule>РасчетЗарплатыРасширенныйКлиент</CommonModule>
 			<CommonModule>СтатистикаПерсоналаРасширенный</CommonModule>
@@ -163,6 +164,10 @@
 			<Catalog>ургюу_ОтборыПремиальныйФондов</Catalog>
 			<Catalog>ургюу_ПоказателиВПО1</Catalog>
 			<Catalog>ургюу_ГруппыПремиальныхФондов</Catalog>
+			<Catalog>ургюу_ВидыОперацийПоИзменениюШтатногоРасписания</Catalog>
+			<Catalog>ОснованияУвольнения</Catalog>
+			<Catalog>СтраныМира</Catalog>
+			<Catalog>ВидыОбразованияФизическихЛиц</Catalog>
 			<Document>ГрафикОтпусков</Document>
 			<Document>ДоговорЗаймаСотруднику</Document>
 			<Document>ДоговорРаботыУслуги</Document>
@@ -212,9 +217,12 @@
 			<Enum>ургюу_НормальноеСокращенное</Enum>
 			<Enum>ургюу_РабочиеДни</Enum>
 			<Enum>ургюу_УсловияТруда</Enum>
+			<Enum>СостоянияСотрудника</Enum>
+			<Enum>ВидыЗастрахованныхЛицОбязательногоСтрахования</Enum>
 			<Report>Доработка_СтатистикаПерсонала</Report>
 			<Report>ургюу_СписокШтатныхРаботников</Report>
 			<Report>ШтатноеРасписаниеНачисления</Report>
+			<Report>ургюу_ВПО1</Report>
 			<DataProcessor>УниверсальныйОбменДаннымиXML</DataProcessor>
 			<InformationRegister>ИсторияИспользованияШтатногоРасписания</InformationRegister>
 			<InformationRegister>МинимальнаяОплатаТрудаРФ</InformationRegister>

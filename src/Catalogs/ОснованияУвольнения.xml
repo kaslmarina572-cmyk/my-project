@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.18">
+	<Catalog uuid="a2a4ee6a-d9da-437e-b447-4ec8ea2917b7">
+		<InternalInfo>
+			<xr:GeneratedType name="CatalogObject.ОснованияУвольнения" category="Object">
+				<xr:TypeId>0aa15f6b-f48d-4026-8635-1ec3338b6cb6</xr:TypeId>
+				<xr:ValueId>bdbef54b-ceab-4566-a96e-308212a32cc5</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogRef.ОснованияУвольнения" category="Ref">
+				<xr:TypeId>af3985a2-59f5-44d0-87fa-e74c9f765f6c</xr:TypeId>
+				<xr:ValueId>ba956268-e55c-4a77-b607-4151eb307c4e</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogSelection.ОснованияУвольнения" category="Selection">
+				<xr:TypeId>4c7be30e-521b-4489-ac76-b837990f34ec</xr:TypeId>
+				<xr:ValueId>61ac16fd-e6ce-45ea-80b2-c8ba7f3911a3</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogList.ОснованияУвольнения" category="List">
+				<xr:TypeId>cbd11da8-38ea-4e27-9b17-663a5fbdb0a6</xr:TypeId>
+				<xr:ValueId>a2621408-f839-41ac-90da-1181b0712a2d</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogManager.ОснованияУвольнения" category="Manager">
+				<xr:TypeId>8473c2cf-1080-4e40-93ef-4b65933ca39a</xr:TypeId>
+				<xr:ValueId>e48508c4-3a74-43b1-bfcd-90a05fea737f</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ОснованияУвольнения</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>7014c655-e06f-44e2-839e-2228dde344ab</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects/>
+	</Catalog>
+</MetaDataObject>
