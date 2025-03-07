@@ -93,7 +93,6 @@
 			<Role>ургюу_ЧтениеПросмотрФормированиеПремиальныхФондов</Role>
 			<Role>ургюу_ДобавлениеИзменениеФормированиеПремиальныхФондов</Role>
 			<Role>ургюу_ЧтениеПросмотрВидыОперацийПоИзменениюШтатногоРасписания</Role>
-			<Role>ургюу_ЧтениеПросмотрВидыОперацийПоИзменениюШтатногоРасписания</Role>
 			<CommonModule>ЗарплатаКадры</CommonModule>
 			<CommonModule>РасчетЗарплатыРасширенныйКлиент</CommonModule>
 			<CommonModule>СтатистикаПерсоналаРасширенный</CommonModule>
@@ -224,6 +223,7 @@
 			<Report>ургюу_СписокШтатныхРаботников</Report>
 			<Report>ШтатноеРасписаниеНачисления</Report>
 			<Report>ургюу_ВПО1</Report>
+			<Report>ургюу_ВПОДвижениеРаботников</Report>
 			<DataProcessor>УниверсальныйОбменДаннымиXML</DataProcessor>
 			<InformationRegister>ИсторияИспользованияШтатногоРасписания</InformationRegister>
 			<InformationRegister>МинимальнаяОплатаТрудаРФ</InformationRegister>
