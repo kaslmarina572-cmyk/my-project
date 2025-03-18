@@ -79,6 +79,22 @@
 					<ContextMenu name="НомерКонтекстноеМеню" id="20"/>
 					<ExtendedTooltip name="НомерРасширеннаяПодсказка" id="21"/>
 				</LabelField>
+				<LabelField name="ДокументОснование" id="31">
+					<DataPath>Список.ДокументОснование</DataPath>
+					<ContextMenu name="ДокументОснованиеКонтекстноеМеню" id="32"/>
+					<ExtendedTooltip name="ДокументОснованиеРасширеннаяПодсказка" id="33"/>
+				</LabelField>
+				<LabelField name="ДокументОснованиеФизическоеЛицо" id="34">
+					<DataPath>Список.ДокументОснование.ФизическоеЛицо</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Составитель</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="ДокументОснованиеФизическоеЛицоКонтекстноеМеню" id="35"/>
+					<ExtendedTooltip name="ДокументОснованиеФизическоеЛицоРасширеннаяПодсказка" id="36"/>
+				</LabelField>
 				<LabelField name="Ответственный" id="22">
 					<DataPath>Список.Ответственный</DataPath>
 					<ContextMenu name="ОтветственныйКонтекстноеМеню" id="23"/>
