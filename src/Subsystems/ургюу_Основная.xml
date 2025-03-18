@@ -26,6 +26,7 @@
 		<ChildObjects>
 			<Subsystem>ПремиальныйФонд</Subsystem>
 			<Subsystem>ВПО1</Subsystem>
+			<Subsystem>Конкурс</Subsystem>
 		</ChildObjects>
 	</Subsystem>
 </MetaDataObject>
