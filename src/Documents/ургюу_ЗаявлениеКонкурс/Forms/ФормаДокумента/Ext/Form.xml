@@ -197,6 +197,12 @@
 						</InputField>
 						<InputField name="Подразделение" id="79">
 							<DataPath>Объект.ДолжностьПоШтатномуРасписаниюКонкурс.Подразделение</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Подразделение (конкурс, выборы)</v8:content>
+								</v8:item>
+							</Title>
 							<Width>50</Width>
 							<DropListButton>false</DropListButton>
 							<ChoiceButton>false</ChoiceButton>
@@ -230,14 +236,26 @@
 							<ExtendedTooltip name="ГруппаПриказРасширеннаяПодсказка" id="59"/>
 							<ChildItems>
 								<InputField name="ПриказНомер" id="63">
-									<DataPath>ПриказНомер</DataPath>
+									<DataPath>Объект.ОбъявлениеКонкурса.НомерПриказа</DataPath>
 									<SkipOnInput>true</SkipOnInput>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Приказ по основной деятельности №</v8:content>
+										</v8:item>
+									</Title>
 									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
 									<ContextMenu name="ПриказНомерКонтекстноеМеню" id="64"/>
 									<ExtendedTooltip name="ПриказНомерРасширеннаяПодсказка" id="65"/>
 								</InputField>
 								<InputField name="ПриказДата" id="60">
-									<DataPath>ПриказДата</DataPath>
+									<DataPath>Объект.ОбъявлениеКонкурса.ДатаПриказа</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>от</v8:content>
+										</v8:item>
+									</Title>
 									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
 									<ContextMenu name="ПриказДатаКонтекстноеМеню" id="61"/>
 									<ExtendedTooltip name="ПриказДатаРасширеннаяПодсказка" id="62"/>
@@ -245,10 +263,11 @@
 							</ChildItems>
 						</UsualGroup>
 						<InputField name="Причина" id="66">
-							<DataPath>Причина</DataPath>
+							<DataPath>Объект.ПричинаПрохожденияКонкурс</DataPath>
 							<ReadOnly>true</ReadOnly>
 							<SkipOnInput>true</SkipOnInput>
 							<Width>50</Width>
+							<ChoiceButton>false</ChoiceButton>
 							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
 							<ContextMenu name="ПричинаКонтекстноеМеню" id="67"/>
 							<ExtendedTooltip name="ПричинаРасширеннаяПодсказка" id="68"/>
@@ -377,50 +396,6 @@
 				<v8:Type>cfg:EnumRef.ВидыЗанятости</v8:Type>
 			</Type>
 		</Attribute>
-		<Attribute name="ПриказНомер" id="4">
-			<Title>
-				<v8:item>
-					<v8:lang>ru</v8:lang>
-					<v8:content>Приказ по основной деятельности №</v8:content>
-				</v8:item>
-			</Title>
-			<Type>
-				<v8:Type>xs:string</v8:Type>
-				<v8:StringQualifiers>
-					<v8:Length>10</v8:Length>
-					<v8:AllowedLength>Variable</v8:AllowedLength>
-				</v8:StringQualifiers>
-			</Type>
-		</Attribute>
-		<Attribute name="ПриказДата" id="5">
-			<Title>
-				<v8:item>
-					<v8:lang>ru</v8:lang>
-					<v8:content>от</v8:content>
-				</v8:item>
-			</Title>
-			<Type>
-				<v8:Type>xs:dateTime</v8:Type>
-				<v8:DateQualifiers>
-					<v8:DateFractions>Date</v8:DateFractions>
-				</v8:DateQualifiers>
-			</Type>
-		</Attribute>
-		<Attribute name="Причина" id="6">
-			<Title>
-				<v8:item>
-					<v8:lang>ru</v8:lang>
-					<v8:content>Причина прохождения конкурса, выборов: </v8:content>
-				</v8:item>
-			</Title>
-			<Type>
-				<v8:Type>xs:string</v8:Type>
-				<v8:StringQualifiers>
-					<v8:Length>0</v8:Length>
-					<v8:AllowedLength>Variable</v8:AllowedLength>
-				</v8:StringQualifiers>
-			</Type>
-		</Attribute>
 		<Attribute name="ТекущаяПозицияОписание" id="7">
 			<Title>
 				<v8:item>
@@ -478,6 +453,17 @@
 					</Title>
 					<Type>
 						<v8:Type>cfg:EnumRef.ВидыЗанятости</v8:Type>
+					</Type>
+				</Column>
+				<Column name="ПричинаПрохожденияКонкурс" id="4">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Причина прохождения конкурс</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.ургюу_ПричиныПрохожденияКонкурсаВыборов</v8:Type>
 					</Type>
 				</Column>
 			</Columns>

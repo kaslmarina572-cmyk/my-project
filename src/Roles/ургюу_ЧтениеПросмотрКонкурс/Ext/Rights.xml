@@ -33,6 +33,21 @@
 		</right>
 	</object>
 	<object>
+		<name>Catalog.ургюу_ПричиныПрохожденияКонкурсаВыборов</name>
+		<right>
+			<name>Read</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>InputByString</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
 		<name>Configuration.УРГЮУ</name>
 		<right>
 			<name>ThinClient</name>
@@ -110,6 +125,21 @@
 		<right>
 			<name>Edit</name>
 			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>Catalog.ургюу_ИндивидуальныеРекомендацииИзбрания</name>
+		<right>
+			<name>Read</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>InputByString</name>
+			<value>true</value>
 		</right>
 	</object>
 	<object>
