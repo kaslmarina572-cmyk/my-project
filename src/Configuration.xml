@@ -94,6 +94,8 @@
 			<Role>ургюу_ЧтениеПросмотрФормированиеПремиальныхФондов</Role>
 			<Role>ургюу_ДобавлениеИзменениеФормированиеПремиальныхФондов</Role>
 			<Role>ургюу_ЧтениеПросмотрВидыОперацийПоИзменениюШтатногоРасписания</Role>
+			<Role>ургюу_ДобавлениеИзменениеКонкурс</Role>
+			<Role>ургюу_ЧтениеПросмотрКонкурс</Role>
 			<CommonModule>ЗарплатаКадры</CommonModule>
 			<CommonModule>РасчетЗарплатыРасширенныйКлиент</CommonModule>
 			<CommonModule>СтатистикаПерсоналаРасширенный</CommonModule>
@@ -169,6 +171,8 @@
 			<Catalog>ОснованияУвольнения</Catalog>
 			<Catalog>СтраныМира</Catalog>
 			<Catalog>ВидыОбразованияФизическихЛиц</Catalog>
+			<Catalog>ургюу_ПричиныПрохожденияКонкурсаВыборов</Catalog>
+			<Catalog>ургюу_ИндивидуальныеРекомендацииИзбрания</Catalog>
 			<Document>ГрафикОтпусков</Document>
 			<Document>ДоговорЗаймаСотруднику</Document>
 			<Document>ДоговорРаботыУслуги</Document>
@@ -188,6 +192,9 @@
 			<Document>ургюу_ПоручениеДополнительнойРаботыДС</Document>
 			<Document>УтверждениеТарифнойСетки</Document>
 			<Document>ургюу_ФормированиеПремиальныхФондов</Document>
+			<Document>ургюу_ЗаявлениеКонкурс</Document>
+			<Document>ургюу_ОбъявлениеКонкурс</Document>
+			<Document>ургюу_ОтказКонкурс</Document>
 			<Enum>ВариантыИспользованияПериодаНачисления</Enum>
 			<Enum>ВидыДоговоровССотрудниками</Enum>
 			<Enum>ВидыЗанятости</Enum>
@@ -220,6 +227,8 @@
 			<Enum>ургюу_УсловияТруда</Enum>
 			<Enum>СостоянияСотрудника</Enum>
 			<Enum>ВидыЗастрахованныхЛицОбязательногоСтрахования</Enum>
+			<Enum>ургюу_ВидыПретенденовКонкурс</Enum>
+			<Enum>ургюу_ВидыИзбрания</Enum>
 			<Report>Доработка_СтатистикаПерсонала</Report>
 			<Report>ургюу_СписокШтатныхРаботников</Report>
 			<Report>ШтатноеРасписаниеНачисления</Report>
@@ -234,6 +243,7 @@
 			<InformationRegister>СостояниеРаботниковОрганизаций</InformationRegister>
 			<InformationRegister>СотрудникиОсвободившиеСтавкиВОрганизациях</InformationRegister>
 			<InformationRegister>ШтатноеРасписаниеОрганизаций</InformationRegister>
+			<InformationRegister>ургюу_ОбъявлениеКонкурса</InformationRegister>
 			<AccumulationRegister>БронированиеШтатныхЕдиницОрганизаций</AccumulationRegister>
 			<ChartOfCharacteristicTypes>ДополнительныеРеквизитыИСведения</ChartOfCharacteristicTypes>
 			<ChartOfCharacteristicTypes>ургюу_Константы</ChartOfCharacteristicTypes>
