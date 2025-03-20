@@ -1550,7 +1550,8 @@
 	ИСТИНА КАК Инвалидность,
 	ДАТАВРЕМЯ(1, 1, 1) КАК ИнвалидностьДатаВыдачи,
 	ДАТАВРЕМЯ(1, 1, 1) КАК ИнвалидностьСрокДействияСправки,
-	ДАТАВРЕМЯ(1, 1, 1) КАК ТерриторияПериодРегистрации
+	ДАТАВРЕМЯ(1, 1, 1) КАК ТерриторияПериодРегистрации,
+	ДАТАВРЕМЯ(1, 1, 1) КАК Окончание
 ПОМЕСТИТЬ Представления_КадровыеДанныеСотрудников
 ИЗ
 	ВТСотрудники КАК ВТСотрудники
@@ -6420,12 +6421,12 @@
 				<v8:Property name="ПорядокЭлементовНастроек">
 					<v8:Value xsi:type="v8:Map">
 						<v8:pair>
-							<v8:Key xsi:type="xs:string">8c53d73c-2f70-4fa8-8eaf-fc794340f48e</v8:Key>
-							<v8:Value xsi:type="xs:decimal">2</v8:Value>
-						</v8:pair>
-						<v8:pair>
 							<v8:Key xsi:type="xs:string">23af60e6-49ca-4986-b1da-9c9544f3d91d</v8:Key>
 							<v8:Value xsi:type="xs:decimal">1</v8:Value>
+						</v8:pair>
+						<v8:pair>
+							<v8:Key xsi:type="xs:string">8c53d73c-2f70-4fa8-8eaf-fc794340f48e</v8:Key>
+							<v8:Value xsi:type="xs:decimal">2</v8:Value>
 						</v8:pair>
 					</v8:Value>
 				</v8:Property>
