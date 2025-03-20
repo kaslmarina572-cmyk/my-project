@@ -232,8 +232,6 @@
 			<Report>Доработка_СтатистикаПерсонала</Report>
 			<Report>ургюу_СписокШтатныхРаботников</Report>
 			<Report>ШтатноеРасписаниеНачисления</Report>
-			<Report>ургюу_ВПО1</Report>
-			<Report>ургюу_ВПОДвижениеРаботников</Report>
 			<DataProcessor>УниверсальныйОбменДаннымиXML</DataProcessor>
 			<InformationRegister>ИсторияИспользованияШтатногоРасписания</InformationRegister>
 			<InformationRegister>МинимальнаяОплатаТрудаРФ</InformationRegister>
