@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<PredefinedData xmlns="http://v8.1c.ru/8.3/xcf/predef" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="CatalogPredefinedItems" version="2.18">
+	<Item id="ba2698fd-77cc-4d5d-99f2-e6a05fa6cb0f">
+		<Name>ПремиальныйФондПодразделенийСотрудники</Name>
+		<Code>000000003</Code>
+		<Description>Премиальный фонд подразделений (сотрудники)</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="80651d09-c2ae-41ee-bc85-2ab4767a4baa">
+		<Name>ПремиальныйФондПодразделенийППС</Name>
+		<Code>000000002</Code>
+		<Description>Премиальный фонд подразделений ППС</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="a80b1857-4ba6-472e-9cf1-3a9f8da81af0">
+		<Name>ПремиальныйФондРектората</Name>
+		<Code>000000001</Code>
+		<Description>Премиальный фонд ректората</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+</PredefinedData>

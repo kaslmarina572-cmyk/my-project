@@ -66,6 +66,7 @@
 		<ChildObjects>
 			<Language>Русский</Language>
 			<Subsystem>Кадры</Subsystem>
+			<Subsystem>ургюу_Основная</Subsystem>
 			<StyleItem>ГиперссылкаЦвет</StyleItem>
 			<StyleItem>ИтогиФонГруппы</StyleItem>
 			<StyleItem>ОбъединенныеЭлементыФормыФон</StyleItem>
@@ -81,24 +82,33 @@
 			<CommonPicture>ПротоколСОшибкой</CommonPicture>
 			<CommonPicture>Скрепка</CommonPicture>
 			<CommonPicture>Сумма</CommonPicture>
+			<CommonPicture>ургюу_Логотип</CommonPicture>
 			<Role>БазовыеПраваАналитикаДанных</Role>
 			<Role>ургюу_Кадры</Role>
 			<Role>ургюу_Категории</Role>
 			<Role>ургюу_ОсновнаяРоль</Role>
 			<Role>ургюу_Отчеты</Role>
 			<Role>ургюу_ФЭУ</Role>
+			<Role>ургюу_ЧтениеПросмотрПоказателиВПО1</Role>
+			<Role>ургюу_ДобавлениеИзменениеПоказателиВПО1</Role>
+			<Role>ургюу_ЧтениеПросмотрФормированиеПремиальныхФондов</Role>
+			<Role>ургюу_ДобавлениеИзменениеФормированиеПремиальныхФондов</Role>
+			<Role>ургюу_ЧтениеПросмотрВидыОперацийПоИзменениюШтатногоРасписания</Role>
+			<Role>ургюу_ДобавлениеИзменениеКонкурс</Role>
+			<Role>ургюу_ЧтениеПросмотрКонкурс</Role>
 			<CommonModule>ЗарплатаКадры</CommonModule>
-			<CommonModule>КадровыйУчет</CommonModule>
 			<CommonModule>РасчетЗарплатыРасширенныйКлиент</CommonModule>
 			<CommonModule>СтатистикаПерсоналаРасширенный</CommonModule>
 			<CommonModule>УправлениеКонтактнойИнформациейЛокализация</CommonModule>
 			<CommonModule>УправлениеПечатьюПереопределяемый</CommonModule>
 			<CommonModule>ургюу_КонстантыПовтИсп</CommonModule>
+			<CommonModule>ургюу_Отпуска</CommonModule>
 			<CommonModule>ургюу_Печать</CommonModule>
 			<CommonModule>УчетПособийСоциальногоСтрахования</CommonModule>
 			<CommonModule>ФизическиеЛицаЗарплатаКадрыКлиентСервер</CommonModule>
 			<CommonModule>ЭлектронныеТрудовыеКнижки</CommonModule>
-			<CommonModule>ургюу_Отпуска</CommonModule>
+			<CommonModule>ургюу_ОбщегоНазначения</CommonModule>
+			<EventSubscription>ЗаписатьВерсиюДокументаЗарплатаКадрыРасширенная</EventSubscription>
 			<SettingsStorage>ХранилищеВариантовОтчетов</SettingsStorage>
 			<DefinedType>ВладелецПрисоединенныхФайлов</DefinedType>
 			<DefinedType>ЗаявлениеОВеденииТрудовойКнижки</DefinedType>
@@ -107,6 +117,8 @@
 			<DefinedType>ОснованиеПодписи</DefinedType>
 			<DefinedType>ОснованиеУдержания</DefinedType>
 			<DefinedType>ТерриторияВыполненияРаботВОрганизации</DefinedType>
+			<DefinedType>ОбъектСНастраиваемымПорядком</DefinedType>
+			<Constant>СтруктураПредприятияНеСоответствуетСтруктуреЮридическихЛиц</Constant>
 			<Catalog>ВидыВычетовНДФЛ</Catalog>
 			<Catalog>ВидыДокументовОбОбразовании</Catalog>
 			<Catalog>ВидыИспользованияРабочегоВремени</Catalog>
@@ -150,24 +162,39 @@
 			<Catalog>УченыеСтепени</Catalog>
 			<Catalog>ФизическиеЛица</Catalog>
 			<Catalog>ШтатноеРасписание</Catalog>
+			<Catalog>ургюу_ВидыПремиальныхФондов</Catalog>
+			<Catalog>СтруктураПредприятия</Catalog>
+			<Catalog>ургюу_ОтборыПремиальныйФондов</Catalog>
+			<Catalog>ургюу_ПоказателиВПО1</Catalog>
+			<Catalog>ургюу_ГруппыПремиальныхФондов</Catalog>
+			<Catalog>ургюу_ВидыОперацийПоИзменениюШтатногоРасписания</Catalog>
+			<Catalog>ОснованияУвольнения</Catalog>
+			<Catalog>СтраныМира</Catalog>
+			<Catalog>ВидыОбразованияФизическихЛиц</Catalog>
+			<Catalog>ургюу_ПричиныПрохожденияКонкурсаВыборов</Catalog>
+			<Catalog>ургюу_ИндивидуальныеРекомендацииИзбрания</Catalog>
+			<Document>ГрафикОтпусков</Document>
 			<Document>ДоговорЗаймаСотруднику</Document>
 			<Document>ДоговорРаботыУслуги</Document>
 			<Document>ИзменениеШтатногоРасписания</Document>
 			<Document>КадровыйПеревод</Document>
 			<Document>Отпуск</Document>
 			<Document>ОтпускаСотрудников</Document>
+			<Document>ОтпускВоеннослужащего</Document>
 			<Document>ОтпускПоУходуЗаРебенком</Document>
+			<Document>ПереносОтпуска</Document>
 			<Document>ПриемНаРаботу</Document>
 			<Document>ПрогулНеявка</Document>
+			<Document>СборГрафиковОтпусков</Document>
 			<Document>СведенияОТрудовойДеятельностиРаботниковСЗВ_ТД</Document>
 			<Document>Увольнение</Document>
 			<Document>ургюу_ДокументОтчет</Document>
 			<Document>ургюу_ПоручениеДополнительнойРаботыДС</Document>
 			<Document>УтверждениеТарифнойСетки</Document>
-			<Document>ГрафикОтпусков</Document>
-			<Document>ОтпускВоеннослужащего</Document>
-			<Document>ПереносОтпуска</Document>
-			<Document>СборГрафиковОтпусков</Document>
+			<Document>ургюу_ФормированиеПремиальныхФондов</Document>
+			<Document>ургюу_ЗаявлениеКонкурс</Document>
+			<Document>ургюу_ОбъявлениеКонкурс</Document>
+			<Document>ургюу_ОтказКонкурс</Document>
 			<Enum>ВариантыИспользованияПериодаНачисления</Enum>
 			<Enum>ВидыДоговоровССотрудниками</Enum>
 			<Enum>ВидыЗанятости</Enum>
@@ -198,6 +225,10 @@
 			<Enum>ургюу_НормальноеСокращенное</Enum>
 			<Enum>ургюу_РабочиеДни</Enum>
 			<Enum>ургюу_УсловияТруда</Enum>
+			<Enum>СостоянияСотрудника</Enum>
+			<Enum>ВидыЗастрахованныхЛицОбязательногоСтрахования</Enum>
+			<Enum>ургюу_ВидыПретенденовКонкурс</Enum>
+			<Enum>ургюу_ВидыИзбрания</Enum>
 			<Report>Доработка_СтатистикаПерсонала</Report>
 			<Report>ургюу_СписокШтатныхРаботников</Report>
 			<Report>ШтатноеРасписаниеНачисления</Report>
@@ -210,6 +241,7 @@
 			<InformationRegister>СостояниеРаботниковОрганизаций</InformationRegister>
 			<InformationRegister>СотрудникиОсвободившиеСтавкиВОрганизациях</InformationRegister>
 			<InformationRegister>ШтатноеРасписаниеОрганизаций</InformationRegister>
+			<InformationRegister>ургюу_ОбъявлениеКонкурса</InformationRegister>
 			<AccumulationRegister>БронированиеШтатныхЕдиницОрганизаций</AccumulationRegister>
 			<ChartOfCharacteristicTypes>ДополнительныеРеквизитыИСведения</ChartOfCharacteristicTypes>
 			<ChartOfCharacteristicTypes>ургюу_Константы</ChartOfCharacteristicTypes>
