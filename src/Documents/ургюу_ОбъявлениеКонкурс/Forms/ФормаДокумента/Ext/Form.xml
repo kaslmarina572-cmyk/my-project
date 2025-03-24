@@ -373,6 +373,19 @@
 				</InputField>
 			</ChildItems>
 		</Table>
+		<UsualGroup name="ПодписиГруппа" id="102">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Подписи</v8:content>
+				</v8:item>
+			</Title>
+			<Group>AlwaysHorizontal</Group>
+			<Behavior>Usual</Behavior>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ПодписиГруппаРасширеннаяПодсказка" id="103"/>
+		</UsualGroup>
 		<UsualGroup name="ГруппаКомментарийОтветственный" id="46">
 			<Title>
 				<v8:item>
