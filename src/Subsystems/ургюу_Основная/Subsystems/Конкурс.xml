@@ -23,6 +23,7 @@
 				<xr:Item xsi:type="xr:MDObjectRef">Catalog.ургюу_ПричиныПрохожденияКонкурсаВыборов</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Catalog.ургюу_ИндивидуальныеРекомендацииИзбрания</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Role.ургюу_ЧтениеПросмотрКонкурс</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.ургюу_ОбъявлениеОбИстеченииСроковТрудовыхДоговоров</xr:Item>
 			</Content>
 		</Properties>
 		<ChildObjects/>
