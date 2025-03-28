@@ -168,6 +168,21 @@
 		</right>
 	</object>
 	<object>
+		<name>Document.ургюу_ОбъявлениеОбИстеченииСроковТрудовыхДоговоров</name>
+		<right>
+			<name>Read</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>InputByString</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
 		<name>Document.ургюу_ЗаявлениеКонкурс.Attribute.Организация</name>
 		<right>
 			<name>View</name>
