@@ -77,12 +77,16 @@
 			<StyleItem>ЦветФонаОшибкиОтправки</StyleItem>
 			<StyleItem>ЦветФонаУдачнойОтправки</StyleItem>
 			<StyleItem>ЦветШрифтаКомментарияКСостоянию</StyleItem>
+			<StyleItem>ТекстПодобранногоЗначенияЦвет</StyleItem>
 			<CommonPicture>КоллекцияСкрепка</CommonPicture>
 			<CommonPicture>ОперацияВыполненаУспешно</CommonPicture>
 			<CommonPicture>ПротоколСОшибкой</CommonPicture>
 			<CommonPicture>Скрепка</CommonPicture>
 			<CommonPicture>Сумма</CommonPicture>
 			<CommonPicture>ургюу_Логотип</CommonPicture>
+			<CommonPicture>ПиктограммыГруппСотрудников</CommonPicture>
+			<CommonPicture>Напоминание</CommonPicture>
+			<CommonPicture>ПиктограммыЭлементов</CommonPicture>
 			<Role>БазовыеПраваАналитикаДанных</Role>
 			<Role>ургюу_Кадры</Role>
 			<Role>ургюу_Категории</Role>
