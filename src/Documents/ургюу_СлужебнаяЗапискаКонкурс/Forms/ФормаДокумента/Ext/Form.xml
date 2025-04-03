@@ -26,7 +26,6 @@
 					<v8:content>Группа шапка</v8:content>
 				</v8:item>
 			</ToolTip>
-			<HorizontalStretch>true</HorizontalStretch>
 			<Group>Vertical</Group>
 			<Representation>None</Representation>
 			<ShowTitle>false</ShowTitle>
@@ -39,7 +38,6 @@
 							<v8:content>Группа номер дата</v8:content>
 						</v8:item>
 					</Title>
-					<HorizontalStretch>true</HorizontalStretch>
 					<Group>AlwaysHorizontal</Group>
 					<Representation>None</Representation>
 					<ShowTitle>false</ShowTitle>
@@ -49,7 +47,6 @@
 							<DataPath>Объект.Number</DataPath>
 							<EditMode>EnterOnInput</EditMode>
 							<AutoMaxWidth>false</AutoMaxWidth>
-							<HorizontalStretch>true</HorizontalStretch>
 							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
 							<ContextMenu name="НомерКонтекстноеМеню" id="2"/>
 							<ExtendedTooltip name="НомерРасширеннаяПодсказка" id="3"/>
@@ -58,7 +55,6 @@
 							<DataPath>Объект.Date</DataPath>
 							<EditMode>EnterOnInput</EditMode>
 							<AutoMaxWidth>false</AutoMaxWidth>
-							<HorizontalStretch>true</HorizontalStretch>
 							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
 							<ContextMenu name="ДатаКонтекстноеМеню" id="5"/>
 							<ExtendedTooltip name="ДатаРасширеннаяПодсказка" id="6"/>
@@ -68,7 +64,6 @@
 				<InputField name="Организация" id="62">
 					<DataPath>Объект.Организация</DataPath>
 					<AutoMaxWidth>false</AutoMaxWidth>
-					<HorizontalStretch>true</HorizontalStretch>
 					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
 					<ContextMenu name="ОрганизацияКонтекстноеМеню" id="63"/>
 					<ExtendedTooltip name="ОрганизацияРасширеннаяПодсказка" id="64"/>
@@ -76,7 +71,6 @@
 				<InputField name="ДатаСоставления" id="65">
 					<DataPath>Объект.ДатаСоставления</DataPath>
 					<AutoMaxWidth>false</AutoMaxWidth>
-					<HorizontalStretch>true</HorizontalStretch>
 					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
 					<ContextMenu name="ДатаСоставленияКонтекстноеМеню" id="66"/>
 					<ExtendedTooltip name="ДатаСоставленияРасширеннаяПодсказка" id="67"/>
@@ -84,7 +78,6 @@
 				<InputField name="ВидЗаписки" id="68">
 					<DataPath>Объект.ВидЗаписки</DataPath>
 					<AutoMaxWidth>false</AutoMaxWidth>
-					<HorizontalStretch>true</HorizontalStretch>
 					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
 					<ContextMenu name="ВидЗапискиКонтекстноеМеню" id="69"/>
 					<ExtendedTooltip name="ВидЗапискиРасширеннаяПодсказка" id="70"/>
@@ -169,23 +162,29 @@
 					<ContextMenu name="СотрудникиВидЗанятостиКонтекстноеМеню" id="109"/>
 					<ExtendedTooltip name="СотрудникиВидЗанятостиРасширеннаяПодсказка" id="110"/>
 				</InputField>
-				<InputField name="СотрудникиПодразделение" id="111">
-					<DataPath>Сотрудники.Подразделение</DataPath>
+				<InputField name="СотрудникиДолжностьПоШтатномуРасписанию" id="120">
+					<DataPath>Сотрудники.ДолжностьПоШтатномуРасписанию</DataPath>
 					<ReadOnly>true</ReadOnly>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Должность</v8:content>
+						</v8:item>
+					</Title>
 					<EditMode>EnterOnInput</EditMode>
 					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
 					<BackColor>web:Gainsboro</BackColor>
-					<ContextMenu name="СотрудникиПодразделениеКонтекстноеМеню" id="112"/>
-					<ExtendedTooltip name="СотрудникиПодразделениеРасширеннаяПодсказка" id="113"/>
+					<ContextMenu name="СотрудникиДолжностьПоШтатномуРасписаниюКонтекстноеМеню" id="121"/>
+					<ExtendedTooltip name="СотрудникиДолжностьПоШтатномуРасписаниюРасширеннаяПодсказка" id="122"/>
 				</InputField>
-				<InputField name="СотрудникиДолжность" id="114">
-					<DataPath>Сотрудники.Должность</DataPath>
+				<InputField name="СотрудникиДолжностьПоШтатномуРасписаниюПодразделение" id="123">
+					<DataPath>Сотрудники.ДолжностьПоШтатномуРасписанию.Подразделение</DataPath>
 					<ReadOnly>true</ReadOnly>
 					<EditMode>EnterOnInput</EditMode>
 					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
 					<BackColor>web:Gainsboro</BackColor>
-					<ContextMenu name="СотрудникиДолжностьКонтекстноеМеню" id="115"/>
-					<ExtendedTooltip name="СотрудникиДолжностьРасширеннаяПодсказка" id="116"/>
+					<ContextMenu name="СотрудникиДолжностьПоШтатномуРасписаниюПодразделениеКонтекстноеМеню" id="124"/>
+					<ExtendedTooltip name="СотрудникиДолжностьПоШтатномуРасписаниюПодразделениеРасширеннаяПодсказка" id="125"/>
 				</InputField>
 				<InputField name="СотрудникиСтавка" id="117">
 					<DataPath>Сотрудники.Ставка</DataPath>
@@ -436,7 +435,134 @@
 						</v8:NumberQualifiers>
 					</Type>
 				</Column>
+				<Column name="ДолжностьПоШтатномуРасписанию" id="13">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Должность по штатному расписанию</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.ШтатноеРасписание</v8:Type>
+					</Type>
+				</Column>
 			</Columns>
 		</Attribute>
+		<ConditionalAppearance>
+			<dcsset:item>
+				<dcsset:selection>
+					<dcsset:item>
+						<dcsset:field>СотрудникиСотрудник</dcsset:field>
+					</dcsset:item>
+				</dcsset:selection>
+				<dcsset:filter>
+					<dcsset:item xsi:type="dcsset:FilterItemComparison">
+						<dcsset:left xsi:type="dcscor:Field">Сотрудники.Сотрудник</dcsset:left>
+						<dcsset:comparisonType>NotFilled</dcsset:comparisonType>
+					</dcsset:item>
+				</dcsset:filter>
+				<dcsset:appearance>
+					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+						<dcscor:parameter>ОтметкаНезаполненного</dcscor:parameter>
+						<dcscor:value xsi:type="xs:boolean">true</dcscor:value>
+					</dcscor:item>
+				</dcsset:appearance>
+			</dcsset:item>
+			<dcsset:item>
+				<dcsset:selection>
+					<dcsset:item>
+						<dcsset:field>СотрудникиВидЗанятостиКонкурсВыборы</dcsset:field>
+					</dcsset:item>
+				</dcsset:selection>
+				<dcsset:filter>
+					<dcsset:item xsi:type="dcsset:FilterItemComparison">
+						<dcsset:left xsi:type="dcscor:Field">Сотрудники.ВидЗанятостиКонкурсВыборы</dcsset:left>
+						<dcsset:comparisonType>NotFilled</dcsset:comparisonType>
+					</dcsset:item>
+				</dcsset:filter>
+				<dcsset:appearance>
+					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+						<dcscor:parameter>ОтметкаНезаполненного</dcscor:parameter>
+						<dcscor:value xsi:type="xs:boolean">true</dcscor:value>
+					</dcscor:item>
+				</dcsset:appearance>
+			</dcsset:item>
+			<dcsset:item>
+				<dcsset:selection>
+					<dcsset:item>
+						<dcsset:field>СотрудникиПодразделениеКонкурсВыборы</dcsset:field>
+					</dcsset:item>
+				</dcsset:selection>
+				<dcsset:filter>
+					<dcsset:item xsi:type="dcsset:FilterItemComparison">
+						<dcsset:left xsi:type="dcscor:Field">Сотрудники.ПодразделениеКонкурсВыборы</dcsset:left>
+						<dcsset:comparisonType>NotFilled</dcsset:comparisonType>
+					</dcsset:item>
+				</dcsset:filter>
+				<dcsset:appearance>
+					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+						<dcscor:parameter>ОтметкаНезаполненного</dcscor:parameter>
+						<dcscor:value xsi:type="xs:boolean">true</dcscor:value>
+					</dcscor:item>
+				</dcsset:appearance>
+			</dcsset:item>
+			<dcsset:item>
+				<dcsset:selection>
+					<dcsset:item>
+						<dcsset:field>СотрудникиДолжностьКонкурсВыборы</dcsset:field>
+					</dcsset:item>
+				</dcsset:selection>
+				<dcsset:filter>
+					<dcsset:item xsi:type="dcsset:FilterItemComparison">
+						<dcsset:left xsi:type="dcscor:Field">Сотрудники.ДолжностьКонкурсВыборы</dcsset:left>
+						<dcsset:comparisonType>NotFilled</dcsset:comparisonType>
+					</dcsset:item>
+				</dcsset:filter>
+				<dcsset:appearance>
+					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+						<dcscor:parameter>ОтметкаНезаполненного</dcscor:parameter>
+						<dcscor:value xsi:type="xs:boolean">true</dcscor:value>
+					</dcscor:item>
+				</dcsset:appearance>
+			</dcsset:item>
+			<dcsset:item>
+				<dcsset:selection>
+					<dcsset:item>
+						<dcsset:field>СотрудникиСтавкаКонкурсВыборы</dcsset:field>
+					</dcsset:item>
+				</dcsset:selection>
+				<dcsset:filter>
+					<dcsset:item xsi:type="dcsset:FilterItemComparison">
+						<dcsset:left xsi:type="dcscor:Field">Сотрудники.СтавкаКонкурсВыборы</dcsset:left>
+						<dcsset:comparisonType>NotFilled</dcsset:comparisonType>
+					</dcsset:item>
+				</dcsset:filter>
+				<dcsset:appearance>
+					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+						<dcscor:parameter>ОтметкаНезаполненного</dcscor:parameter>
+						<dcscor:value xsi:type="xs:boolean">true</dcscor:value>
+					</dcscor:item>
+				</dcsset:appearance>
+			</dcsset:item>
+			<dcsset:item>
+				<dcsset:selection>
+					<dcsset:item>
+						<dcsset:field>СотрудникиПричинаПрохожденияКонкурсаВыборов</dcsset:field>
+					</dcsset:item>
+				</dcsset:selection>
+				<dcsset:filter>
+					<dcsset:item xsi:type="dcsset:FilterItemComparison">
+						<dcsset:left xsi:type="dcscor:Field">Сотрудники.ПричинаПрохожденияКонкурсаВыборов</dcsset:left>
+						<dcsset:comparisonType>NotFilled</dcsset:comparisonType>
+					</dcsset:item>
+				</dcsset:filter>
+				<dcsset:appearance>
+					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+						<dcscor:parameter>ОтметкаНезаполненного</dcscor:parameter>
+						<dcscor:value xsi:type="xs:boolean">true</dcscor:value>
+					</dcscor:item>
+				</dcsset:appearance>
+			</dcsset:item>
+		</ConditionalAppearance>
 	</Attributes>
 </Form>
