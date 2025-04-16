@@ -25,6 +25,7 @@
 				<xr:Item xsi:type="xr:MDObjectRef">Role.ургюу_ЧтениеПросмотрКонкурс</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Document.ургюу_ОбъявлениеОбИстеченииСроковТрудовыхДоговоров</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Document.ургюу_СлужебнаяЗапискаКонкурс</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.ургюу_ИзбраниеПоКонкурсуВыборам</xr:Item>
 			</Content>
 		</Properties>
 		<ChildObjects/>
