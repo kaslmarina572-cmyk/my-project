@@ -262,12 +262,13 @@
 					<ContextMenu name="СотрудникиДолжностьКонтекстноеМеню" id="109"/>
 					<ExtendedTooltip name="СотрудникиДолжностьРасширеннаяПодсказка" id="110"/>
 				</InputField>
-				<InputField name="СотрудникиПодразделение" id="105">
-					<DataPath>Сотрудники.Подразделение</DataPath>
+				<InputField name="СотрудникиДолжностьПодразделение" id="133">
+					<DataPath>Сотрудники.Должность.Подразделение</DataPath>
 					<EditMode>EnterOnInput</EditMode>
 					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
-					<ContextMenu name="СотрудникиПодразделениеКонтекстноеМеню" id="106"/>
-					<ExtendedTooltip name="СотрудникиПодразделениеРасширеннаяПодсказка" id="107"/>
+					<BackColor>web:Gainsboro</BackColor>
+					<ContextMenu name="СотрудникиДолжностьПодразделениеКонтекстноеМеню" id="134"/>
+					<ExtendedTooltip name="СотрудникиДолжностьПодразделениеРасширеннаяПодсказка" id="135"/>
 				</InputField>
 				<InputField name="СотрудникиСтавка" id="111">
 					<DataPath>Сотрудники.Ставка</DataPath>
@@ -460,17 +461,6 @@
 						<v8:Type>cfg:EnumRef.ВидыЗанятости</v8:Type>
 					</Type>
 				</Column>
-				<Column name="Подразделение" id="10">
-					<Title>
-						<v8:item>
-							<v8:lang>ru</v8:lang>
-							<v8:content>Подразделение</v8:content>
-						</v8:item>
-					</Title>
-					<Type>
-						<v8:Type>cfg:CatalogRef.ПодразделенияОрганизаций</v8:Type>
-					</Type>
-				</Column>
 				<Column name="Должность" id="11">
 					<Title>
 						<v8:item>
@@ -479,7 +469,7 @@
 						</v8:item>
 					</Title>
 					<Type>
-						<v8:Type>cfg:CatalogRef.Должности</v8:Type>
+						<v8:Type>cfg:CatalogRef.ШтатноеРасписание</v8:Type>
 					</Type>
 				</Column>
 				<Column name="Ставка" id="12">
