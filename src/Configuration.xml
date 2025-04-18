@@ -87,6 +87,7 @@
 			<CommonPicture>ПиктограммыГруппСотрудников</CommonPicture>
 			<CommonPicture>Напоминание</CommonPicture>
 			<CommonPicture>ПиктограммыЭлементов</CommonPicture>
+			<CommonPicture>ЗаполнитьФорму</CommonPicture>
 			<Role>БазовыеПраваАналитикаДанных</Role>
 			<Role>ургюу_Кадры</Role>
 			<Role>ургюу_Категории</Role>
@@ -203,6 +204,7 @@
 			<Document>ургюу_ОбъявлениеОбИстеченииСроковТрудовыхДоговоров</Document>
 			<Document>ургюу_ИзбраниеПоКонкурсуВыборам</Document>
 			<Document>ургюу_НесостоявшийсяКонкурсВыборы</Document>
+			<Document>КадровыйПереводСписком</Document>
 			<Enum>ВариантыИспользованияПериодаНачисления</Enum>
 			<Enum>ВидыДоговоровССотрудниками</Enum>
 			<Enum>ВидыЗанятости</Enum>
@@ -254,6 +256,8 @@
 			<InformationRegister>СотрудникиОсвободившиеСтавкиВОрганизациях</InformationRegister>
 			<InformationRegister>ШтатноеРасписаниеОрганизаций</InformationRegister>
 			<InformationRegister>ургюу_ОбъявлениеКонкурса</InformationRegister>
+			<InformationRegister>ургюу_ИзбранныеСотрудники</InformationRegister>
+			<InformationRegister>ургюу_ЗаявленияПоКонкурсу</InformationRegister>
 			<AccumulationRegister>БронированиеШтатныхЕдиницОрганизаций</AccumulationRegister>
 			<ChartOfCharacteristicTypes>ДополнительныеРеквизитыИСведения</ChartOfCharacteristicTypes>
 			<ChartOfCharacteristicTypes>ургюу_Константы</ChartOfCharacteristicTypes>
