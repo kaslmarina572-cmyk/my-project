@@ -252,6 +252,13 @@
 					<ContextMenu name="СотрудникиФизическоеЛицоКонтекстноеМеню" id="127"/>
 					<ExtendedTooltip name="СотрудникиФизическоеЛицоРасширеннаяПодсказка" id="128"/>
 				</InputField>
+				<InputField name="СотрудникиСотрудник" id="139">
+					<DataPath>Объект.Сотрудники.Сотрудник</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="СотрудникиСотрудникКонтекстноеМеню" id="140"/>
+					<ExtendedTooltip name="СотрудникиСотрудникРасширеннаяПодсказка" id="141"/>
+				</InputField>
 				<InputField name="СотрудникиПричинаПрохожденияКонкурсаВыборов" id="96">
 					<DataPath>Объект.Сотрудники.ПричинаПрохожденияКонкурсаВыборов</DataPath>
 					<EditMode>EnterOnInput</EditMode>

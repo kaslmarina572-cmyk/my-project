@@ -412,7 +412,6 @@
 		</Attribute>
 	</Attributes>
 	<Commands>
-		<Command name="ПриказОПризнанииКонкурсаНесостоявшимся" id="10"/>
 		<Command name="Заполнить" id="25"/>
 	</Commands>
 </Form>
