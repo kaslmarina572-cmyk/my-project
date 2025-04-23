@@ -28,10 +28,415 @@
 			<Name>КадровыйПереводСписком</Name>
 			<Comment/>
 			<ExtendedConfigurationObject>828c9cae-7dc7-48a2-af26-a9ceeabd120c</ExtendedConfigurationObject>
+			<NumberType>String</NumberType>
+			<NumberLength>11</NumberLength>
+			<NumberAllowedLength>Variable</NumberAllowedLength>
 			<RegisterRecords>
 				<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.ургюу_ИзбранныеСотрудники</xr:Item>
 			</RegisterRecords>
 		</Properties>
-		<ChildObjects/>
+		<ChildObjects>
+			<Attribute uuid="3ad93e61-adce-473f-a28d-2b1706d44d80">
+				<Properties>
+					<Name>ургюу_ИзбраниеПоКонкурсуВыборам</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Избрание по конкурсу</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+					<Type>
+						<v8:Type>cfg:DocumentRef.ургюу_ИзбраниеПоКонкурсуВыборам</v8:Type>
+					</Type>
+					<PasswordMode>false</PasswordMode>
+					<Format/>
+					<EditFormat/>
+					<ToolTip/>
+					<MarkNegatives>false</MarkNegatives>
+					<Mask/>
+					<MultiLine>false</MultiLine>
+					<ExtendedEdit>false</ExtendedEdit>
+					<MinValue xsi:nil="true"/>
+					<MaxValue xsi:nil="true"/>
+					<FillFromFillingValue>false</FillFromFillingValue>
+					<FillValue xsi:nil="true"/>
+					<FillChecking>DontCheck</FillChecking>
+					<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
+					<ChoiceParameterLinks/>
+					<ChoiceParameters/>
+					<QuickChoice>Auto</QuickChoice>
+					<CreateOnInput>Auto</CreateOnInput>
+					<ChoiceForm/>
+					<LinkByType/>
+					<ChoiceHistoryOnInput>Auto</ChoiceHistoryOnInput>
+					<Indexing>DontIndex</Indexing>
+					<FullTextSearch>Use</FullTextSearch>
+					<DataHistory>Use</DataHistory>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="ac0cc760-6d39-4742-a4af-381aa54fb40e">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>СерияВторогоДокументаОснования</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>11cd955a-8f06-41b8-894c-6d093646f8ce</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>20</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="ddd29598-291e-42b1-8703-2967dbca7a4a">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ОснованиеПредставителяНанимателя</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>a0c839ca-e73f-4898-8bd1-79c52754c43c</ExtendedConfigurationObject>
+					<Type>
+						<v8:TypeSet>cfg:DefinedType.ОснованиеПодписи</v8:TypeSet>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="e205f9a9-3bba-4c63-b481-114854463a8c">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>НомерПриказа</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>242c4469-7eb1-4bc1-8f76-143f3968717e</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>50</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="713c1c42-2b9d-4cc9-ba09-5ab035d44f44">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ВидДоговора</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>79f83955-82b2-47cf-9e36-287ccb49d6f4</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:EnumRef.ВидыДоговоровССотрудниками</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="7ac5c585-2f14-47be-9421-6c0517732824">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>БронированиеПозиции</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>6b03f6c5-25bf-49cf-99fc-d14e7094078c</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="6a0c55c0-9a10-4b08-b9fd-3402a425456b">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Организация</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>652f6ac3-c39f-48e2-925b-0530ba220be9</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:CatalogRef.Организации</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="9457b2c1-4f7b-4a2c-9ed1-e42ceb10e48a">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>НаименованиеДокумента</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>729b1feb-3bae-4022-a384-9f5e55562c84</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>150</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="39b70203-c605-41bc-97b1-b667c1b7c493">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>НаименованиеВторогоДокументаОснования</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>1238529f-2c7b-4163-b2b6-9e69e51c5835</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>150</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="caab2f8d-9dc3-49b7-9a02-d9e4987ff1b3">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ДатаВторогоДокументаОснования</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>21f43b3d-712f-4672-8cd3-91ae89b72a89</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:dateTime</v8:Type>
+						<v8:DateQualifiers>
+							<v8:DateFractions>Date</v8:DateFractions>
+						</v8:DateQualifiers>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="d9229a72-4fde-4ae6-bf7f-549785b9c864">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>НомерВторогоДокументаОснования</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>a90824a1-ab8a-41bd-b479-7db9f4c0d106</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>50</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="80b2b17e-eefb-4f6e-853f-8ce88ee22422">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Комментарий</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>d851e614-3abe-4097-8f81-34790294c404</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="73e4dd05-4049-4f60-ad3d-9dcd372cf552">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Ответственный</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>f586f29e-a5f8-492c-a9e8-3b5577c4df1f</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:CatalogRef.Пользователи</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Form>ФормаДокумента</Form>
+			<TabularSection uuid="4ab52706-f5dc-451e-b8ac-e1b748f8f937">
+				<InternalInfo>
+					<xr:GeneratedType name="DocumentTabularSection.КадровыйПереводСписком.Сотрудники" category="TabularSection">
+						<xr:TypeId>c07b0f88-cfdd-4878-90a8-c793e8ed81ff</xr:TypeId>
+						<xr:ValueId>fe4cbeeb-d6da-4dfd-a672-b65b8922e198</xr:ValueId>
+					</xr:GeneratedType>
+					<xr:GeneratedType name="DocumentTabularSectionRow.КадровыйПереводСписком.Сотрудники" category="TabularSectionRow">
+						<xr:TypeId>c2dd3f45-be11-45af-9644-6d71f516b264</xr:TypeId>
+						<xr:ValueId>ec9b4a91-b233-4c1b-a6bd-9cf3e00061d0</xr:ValueId>
+					</xr:GeneratedType>
+				</InternalInfo>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Сотрудники</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>6c97999a-9333-4f70-98e3-89b5b25ba352</ExtendedConfigurationObject>
+				</Properties>
+				<ChildObjects>
+					<Attribute uuid="20147790-e7df-42c3-9fd0-30bd8ff55b7b">
+						<InternalInfo/>
+						<Properties>
+							<ObjectBelonging>Adopted</ObjectBelonging>
+							<Name>Сотрудник</Name>
+							<Comment/>
+							<ExtendedConfigurationObject>80e32623-2c08-4337-8c32-48a639d6cf3d</ExtendedConfigurationObject>
+							<Type>
+								<v8:Type>cfg:CatalogRef.Сотрудники</v8:Type>
+							</Type>
+						</Properties>
+					</Attribute>
+					<Attribute uuid="67d3c3ee-ec00-4b44-926b-ad58ffd8f616">
+						<InternalInfo/>
+						<Properties>
+							<ObjectBelonging>Adopted</ObjectBelonging>
+							<Name>ОбособленноеПодразделение</Name>
+							<Comment/>
+							<ExtendedConfigurationObject>8532ad38-5935-4c90-aa5f-26f0b6f663d0</ExtendedConfigurationObject>
+							<Type>
+								<v8:Type>cfg:CatalogRef.Организации</v8:Type>
+							</Type>
+						</Properties>
+					</Attribute>
+					<Attribute uuid="80dadf30-e4a4-4311-af8d-b295a15449ce">
+						<InternalInfo/>
+						<Properties>
+							<ObjectBelonging>Adopted</ObjectBelonging>
+							<Name>Подразделение</Name>
+							<Comment/>
+							<ExtendedConfigurationObject>8dec29cb-e130-41a3-970f-d75d590cf834</ExtendedConfigurationObject>
+							<Type>
+								<v8:Type>cfg:CatalogRef.ПодразделенияОрганизаций</v8:Type>
+							</Type>
+						</Properties>
+					</Attribute>
+					<Attribute uuid="64761d47-8753-43f1-b841-e6013d164e6b">
+						<InternalInfo/>
+						<Properties>
+							<ObjectBelonging>Adopted</ObjectBelonging>
+							<Name>Должность</Name>
+							<Comment/>
+							<ExtendedConfigurationObject>06c03a68-29b8-468b-bbec-64e30b165328</ExtendedConfigurationObject>
+							<Type>
+								<v8:Type>cfg:CatalogRef.Должности</v8:Type>
+							</Type>
+						</Properties>
+					</Attribute>
+					<Attribute uuid="41d942a2-801c-4589-8ac9-33ee459707dc">
+						<InternalInfo/>
+						<Properties>
+							<ObjectBelonging>Adopted</ObjectBelonging>
+							<Name>ДатаНачала</Name>
+							<Comment/>
+							<ExtendedConfigurationObject>714471c2-168e-4423-b1fa-b76154f125b4</ExtendedConfigurationObject>
+							<Type>
+								<v8:Type>xs:dateTime</v8:Type>
+								<v8:DateQualifiers>
+									<v8:DateFractions>Date</v8:DateFractions>
+								</v8:DateQualifiers>
+							</Type>
+						</Properties>
+					</Attribute>
+					<Attribute uuid="d3b37f5f-a188-41b3-b278-fab74decbe8c">
+						<InternalInfo/>
+						<Properties>
+							<ObjectBelonging>Adopted</ObjectBelonging>
+							<Name>ДолжностьПоШтатномуРасписанию</Name>
+							<Comment/>
+							<ExtendedConfigurationObject>c24fd302-6613-4653-959d-537e766b3217</ExtendedConfigurationObject>
+							<Type>
+								<v8:Type>cfg:CatalogRef.ШтатноеРасписание</v8:Type>
+							</Type>
+						</Properties>
+					</Attribute>
+					<Attribute uuid="13683a25-b14d-419d-8360-e6408359b6e4">
+						<InternalInfo/>
+						<Properties>
+							<ObjectBelonging>Adopted</ObjectBelonging>
+							<Name>ДатаОкончания</Name>
+							<Comment/>
+							<ExtendedConfigurationObject>5b1d0601-c812-446a-b318-25ab3a15897a</ExtendedConfigurationObject>
+							<Type>
+								<v8:Type>xs:dateTime</v8:Type>
+								<v8:DateQualifiers>
+									<v8:DateFractions>Date</v8:DateFractions>
+								</v8:DateQualifiers>
+							</Type>
+						</Properties>
+					</Attribute>
+					<Attribute uuid="11b34aca-5f7d-4830-b091-c609c3861205">
+						<InternalInfo/>
+						<Properties>
+							<ObjectBelonging>Adopted</ObjectBelonging>
+							<Name>ВидЗанятости</Name>
+							<Comment/>
+							<ExtendedConfigurationObject>4ea67d73-1635-413e-850d-6d4fc13cf498</ExtendedConfigurationObject>
+							<Type>
+								<v8:Type>cfg:EnumRef.ВидыЗанятости</v8:Type>
+							</Type>
+						</Properties>
+					</Attribute>
+					<Attribute uuid="0e369f30-62e2-423f-aa36-922c4c8ef67a">
+						<InternalInfo/>
+						<Properties>
+							<ObjectBelonging>Adopted</ObjectBelonging>
+							<Name>ГрафикРаботы</Name>
+							<Comment/>
+							<ExtendedConfigurationObject>f84c8be2-1818-40ca-bdb1-e4054c383323</ExtendedConfigurationObject>
+							<Type>
+								<v8:Type>cfg:CatalogRef.ГрафикиРаботыСотрудников</v8:Type>
+							</Type>
+						</Properties>
+					</Attribute>
+					<Attribute uuid="1e0abf06-5951-4601-8f46-e69b89955d58">
+						<InternalInfo/>
+						<Properties>
+							<ObjectBelonging>Adopted</ObjectBelonging>
+							<Name>ИзменитьСведенияОДоговореКонтракте</Name>
+							<Comment/>
+							<ExtendedConfigurationObject>02eda43d-496a-4cbb-b170-7db40c4cf08b</ExtendedConfigurationObject>
+							<Type>
+								<v8:Type>xs:boolean</v8:Type>
+							</Type>
+						</Properties>
+					</Attribute>
+					<Attribute uuid="a85da932-ef22-4af7-87b9-cdf48ae36708">
+						<InternalInfo/>
+						<Properties>
+							<ObjectBelonging>Adopted</ObjectBelonging>
+							<Name>ДатаЗавершенияТрудовогоДоговора</Name>
+							<Comment/>
+							<ExtendedConfigurationObject>2064d503-0150-47ea-8d28-3a5726590f02</ExtendedConfigurationObject>
+							<Type>
+								<v8:Type>xs:dateTime</v8:Type>
+								<v8:DateQualifiers>
+									<v8:DateFractions>Date</v8:DateFractions>
+								</v8:DateQualifiers>
+							</Type>
+						</Properties>
+					</Attribute>
+					<Attribute uuid="958a4cd1-a50a-4c92-81cc-40e7f2dd8c40">
+						<InternalInfo/>
+						<Properties>
+							<ObjectBelonging>Adopted</ObjectBelonging>
+							<Name>ФизическоеЛицо</Name>
+							<Comment/>
+							<ExtendedConfigurationObject>46fa26d0-3c66-4d83-b70e-58282c79963f</ExtendedConfigurationObject>
+							<Type>
+								<v8:Type>cfg:CatalogRef.ФизическиеЛица</v8:Type>
+							</Type>
+						</Properties>
+					</Attribute>
+					<Attribute uuid="7fe784b7-160f-4d01-b3b2-9ed4df6d8a59">
+						<InternalInfo/>
+						<Properties>
+							<ObjectBelonging>Adopted</ObjectBelonging>
+							<Name>КоличествоСтавок</Name>
+							<Comment/>
+							<ExtendedConfigurationObject>11413651-4c29-44f5-997b-6d2656acf09d</ExtendedConfigurationObject>
+							<Type>
+								<v8:Type>xs:decimal</v8:Type>
+								<v8:NumberQualifiers>
+									<v8:Digits>22</v8:Digits>
+									<v8:FractionDigits>20</v8:FractionDigits>
+									<v8:AllowedSign>Nonnegative</v8:AllowedSign>
+								</v8:NumberQualifiers>
+							</Type>
+						</Properties>
+					</Attribute>
+				</ChildObjects>
+			</TabularSection>
+		</ChildObjects>
 	</Document>
 </MetaDataObject>
