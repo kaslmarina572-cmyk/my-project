@@ -113,6 +113,7 @@
 			<CommonModule>ФизическиеЛицаЗарплатаКадрыКлиентСервер</CommonModule>
 			<CommonModule>ЭлектронныеТрудовыеКнижки</CommonModule>
 			<CommonModule>ургюу_ОбщегоНазначения</CommonModule>
+			<CommonModule>КадровыйУчетКлиентСервер</CommonModule>
 			<EventSubscription>ЗаписатьВерсиюДокументаЗарплатаКадрыРасширенная</EventSubscription>
 			<SettingsStorage>ХранилищеВариантовОтчетов</SettingsStorage>
 			<DefinedType>ВладелецПрисоединенныхФайлов</DefinedType>
@@ -124,6 +125,7 @@
 			<DefinedType>ТерриторияВыполненияРаботВОрганизации</DefinedType>
 			<DefinedType>ОбъектСНастраиваемымПорядком</DefinedType>
 			<Constant>СтруктураПредприятияНеСоответствуетСтруктуреЮридическихЛиц</Constant>
+			<CommonForm>ВводКоличестваСтавок</CommonForm>
 			<Catalog>ВидыВычетовНДФЛ</Catalog>
 			<Catalog>ВидыДокументовОбОбразовании</Catalog>
 			<Catalog>ВидыИспользованияРабочегоВремени</Catalog>
