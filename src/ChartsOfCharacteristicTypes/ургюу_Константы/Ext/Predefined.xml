@@ -36,6 +36,24 @@
 		</Type>
 		<IsFolder>false</IsFolder>
 	</Item>
+	<Item id="29be1805-ede0-415d-abdc-39a5e0b1e019">
+		<Name>КатегорияНР</Name>
+		<Code>000000013</Code>
+		<Description>Категория НР</Description>
+		<Type>
+			<v8:Type xmlns:d4p1="http://v8.1c.ru/8.1/data/enterprise/current-config">d4p1:CatalogRef.ургюу_Константы</v8:Type>
+		</Type>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="c9d5d167-f17a-4718-aacd-5393cf7d89af">
+		<Name>КатегорияППС</Name>
+		<Code>000000012</Code>
+		<Description>Категория ППС</Description>
+		<Type>
+			<v8:Type xmlns:d4p1="http://v8.1c.ru/8.1/data/enterprise/current-config">d4p1:CatalogRef.ургюу_Константы</v8:Type>
+		</Type>
+		<IsFolder>false</IsFolder>
+	</Item>
 	<Item id="14a670bb-4888-41e1-819f-9d6035c468b7">
 		<Name>НачислениеОклад</Name>
 		<Code>000000007</Code>

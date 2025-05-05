@@ -213,8 +213,13 @@
 					<DataPath>Сотрудники.ДолжностьКонкурсВыборы</DataPath>
 					<EditMode>EnterOnInput</EditMode>
 					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ChoiceHistoryOnInput>DontUse</ChoiceHistoryOnInput>
 					<ContextMenu name="СотрудникиДолжностьКонкурсВыборыКонтекстноеМеню" id="97"/>
 					<ExtendedTooltip name="СотрудникиДолжностьКонкурсВыборыРасширеннаяПодсказка" id="98"/>
+					<Events>
+						<Event name="AutoComplete">СотрудникиДолжностьКонкурсВыборыАвтоПодбор</Event>
+						<Event name="StartChoice">СотрудникиДолжностьКонкурсВыборыНачалоВыбора</Event>
+					</Events>
 				</InputField>
 				<InputField name="СотрудникиСтавкаКонкурсВыборы" id="99">
 					<DataPath>Сотрудники.СтавкаКонкурсВыборы</DataPath>
