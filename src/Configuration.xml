@@ -101,6 +101,7 @@
 			<Role>ургюу_ЧтениеПросмотрВидыОперацийПоИзменениюШтатногоРасписания</Role>
 			<Role>ургюу_ДобавлениеИзменениеКонкурс</Role>
 			<Role>ургюу_ЧтениеПросмотрКонкурс</Role>
+			<Role>ургюу_ИзменениеСлужебнойЗапискиФЭУ</Role>
 			<CommonModule>ЗарплатаКадры</CommonModule>
 			<CommonModule>РасчетЗарплатыРасширенныйКлиент</CommonModule>
 			<CommonModule>СтатистикаПерсоналаРасширенный</CommonModule>
@@ -260,6 +261,7 @@
 			<InformationRegister>ургюу_ОбъявлениеКонкурса</InformationRegister>
 			<InformationRegister>ургюу_ИзбранныеСотрудники</InformationRegister>
 			<InformationRegister>ургюу_ЗаявленияПоКонкурсу</InformationRegister>
+			<InformationRegister>ургюу_ОснованиеОбъявлениеКонкурса</InformationRegister>
 			<AccumulationRegister>БронированиеШтатныхЕдиницОрганизаций</AccumulationRegister>
 			<ChartOfCharacteristicTypes>ДополнительныеРеквизитыИСведения</ChartOfCharacteristicTypes>
 			<ChartOfCharacteristicTypes>ургюу_Константы</ChartOfCharacteristicTypes>
