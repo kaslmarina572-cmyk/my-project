@@ -213,15 +213,14 @@
 				</UsualGroup>
 			</ChildItems>
 		</UsualGroup>
-		<Table name="Сотрудники" id="105">
-			<Representation>List</Representation>
+		<Table name="Сотрудники" id="136">
 			<AutoInsertNewRow>true</AutoInsertNewRow>
 			<EnableStartDrag>true</EnableStartDrag>
 			<EnableDrag>true</EnableDrag>
-			<DataPath>Сотрудники</DataPath>
+			<DataPath>Объект.Сотрудники</DataPath>
 			<RowFilter xsi:nil="true"/>
-			<ContextMenu name="СотрудникиКонтекстноеМеню" id="106"/>
-			<AutoCommandBar name="СотрудникиКоманднаяПанель" id="107">
+			<ContextMenu name="СотрудникиКонтекстноеМеню" id="137"/>
+			<AutoCommandBar name="СотрудникиКоманднаяПанель" id="138">
 				<ChildItems>
 					<Button name="СотрудникиЗаполнить" id="103">
 						<Type>CommandBarButton</Type>
@@ -230,81 +229,95 @@
 					</Button>
 				</ChildItems>
 			</AutoCommandBar>
-			<ExtendedTooltip name="СотрудникиРасширеннаяПодсказка" id="108"/>
-			<SearchStringAddition name="СотрудникиСтрокаПоиска" id="109">
+			<ExtendedTooltip name="СотрудникиРасширеннаяПодсказка" id="139"/>
+			<SearchStringAddition name="СотрудникиСтрокаПоиска" id="140">
 				<AdditionSource>
 					<Item>Сотрудники</Item>
 					<Type>SearchStringRepresentation</Type>
 				</AdditionSource>
-				<ContextMenu name="СотрудникиСтрокаПоискаКонтекстноеМеню" id="110"/>
-				<ExtendedTooltip name="СотрудникиСтрокаПоискаРасширеннаяПодсказка" id="111"/>
+				<ContextMenu name="СотрудникиСтрокаПоискаКонтекстноеМеню" id="141"/>
+				<ExtendedTooltip name="СотрудникиСтрокаПоискаРасширеннаяПодсказка" id="142"/>
 			</SearchStringAddition>
-			<ViewStatusAddition name="СотрудникиСостояниеПросмотра" id="112">
+			<ViewStatusAddition name="СотрудникиСостояниеПросмотра" id="143">
 				<AdditionSource>
 					<Item>Сотрудники</Item>
 					<Type>ViewStatusRepresentation</Type>
 				</AdditionSource>
-				<ContextMenu name="СотрудникиСостояниеПросмотраКонтекстноеМеню" id="113"/>
-				<ExtendedTooltip name="СотрудникиСостояниеПросмотраРасширеннаяПодсказка" id="114"/>
+				<ContextMenu name="СотрудникиСостояниеПросмотраКонтекстноеМеню" id="144"/>
+				<ExtendedTooltip name="СотрудникиСостояниеПросмотраРасширеннаяПодсказка" id="145"/>
 			</ViewStatusAddition>
-			<SearchControlAddition name="СотрудникиУправлениеПоиском" id="115">
+			<SearchControlAddition name="СотрудникиУправлениеПоиском" id="146">
 				<AdditionSource>
 					<Item>Сотрудники</Item>
 					<Type>SearchControl</Type>
 				</AdditionSource>
-				<ContextMenu name="СотрудникиУправлениеПоискомКонтекстноеМеню" id="116"/>
-				<ExtendedTooltip name="СотрудникиУправлениеПоискомРасширеннаяПодсказка" id="117"/>
+				<ContextMenu name="СотрудникиУправлениеПоискомКонтекстноеМеню" id="147"/>
+				<ExtendedTooltip name="СотрудникиУправлениеПоискомРасширеннаяПодсказка" id="148"/>
 			</SearchControlAddition>
-			<Events>
-				<Event name="AfterDeleteRow">СотрудникиПослеУдаления</Event>
-			</Events>
 			<ChildItems>
-				<InputField name="СотрудникиСотрудник" id="118">
-					<DataPath>Сотрудники.Сотрудник</DataPath>
+				<LabelField name="СотрудникиНомерСтроки" id="149">
+					<DataPath>Объект.Сотрудники.LineNumber</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="СотрудникиНомерСтрокиКонтекстноеМеню" id="150"/>
+					<ExtendedTooltip name="СотрудникиНомерСтрокиРасширеннаяПодсказка" id="151"/>
+				</LabelField>
+				<InputField name="СотрудникиСотрудник" id="152">
+					<DataPath>Объект.Сотрудники.Сотрудник</DataPath>
 					<EditMode>EnterOnInput</EditMode>
 					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
-					<ContextMenu name="СотрудникиСотрудникКонтекстноеМеню" id="119"/>
-					<ExtendedTooltip name="СотрудникиСотрудникРасширеннаяПодсказка" id="120"/>
+					<ContextMenu name="СотрудникиСотрудникКонтекстноеМеню" id="153"/>
+					<ExtendedTooltip name="СотрудникиСотрудникРасширеннаяПодсказка" id="154"/>
 					<Events>
 						<Event name="OnChange">СотрудникиПриИзменении</Event>
 					</Events>
 				</InputField>
-				<InputField name="СотрудникиВидЗанятости" id="124">
-					<DataPath>Сотрудники.ВидЗанятости</DataPath>
+				<InputField name="СотрудникиВидЗанятости" id="161">
+					<DataPath>Объект.Сотрудники.ВидЗанятости</DataPath>
 					<ReadOnly>true</ReadOnly>
 					<EditMode>EnterOnInput</EditMode>
 					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
 					<BackColor>web:Gainsboro</BackColor>
-					<ContextMenu name="СотрудникиВидЗанятостиКонтекстноеМеню" id="125"/>
-					<ExtendedTooltip name="СотрудникиВидЗанятостиРасширеннаяПодсказка" id="126"/>
+					<ContextMenu name="СотрудникиВидЗанятостиКонтекстноеМеню" id="162"/>
+					<ExtendedTooltip name="СотрудникиВидЗанятостиРасширеннаяПодсказка" id="163"/>
 				</InputField>
-				<InputField name="СотрудникиПодразделение" id="127">
-					<DataPath>Сотрудники.Подразделение</DataPath>
+				<LabelField name="СотрудникиДолжностьПоШтатномуРасписаниюПодразделение" id="167">
+					<DataPath>Объект.Сотрудники.ДолжностьПоШтатномуРасписанию.Подразделение</DataPath>
+					<ReadOnly>true</ReadOnly>
+					<EditMode>EnterOnInput</EditMode>
+					<BackColor>web:Gainsboro</BackColor>
+					<ContextMenu name="СотрудникиДолжностьПоШтатномуРасписаниюПодразделениеКонтекстноеМеню" id="168"/>
+					<ExtendedTooltip name="СотрудникиДолжностьПоШтатномуРасписаниюПодразделениеРасширеннаяПодсказка" id="169"/>
+				</LabelField>
+				<InputField name="СотрудникиДолжностьПоШтатномуРасписанию" id="158">
+					<DataPath>Объект.Сотрудники.ДолжностьПоШтатномуРасписанию</DataPath>
+					<ReadOnly>true</ReadOnly>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Должность</v8:content>
+						</v8:item>
+					</Title>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<BackColor>web:Gainsboro</BackColor>
+					<ContextMenu name="СотрудникиДолжностьПоШтатномуРасписаниюКонтекстноеМеню" id="159"/>
+					<ExtendedTooltip name="СотрудникиДолжностьПоШтатномуРасписаниюРасширеннаяПодсказка" id="160"/>
+				</InputField>
+				<InputField name="СотрудникиКоличествоСтавок" id="164">
+					<DataPath>Объект.Сотрудники.КоличествоСтавок</DataPath>
 					<ReadOnly>true</ReadOnly>
 					<EditMode>EnterOnInput</EditMode>
 					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
 					<BackColor>web:Gainsboro</BackColor>
-					<ContextMenu name="СотрудникиПодразделениеКонтекстноеМеню" id="128"/>
-					<ExtendedTooltip name="СотрудникиПодразделениеРасширеннаяПодсказка" id="129"/>
+					<ContextMenu name="СотрудникиКоличествоСтавокКонтекстноеМеню" id="165"/>
+					<ExtendedTooltip name="СотрудникиКоличествоСтавокРасширеннаяПодсказка" id="166"/>
 				</InputField>
-				<InputField name="СотрудникиДолжность" id="130">
-					<DataPath>Сотрудники.Должность</DataPath>
-					<ReadOnly>true</ReadOnly>
+				<InputField name="СотрудникиДатаИстеченияСрокаТрудовогоДоговора" id="155">
+					<DataPath>Объект.Сотрудники.ДатаИстеченияСрокаТрудовогоДоговора</DataPath>
 					<EditMode>EnterOnInput</EditMode>
 					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
-					<BackColor>web:Gainsboro</BackColor>
-					<ContextMenu name="СотрудникиДолжностьКонтекстноеМеню" id="131"/>
-					<ExtendedTooltip name="СотрудникиДолжностьРасширеннаяПодсказка" id="132"/>
-				</InputField>
-				<InputField name="СотрудникиДатаИстеченияСрокаТрудовогоДоговора" id="121">
-					<DataPath>Сотрудники.ДатаИстеченияСрокаТрудовогоДоговора</DataPath>
-					<EditMode>EnterOnInput</EditMode>
-					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
-					<ContextMenu name="СотрудникиДатаИстеченияСрокаТрудовогоДоговораКонтекстноеМеню" id="122"/>
-					<ExtendedTooltip name="СотрудникиДатаИстеченияСрокаТрудовогоДоговораРасширеннаяПодсказка" id="123"/>
-					<Events>
-						<Event name="OnChange">СотрудникиДатаИстеченияСрокаТрудовогоДоговораПриИзменении</Event>
-					</Events>
+					<ContextMenu name="СотрудникиДатаИстеченияСрокаТрудовогоДоговораКонтекстноеМеню" id="156"/>
+					<ExtendedTooltip name="СотрудникиДатаИстеченияСрокаТрудовогоДоговораРасширеннаяПодсказка" id="157"/>
 				</InputField>
 			</ChildItems>
 		</Table>
@@ -374,77 +387,6 @@
 				<v8:Type>v8:StandardPeriod</v8:Type>
 			</Type>
 			<SavedData>true</SavedData>
-		</Attribute>
-		<Attribute name="Сотрудники" id="2">
-			<Title>
-				<v8:item>
-					<v8:lang>ru</v8:lang>
-					<v8:content>Сотрудники</v8:content>
-				</v8:item>
-			</Title>
-			<Type>
-				<v8:Type>v8:ValueTable</v8:Type>
-			</Type>
-			<Columns>
-				<Column name="Сотрудник" id="1">
-					<Title>
-						<v8:item>
-							<v8:lang>ru</v8:lang>
-							<v8:content>Сотрудник</v8:content>
-						</v8:item>
-					</Title>
-					<Type>
-						<v8:Type>cfg:CatalogRef.Сотрудники</v8:Type>
-					</Type>
-				</Column>
-				<Column name="ДатаИстеченияСрокаТрудовогоДоговора" id="2">
-					<Title>
-						<v8:item>
-							<v8:lang>ru</v8:lang>
-							<v8:content>Дата истечения срока трудового договора</v8:content>
-						</v8:item>
-					</Title>
-					<Type>
-						<v8:Type>xs:dateTime</v8:Type>
-						<v8:DateQualifiers>
-							<v8:DateFractions>Date</v8:DateFractions>
-						</v8:DateQualifiers>
-					</Type>
-				</Column>
-				<Column name="ВидЗанятости" id="3">
-					<Title>
-						<v8:item>
-							<v8:lang>ru</v8:lang>
-							<v8:content>Вид занятости</v8:content>
-						</v8:item>
-					</Title>
-					<Type>
-						<v8:Type>cfg:EnumRef.ВидыЗанятости</v8:Type>
-					</Type>
-				</Column>
-				<Column name="Подразделение" id="4">
-					<Title>
-						<v8:item>
-							<v8:lang>ru</v8:lang>
-							<v8:content>Подразделение</v8:content>
-						</v8:item>
-					</Title>
-					<Type>
-						<v8:Type>cfg:CatalogRef.ПодразделенияОрганизаций</v8:Type>
-					</Type>
-				</Column>
-				<Column name="Должность" id="5">
-					<Title>
-						<v8:item>
-							<v8:lang>ru</v8:lang>
-							<v8:content>Должность</v8:content>
-						</v8:item>
-					</Title>
-					<Type>
-						<v8:Type>cfg:CatalogRef.Должности</v8:Type>
-					</Type>
-				</Column>
-			</Columns>
 		</Attribute>
 	</Attributes>
 	<Commands>
