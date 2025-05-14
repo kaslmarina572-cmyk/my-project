@@ -1262,6 +1262,7 @@
 				</ChildObjects>
 			</TabularSection>
 			<Template>СхемаКомпоновкиДанных</Template>
+			<Template>СхемаКомпоновкиДанныхПоЗанятымСтавкам</Template>
 		</ChildObjects>
 	</Document>
 </MetaDataObject>
