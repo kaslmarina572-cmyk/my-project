@@ -156,6 +156,7 @@
 			<ExtendedTooltip name="НаименованиеДляЗаписейОТрудовойДеятельностиРасширеннаяПодсказка" id="340"/>
 		</InputField>
 		<UsualGroup name="Группа1" id="435">
+			<Group>AlwaysHorizontal</Group>
 			<ExtendedTooltip name="Группа1РасширеннаяПодсказка" id="436"/>
 			<ChildItems>
 				<InputField name="ТрудоваяФункция" id="335">
@@ -168,6 +169,12 @@
 					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
 					<ContextMenu name="КатегорияПерсоналаКонтекстноеМеню" id="433"/>
 					<ExtendedTooltip name="КатегорияПерсоналаРасширеннаяПодсказка" id="434"/>
+				</InputField>
+				<InputField name="ургюу_ВидИзбрания" id="446">
+					<DataPath>Объект.ургюу_ВидИзбрания</DataPath>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ургюу_ВидИзбранияКонтекстноеМеню" id="447"/>
+					<ExtendedTooltip name="ургюу_ВидИзбранияРасширеннаяПодсказка" id="448"/>
 				</InputField>
 			</ChildItems>
 		</UsualGroup>

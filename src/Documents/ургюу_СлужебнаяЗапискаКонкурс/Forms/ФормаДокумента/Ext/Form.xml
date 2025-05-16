@@ -8,6 +8,7 @@
 	<RepostOnWrite>true</RepostOnWrite>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
 	<Events>
+		<Event name="AfterWrite">ПослеЗаписи</Event>
 		<Event name="OnReadAtServer">ПриЧтенииНаСервере</Event>
 		<Event name="OnOpen">ПриОткрытии</Event>
 		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
@@ -97,145 +98,230 @@
 			<ShowTitle>false</ShowTitle>
 			<ExtendedTooltip name="ПодписиГруппаРасширеннаяПодсказка" id="53"/>
 		</UsualGroup>
-		<Table name="Сотрудники" id="71">
+		<Table name="Сотрудники" id="138">
 			<Representation>List</Representation>
 			<AutoInsertNewRow>true</AutoInsertNewRow>
 			<EnableStartDrag>true</EnableStartDrag>
 			<EnableDrag>true</EnableDrag>
-			<DataPath>Сотрудники</DataPath>
+			<DataPath>Объект.Сотрудники</DataPath>
 			<RowFilter xsi:nil="true"/>
-			<ContextMenu name="СотрудникиКонтекстноеМеню" id="72"/>
-			<AutoCommandBar name="СотрудникиКоманднаяПанель" id="73"/>
-			<ExtendedTooltip name="СотрудникиРасширеннаяПодсказка" id="74"/>
-			<SearchStringAddition name="СотрудникиСтрокаПоиска" id="75">
+			<ContextMenu name="СотрудникиКонтекстноеМеню" id="139"/>
+			<AutoCommandBar name="СотрудникиКоманднаяПанель" id="140"/>
+			<ExtendedTooltip name="СотрудникиРасширеннаяПодсказка" id="141"/>
+			<SearchStringAddition name="СотрудникиСтрокаПоиска" id="142">
 				<AdditionSource>
 					<Item>Сотрудники</Item>
 					<Type>SearchStringRepresentation</Type>
 				</AdditionSource>
-				<ContextMenu name="СотрудникиСтрокаПоискаКонтекстноеМеню" id="76"/>
-				<ExtendedTooltip name="СотрудникиСтрокаПоискаРасширеннаяПодсказка" id="77"/>
+				<ContextMenu name="СотрудникиСтрокаПоискаКонтекстноеМеню" id="143"/>
+				<ExtendedTooltip name="СотрудникиСтрокаПоискаРасширеннаяПодсказка" id="144"/>
 			</SearchStringAddition>
-			<ViewStatusAddition name="СотрудникиСостояниеПросмотра" id="78">
+			<ViewStatusAddition name="СотрудникиСостояниеПросмотра" id="145">
 				<AdditionSource>
 					<Item>Сотрудники</Item>
 					<Type>ViewStatusRepresentation</Type>
 				</AdditionSource>
-				<ContextMenu name="СотрудникиСостояниеПросмотраКонтекстноеМеню" id="79"/>
-				<ExtendedTooltip name="СотрудникиСостояниеПросмотраРасширеннаяПодсказка" id="80"/>
+				<ContextMenu name="СотрудникиСостояниеПросмотраКонтекстноеМеню" id="146"/>
+				<ExtendedTooltip name="СотрудникиСостояниеПросмотраРасширеннаяПодсказка" id="147"/>
 			</ViewStatusAddition>
-			<SearchControlAddition name="СотрудникиУправлениеПоиском" id="81">
+			<SearchControlAddition name="СотрудникиУправлениеПоиском" id="148">
 				<AdditionSource>
 					<Item>Сотрудники</Item>
 					<Type>SearchControl</Type>
 				</AdditionSource>
-				<ContextMenu name="СотрудникиУправлениеПоискомКонтекстноеМеню" id="82"/>
-				<ExtendedTooltip name="СотрудникиУправлениеПоискомРасширеннаяПодсказка" id="83"/>
+				<ContextMenu name="СотрудникиУправлениеПоискомКонтекстноеМеню" id="149"/>
+				<ExtendedTooltip name="СотрудникиУправлениеПоискомРасширеннаяПодсказка" id="150"/>
 			</SearchControlAddition>
-			<Events>
-				<Event name="OnChange">СотрудникиПриИзменении</Event>
-			</Events>
 			<ChildItems>
-				<InputField name="СотрудникиСотрудник" id="84">
-					<DataPath>Сотрудники.Сотрудник</DataPath>
-					<EditMode>EnterOnInput</EditMode>
-					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
-					<ContextMenu name="СотрудникиСотрудникКонтекстноеМеню" id="85"/>
-					<ExtendedTooltip name="СотрудникиСотрудникРасширеннаяПодсказка" id="86"/>
-					<Events>
-						<Event name="OnChange">СотрудникиСотрудникПриИзменении</Event>
-						<Event name="StartChoice">СотрудникиСотрудникНачалоВыбора</Event>
-					</Events>
-				</InputField>
-				<CheckBoxField name="СотрудникиСторонний" id="87">
-					<DataPath>Сотрудники.Сторонний</DataPath>
-					<EditMode>EnterOnInput</EditMode>
-					<CheckBoxType>Auto</CheckBoxType>
-					<ContextMenu name="СотрудникиСтороннийКонтекстноеМеню" id="88"/>
-					<ExtendedTooltip name="СотрудникиСтороннийРасширеннаяПодсказка" id="89"/>
-				</CheckBoxField>
-				<InputField name="СотрудникиВидЗанятости" id="108">
-					<DataPath>Сотрудники.ВидЗанятости</DataPath>
-					<ReadOnly>true</ReadOnly>
-					<EditMode>EnterOnInput</EditMode>
-					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
-					<BackColor>web:Gainsboro</BackColor>
-					<ContextMenu name="СотрудникиВидЗанятостиКонтекстноеМеню" id="109"/>
-					<ExtendedTooltip name="СотрудникиВидЗанятостиРасширеннаяПодсказка" id="110"/>
-				</InputField>
-				<InputField name="СотрудникиДолжностьПоШтатномуРасписанию" id="120">
-					<DataPath>Сотрудники.ДолжностьПоШтатномуРасписанию</DataPath>
+				<ColumnGroup name="СотрудникиГруппаКадры" id="214">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Сотрудники группа кадры</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Сотрудники группа кадры</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Horizontal</Group>
+					<ExtendedTooltip name="СотрудникиГруппаКадрыРасширеннаяПодсказка" id="215"/>
+					<ChildItems>
+						<LabelField name="СотрудникиНомерСтроки" id="151">
+							<DataPath>Объект.Сотрудники.LineNumber</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="СотрудникиНомерСтрокиКонтекстноеМеню" id="152"/>
+							<ExtendedTooltip name="СотрудникиНомерСтрокиРасширеннаяПодсказка" id="153"/>
+						</LabelField>
+						<InputField name="СотрудникиСотрудник" id="208">
+							<DataPath>Объект.Сотрудники.Сотрудник</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Сотрудник</v8:content>
+								</v8:item>
+							</Title>
+							<EditMode>EnterOnInput</EditMode>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="СотрудникиСотрудникКонтекстноеМеню" id="209"/>
+							<ExtendedTooltip name="СотрудникиСотрудникРасширеннаяПодсказка" id="210"/>
+							<Events>
+								<Event name="OnChange">СотрудникиСотрудникПриИзменении</Event>
+								<Event name="StartChoice">СотрудникиСотрудникНачалоВыбора</Event>
+							</Events>
+						</InputField>
+						<CheckBoxField name="СотрудникиСторонний" id="157">
+							<DataPath>Объект.Сотрудники.Сторонний</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<CheckBoxType>Auto</CheckBoxType>
+							<ContextMenu name="СотрудникиСтороннийКонтекстноеМеню" id="158"/>
+							<ExtendedTooltip name="СотрудникиСтороннийРасширеннаяПодсказка" id="159"/>
+						</CheckBoxField>
+						<InputField name="СотрудникиВидЗанятости" id="184">
+							<DataPath>Объект.Сотрудники.ВидЗанятости</DataPath>
+							<ReadOnly>true</ReadOnly>
+							<EditMode>EnterOnInput</EditMode>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<BackColor>web:Gainsboro</BackColor>
+							<ContextMenu name="СотрудникиВидЗанятостиКонтекстноеМеню" id="185"/>
+							<ExtendedTooltip name="СотрудникиВидЗанятостиРасширеннаяПодсказка" id="186"/>
+						</InputField>
+						<InputField name="СотрудникиДолжностьПоШтатномуРасписанию" id="196">
+							<DataPath>Объект.Сотрудники.ДолжностьПоШтатномуРасписанию</DataPath>
+							<ReadOnly>true</ReadOnly>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Должность</v8:content>
+								</v8:item>
+							</Title>
+							<EditMode>EnterOnInput</EditMode>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<BackColor>web:Gainsboro</BackColor>
+							<ContextMenu name="СотрудникиДолжностьПоШтатномуРасписаниюКонтекстноеМеню" id="197"/>
+							<ExtendedTooltip name="СотрудникиДолжностьПоШтатномуРасписаниюРасширеннаяПодсказка" id="198"/>
+						</InputField>
+						<LabelField name="СотрудникиДолжностьПоШтатномуРасписаниюПодразделение" id="199">
+							<DataPath>Объект.Сотрудники.ДолжностьПоШтатномуРасписанию.Подразделение</DataPath>
+							<ReadOnly>true</ReadOnly>
+							<EditMode>EnterOnInput</EditMode>
+							<BackColor>web:Gainsboro</BackColor>
+							<ContextMenu name="СотрудникиДолжностьПоШтатномуРасписаниюПодразделениеКонтекстноеМеню" id="200"/>
+							<ExtendedTooltip name="СотрудникиДолжностьПоШтатномуРасписаниюПодразделениеРасширеннаяПодсказка" id="201"/>
+						</LabelField>
+						<InputField name="СотрудникиСтавка" id="193">
+							<DataPath>Объект.Сотрудники.Ставка</DataPath>
+							<ReadOnly>true</ReadOnly>
+							<EditMode>EnterOnInput</EditMode>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<BackColor>web:Gainsboro</BackColor>
+							<ContextMenu name="СотрудникиСтавкаКонтекстноеМеню" id="194"/>
+							<ExtendedTooltip name="СотрудникиСтавкаРасширеннаяПодсказка" id="195"/>
+						</InputField>
+						<InputField name="СотрудникиВидЗанятостиКонкурсВыборы" id="160">
+							<DataPath>Объект.Сотрудники.ВидЗанятостиКонкурсВыборы</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="СотрудникиВидЗанятостиКонкурсВыборыКонтекстноеМеню" id="161"/>
+							<ExtendedTooltip name="СотрудникиВидЗанятостиКонкурсВыборыРасширеннаяПодсказка" id="162"/>
+						</InputField>
+						<InputField name="СотрудникиПодразделениеКонкурсВыборы" id="163">
+							<DataPath>Объект.Сотрудники.ПодразделениеКонкурсВыборы</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="СотрудникиПодразделениеКонкурсВыборыКонтекстноеМеню" id="164"/>
+							<ExtendedTooltip name="СотрудникиПодразделениеКонкурсВыборыРасширеннаяПодсказка" id="165"/>
+						</InputField>
+						<InputField name="СотрудникиДолжностьКонкурсВыборы" id="166">
+							<DataPath>Объект.Сотрудники.ДолжностьКонкурсВыборы</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ChoiceHistoryOnInput>DontUse</ChoiceHistoryOnInput>
+							<ContextMenu name="СотрудникиДолжностьКонкурсВыборыКонтекстноеМеню" id="167"/>
+							<ExtendedTooltip name="СотрудникиДолжностьКонкурсВыборыРасширеннаяПодсказка" id="168"/>
+							<Events>
+								<Event name="AutoComplete">СотрудникиДолжностьКонкурсВыборыАвтоПодбор</Event>
+								<Event name="StartChoice">СотрудникиДолжностьКонкурсВыборыНачалоВыбора</Event>
+							</Events>
+						</InputField>
+						<InputField name="СотрудникиСтавкаКонкурсВыборы" id="169">
+							<DataPath>Объект.Сотрудники.СтавкаКонкурсВыборы</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="СотрудникиСтавкаКонкурсВыборыКонтекстноеМеню" id="170"/>
+							<ExtendedTooltip name="СотрудникиСтавкаКонкурсВыборыРасширеннаяПодсказка" id="171"/>
+						</InputField>
+						<InputField name="СотрудникиПричинаПрохожденияКонкурсаВыборов" id="211">
+							<DataPath>Объект.Сотрудники.ПричинаПрохожденияКонкурсаВыборов</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="СотрудникиПричинаПрохожденияКонкурсаВыборовКонтекстноеМеню" id="212"/>
+							<ExtendedTooltip name="СотрудникиПричинаПрохожденияКонкурсаВыборовРасширеннаяПодсказка" id="213"/>
+						</InputField>
+					</ChildItems>
+				</ColumnGroup>
+				<ColumnGroup name="СотрудникиГруппаФЭУ" id="216">
 					<ReadOnly>true</ReadOnly>
 					<Title>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>Должность</v8:content>
+							<v8:content>Сотрудники группа ФЭУ</v8:content>
 						</v8:item>
 					</Title>
-					<EditMode>EnterOnInput</EditMode>
-					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
-					<BackColor>web:Gainsboro</BackColor>
-					<ContextMenu name="СотрудникиДолжностьПоШтатномуРасписаниюКонтекстноеМеню" id="121"/>
-					<ExtendedTooltip name="СотрудникиДолжностьПоШтатномуРасписаниюРасширеннаяПодсказка" id="122"/>
-				</InputField>
-				<InputField name="СотрудникиДолжностьПоШтатномуРасписаниюПодразделение" id="123">
-					<DataPath>Сотрудники.ДолжностьПоШтатномуРасписанию.Подразделение</DataPath>
-					<ReadOnly>true</ReadOnly>
-					<EditMode>EnterOnInput</EditMode>
-					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
-					<BackColor>web:Gainsboro</BackColor>
-					<ContextMenu name="СотрудникиДолжностьПоШтатномуРасписаниюПодразделениеКонтекстноеМеню" id="124"/>
-					<ExtendedTooltip name="СотрудникиДолжностьПоШтатномуРасписаниюПодразделениеРасширеннаяПодсказка" id="125"/>
-				</InputField>
-				<InputField name="СотрудникиСтавка" id="117">
-					<DataPath>Сотрудники.Ставка</DataPath>
-					<ReadOnly>true</ReadOnly>
-					<EditMode>EnterOnInput</EditMode>
-					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
-					<BackColor>web:Gainsboro</BackColor>
-					<ContextMenu name="СотрудникиСтавкаКонтекстноеМеню" id="118"/>
-					<ExtendedTooltip name="СотрудникиСтавкаРасширеннаяПодсказка" id="119"/>
-				</InputField>
-				<InputField name="СотрудникиВидЗанятостиКонкурсВыборы" id="90">
-					<DataPath>Сотрудники.ВидЗанятостиКонкурсВыборы</DataPath>
-					<EditMode>EnterOnInput</EditMode>
-					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
-					<ContextMenu name="СотрудникиВидЗанятостиКонкурсВыборыКонтекстноеМеню" id="91"/>
-					<ExtendedTooltip name="СотрудникиВидЗанятостиКонкурсВыборыРасширеннаяПодсказка" id="92"/>
-				</InputField>
-				<InputField name="СотрудникиПодразделениеКонкурсВыборы" id="93">
-					<DataPath>Сотрудники.ПодразделениеКонкурсВыборы</DataPath>
-					<EditMode>EnterOnInput</EditMode>
-					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
-					<ContextMenu name="СотрудникиПодразделениеКонкурсВыборыКонтекстноеМеню" id="94"/>
-					<ExtendedTooltip name="СотрудникиПодразделениеКонкурсВыборыРасширеннаяПодсказка" id="95"/>
-				</InputField>
-				<InputField name="СотрудникиДолжностьКонкурсВыборы" id="96">
-					<DataPath>Сотрудники.ДолжностьКонкурсВыборы</DataPath>
-					<EditMode>EnterOnInput</EditMode>
-					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
-					<ContextMenu name="СотрудникиДолжностьКонкурсВыборыКонтекстноеМеню" id="97"/>
-					<ExtendedTooltip name="СотрудникиДолжностьКонкурсВыборыРасширеннаяПодсказка" id="98"/>
-				</InputField>
-				<InputField name="СотрудникиСтавкаКонкурсВыборы" id="99">
-					<DataPath>Сотрудники.СтавкаКонкурсВыборы</DataPath>
-					<EditMode>EnterOnInput</EditMode>
-					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
-					<ContextMenu name="СотрудникиСтавкаКонкурсВыборыКонтекстноеМеню" id="100"/>
-					<ExtendedTooltip name="СотрудникиСтавкаКонкурсВыборыРасширеннаяПодсказка" id="101"/>
-				</InputField>
-				<InputField name="СотрудникиПричинаПрохожденияКонкурсаВыборов" id="102">
-					<DataPath>Сотрудники.ПричинаПрохожденияКонкурсаВыборов</DataPath>
-					<EditMode>EnterOnInput</EditMode>
-					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
-					<ContextMenu name="СотрудникиПричинаПрохожденияКонкурсаВыборовКонтекстноеМеню" id="103"/>
-					<ExtendedTooltip name="СотрудникиПричинаПрохожденияКонкурсаВыборовРасширеннаяПодсказка" id="104"/>
-				</InputField>
-				<CheckBoxField name="СотрудникиДопущен" id="105">
-					<DataPath>Сотрудники.Допущен</DataPath>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Сотрудники группа ФЭУ</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Horizontal</Group>
+					<ExtendedTooltip name="СотрудникиГруппаФЭУРасширеннаяПодсказка" id="217"/>
+					<ChildItems>
+						<InputField name="СотрудникиДолжностьПоШтатномуРасписаниюФЭУ" id="178">
+							<DataPath>Объект.Сотрудники.ДолжностьПоШтатномуРасписаниюФЭУ</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="СотрудникиДолжностьПоШтатномуРасписаниюФЭУКонтекстноеМеню" id="179"/>
+							<ExtendedTooltip name="СотрудникиДолжностьПоШтатномуРасписаниюФЭУРасширеннаяПодсказка" id="180"/>
+							<Events>
+								<Event name="OnChange">СотрудникиДолжностьПоШтатномуРасписаниюФЭУПриИзменении</Event>
+							</Events>
+						</InputField>
+						<InputField name="СотрудникиИзменениеШтатногоРасписания" id="181">
+							<DataPath>Объект.Сотрудники.ИзменениеШтатногоРасписания</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ChoiceHistoryOnInput>DontUse</ChoiceHistoryOnInput>
+							<ContextMenu name="СотрудникиИзменениеШтатногоРасписанияКонтекстноеМеню" id="182"/>
+							<ExtendedTooltip name="СотрудникиИзменениеШтатногоРасписанияРасширеннаяПодсказка" id="183"/>
+							<Events>
+								<Event name="StartChoice">СотрудникиИзменениеШтатногоРасписанияНачалоВыбора</Event>
+							</Events>
+						</InputField>
+						<LabelField name="СотрудникиИзменениеШтатногоРасписанияургюу_НомерПриказа" id="202">
+							<DataPath>Объект.Сотрудники.ИзменениеШтатногоРасписания.ургюу_НомерПриказа</DataPath>
+							<ReadOnly>true</ReadOnly>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="СотрудникиИзменениеШтатногоРасписанияургюу_НомерПриказаКонтекстноеМеню" id="203"/>
+							<ExtendedTooltip name="СотрудникиИзменениеШтатногоРасписанияургюу_НомерПриказаРасширеннаяПодсказка" id="204"/>
+						</LabelField>
+						<LabelField name="СотрудникиИзменениеШтатногоРасписанияургюу_ДатаПриказа" id="205">
+							<DataPath>Объект.Сотрудники.ИзменениеШтатногоРасписания.ургюу_ДатаПриказа</DataPath>
+							<ReadOnly>true</ReadOnly>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="СотрудникиИзменениеШтатногоРасписанияургюу_ДатаПриказаКонтекстноеМеню" id="206"/>
+							<ExtendedTooltip name="СотрудникиИзменениеШтатногоРасписанияургюу_ДатаПриказаРасширеннаяПодсказка" id="207"/>
+						</LabelField>
+					</ChildItems>
+				</ColumnGroup>
+				<CheckBoxField name="СотрудникиДопущен" id="175">
+					<DataPath>Объект.Сотрудники.Допущен</DataPath>
 					<EditMode>EnterOnInput</EditMode>
 					<CheckBoxType>Auto</CheckBoxType>
-					<ContextMenu name="СотрудникиДопущенКонтекстноеМеню" id="106"/>
-					<ExtendedTooltip name="СотрудникиДопущенРасширеннаяПодсказка" id="107"/>
+					<ContextMenu name="СотрудникиДопущенКонтекстноеМеню" id="176"/>
+					<ExtendedTooltip name="СотрудникиДопущенРасширеннаяПодсказка" id="177"/>
 				</CheckBoxField>
 			</ChildItems>
 		</Table>
@@ -280,289 +366,70 @@
 			<UseAlways>
 				<Field>Объект.RegisterRecords</Field>
 			</UseAlways>
-		</Attribute>
-		<Attribute name="Сотрудники" id="2">
-			<Title>
-				<v8:item>
-					<v8:lang>ru</v8:lang>
-					<v8:content>Сотрудники</v8:content>
-				</v8:item>
-			</Title>
-			<Type>
-				<v8:Type>v8:ValueTable</v8:Type>
-			</Type>
 			<Columns>
-				<Column name="Сотрудник" id="1">
-					<Title>
-						<v8:item>
-							<v8:lang>ru</v8:lang>
-							<v8:content>Сотрудник</v8:content>
-						</v8:item>
-					</Title>
-					<Type>
-						<v8:Type>cfg:CatalogRef.Сотрудники</v8:Type>
-						<v8:Type>cfg:CatalogRef.ФизическиеЛица</v8:Type>
-					</Type>
-				</Column>
-				<Column name="Сторонний" id="2">
-					<Title>
-						<v8:item>
-							<v8:lang>ru</v8:lang>
-							<v8:content>Сторонний</v8:content>
-						</v8:item>
-					</Title>
-					<Type>
-						<v8:Type>xs:boolean</v8:Type>
-					</Type>
-				</Column>
-				<Column name="ВидЗанятостиКонкурсВыборы" id="3">
-					<Title>
-						<v8:item>
-							<v8:lang>ru</v8:lang>
-							<v8:content>Вид занятости (конкурс, выборы)</v8:content>
-						</v8:item>
-					</Title>
-					<Type>
-						<v8:Type>cfg:EnumRef.ВидыЗанятости</v8:Type>
-					</Type>
-				</Column>
-				<Column name="ПодразделениеКонкурсВыборы" id="4">
-					<Title>
-						<v8:item>
-							<v8:lang>ru</v8:lang>
-							<v8:content>Подразделение (конкурс, выборы)</v8:content>
-						</v8:item>
-					</Title>
-					<Type>
-						<v8:Type>cfg:CatalogRef.ПодразделенияОрганизаций</v8:Type>
-					</Type>
-				</Column>
-				<Column name="ДолжностьКонкурсВыборы" id="5">
-					<Title>
-						<v8:item>
-							<v8:lang>ru</v8:lang>
-							<v8:content>Должность (конкурс, выборы)</v8:content>
-						</v8:item>
-					</Title>
-					<Type>
-						<v8:Type>cfg:CatalogRef.Должности</v8:Type>
-					</Type>
-				</Column>
-				<Column name="СтавкаКонкурсВыборы" id="6">
-					<Title>
-						<v8:item>
-							<v8:lang>ru</v8:lang>
-							<v8:content>Ставка (конкурс, выборы)</v8:content>
-						</v8:item>
-					</Title>
-					<Type>
-						<v8:Type>xs:decimal</v8:Type>
-						<v8:NumberQualifiers>
-							<v8:Digits>7</v8:Digits>
-							<v8:FractionDigits>2</v8:FractionDigits>
-							<v8:AllowedSign>Nonnegative</v8:AllowedSign>
-						</v8:NumberQualifiers>
-					</Type>
-				</Column>
-				<Column name="ПричинаПрохожденияКонкурсаВыборов" id="7">
-					<Title>
-						<v8:item>
-							<v8:lang>ru</v8:lang>
-							<v8:content>Причина прохождения конкурса, выборов</v8:content>
-						</v8:item>
-					</Title>
-					<Type>
-						<v8:Type>cfg:CatalogRef.ургюу_ПричиныПрохожденияКонкурсаВыборов</v8:Type>
-					</Type>
-				</Column>
-				<Column name="Допущен" id="8">
-					<Title>
-						<v8:item>
-							<v8:lang>ru</v8:lang>
-							<v8:content>Допущен</v8:content>
-						</v8:item>
-					</Title>
-					<Type>
-						<v8:Type>xs:boolean</v8:Type>
-					</Type>
-				</Column>
-				<Column name="ВидЗанятости" id="9">
-					<Title>
-						<v8:item>
-							<v8:lang>ru</v8:lang>
-							<v8:content>Вид занятости</v8:content>
-						</v8:item>
-					</Title>
-					<Type>
-						<v8:Type>cfg:EnumRef.ВидыЗанятости</v8:Type>
-					</Type>
-				</Column>
-				<Column name="Подразделение" id="10">
-					<Title>
-						<v8:item>
-							<v8:lang>ru</v8:lang>
-							<v8:content>Подразделение</v8:content>
-						</v8:item>
-					</Title>
-					<Type>
-						<v8:Type>cfg:CatalogRef.ПодразделенияОрганизаций</v8:Type>
-					</Type>
-				</Column>
-				<Column name="Должность" id="11">
-					<Title>
-						<v8:item>
-							<v8:lang>ru</v8:lang>
-							<v8:content>Должность</v8:content>
-						</v8:item>
-					</Title>
-					<Type>
-						<v8:Type>cfg:CatalogRef.Должности</v8:Type>
-					</Type>
-				</Column>
-				<Column name="Ставка" id="12">
-					<Title>
-						<v8:item>
-							<v8:lang>ru</v8:lang>
-							<v8:content>Ставка</v8:content>
-						</v8:item>
-					</Title>
-					<Type>
-						<v8:Type>xs:decimal</v8:Type>
-						<v8:NumberQualifiers>
-							<v8:Digits>7</v8:Digits>
-							<v8:FractionDigits>2</v8:FractionDigits>
-							<v8:AllowedSign>Nonnegative</v8:AllowedSign>
-						</v8:NumberQualifiers>
-					</Type>
-				</Column>
-				<Column name="ДолжностьПоШтатномуРасписанию" id="13">
-					<Title>
-						<v8:item>
-							<v8:lang>ru</v8:lang>
-							<v8:content>Должность по штатному расписанию</v8:content>
-						</v8:item>
-					</Title>
-					<Type>
-						<v8:Type>cfg:CatalogRef.ШтатноеРасписание</v8:Type>
-					</Type>
-				</Column>
+				<AdditionalColumns table="Объект.Сотрудники">
+					<Column name="ВидЗанятости" id="1">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Вид занятости</v8:content>
+							</v8:item>
+						</Title>
+						<Type>
+							<v8:Type>cfg:EnumRef.ВидыЗанятости</v8:Type>
+						</Type>
+					</Column>
+					<Column name="Подразделение" id="2">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Подразделение</v8:content>
+							</v8:item>
+						</Title>
+						<Type>
+							<v8:Type>cfg:CatalogRef.ПодразделенияОрганизаций</v8:Type>
+						</Type>
+					</Column>
+					<Column name="Должность" id="3">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Должность</v8:content>
+							</v8:item>
+						</Title>
+						<Type>
+							<v8:Type>cfg:CatalogRef.Должности</v8:Type>
+						</Type>
+					</Column>
+					<Column name="Ставка" id="4">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Ставка</v8:content>
+							</v8:item>
+						</Title>
+						<Type>
+							<v8:Type>xs:decimal</v8:Type>
+							<v8:NumberQualifiers>
+								<v8:Digits>7</v8:Digits>
+								<v8:FractionDigits>2</v8:FractionDigits>
+								<v8:AllowedSign>Nonnegative</v8:AllowedSign>
+							</v8:NumberQualifiers>
+						</Type>
+					</Column>
+					<Column name="ДолжностьПоШтатномуРасписанию" id="5">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Должность по штатному расписанию</v8:content>
+							</v8:item>
+						</Title>
+						<Type>
+							<v8:Type>cfg:CatalogRef.ШтатноеРасписание</v8:Type>
+						</Type>
+					</Column>
+				</AdditionalColumns>
 			</Columns>
 		</Attribute>
-		<ConditionalAppearance>
-			<dcsset:item>
-				<dcsset:selection>
-					<dcsset:item>
-						<dcsset:field>СотрудникиСотрудник</dcsset:field>
-					</dcsset:item>
-				</dcsset:selection>
-				<dcsset:filter>
-					<dcsset:item xsi:type="dcsset:FilterItemComparison">
-						<dcsset:left xsi:type="dcscor:Field">Сотрудники.Сотрудник</dcsset:left>
-						<dcsset:comparisonType>NotFilled</dcsset:comparisonType>
-					</dcsset:item>
-				</dcsset:filter>
-				<dcsset:appearance>
-					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
-						<dcscor:parameter>ОтметкаНезаполненного</dcscor:parameter>
-						<dcscor:value xsi:type="xs:boolean">true</dcscor:value>
-					</dcscor:item>
-				</dcsset:appearance>
-			</dcsset:item>
-			<dcsset:item>
-				<dcsset:selection>
-					<dcsset:item>
-						<dcsset:field>СотрудникиВидЗанятостиКонкурсВыборы</dcsset:field>
-					</dcsset:item>
-				</dcsset:selection>
-				<dcsset:filter>
-					<dcsset:item xsi:type="dcsset:FilterItemComparison">
-						<dcsset:left xsi:type="dcscor:Field">Сотрудники.ВидЗанятостиКонкурсВыборы</dcsset:left>
-						<dcsset:comparisonType>NotFilled</dcsset:comparisonType>
-					</dcsset:item>
-				</dcsset:filter>
-				<dcsset:appearance>
-					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
-						<dcscor:parameter>ОтметкаНезаполненного</dcscor:parameter>
-						<dcscor:value xsi:type="xs:boolean">true</dcscor:value>
-					</dcscor:item>
-				</dcsset:appearance>
-			</dcsset:item>
-			<dcsset:item>
-				<dcsset:selection>
-					<dcsset:item>
-						<dcsset:field>СотрудникиПодразделениеКонкурсВыборы</dcsset:field>
-					</dcsset:item>
-				</dcsset:selection>
-				<dcsset:filter>
-					<dcsset:item xsi:type="dcsset:FilterItemComparison">
-						<dcsset:left xsi:type="dcscor:Field">Сотрудники.ПодразделениеКонкурсВыборы</dcsset:left>
-						<dcsset:comparisonType>NotFilled</dcsset:comparisonType>
-					</dcsset:item>
-				</dcsset:filter>
-				<dcsset:appearance>
-					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
-						<dcscor:parameter>ОтметкаНезаполненного</dcscor:parameter>
-						<dcscor:value xsi:type="xs:boolean">true</dcscor:value>
-					</dcscor:item>
-				</dcsset:appearance>
-			</dcsset:item>
-			<dcsset:item>
-				<dcsset:selection>
-					<dcsset:item>
-						<dcsset:field>СотрудникиДолжностьКонкурсВыборы</dcsset:field>
-					</dcsset:item>
-				</dcsset:selection>
-				<dcsset:filter>
-					<dcsset:item xsi:type="dcsset:FilterItemComparison">
-						<dcsset:left xsi:type="dcscor:Field">Сотрудники.ДолжностьКонкурсВыборы</dcsset:left>
-						<dcsset:comparisonType>NotFilled</dcsset:comparisonType>
-					</dcsset:item>
-				</dcsset:filter>
-				<dcsset:appearance>
-					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
-						<dcscor:parameter>ОтметкаНезаполненного</dcscor:parameter>
-						<dcscor:value xsi:type="xs:boolean">true</dcscor:value>
-					</dcscor:item>
-				</dcsset:appearance>
-			</dcsset:item>
-			<dcsset:item>
-				<dcsset:selection>
-					<dcsset:item>
-						<dcsset:field>СотрудникиСтавкаКонкурсВыборы</dcsset:field>
-					</dcsset:item>
-				</dcsset:selection>
-				<dcsset:filter>
-					<dcsset:item xsi:type="dcsset:FilterItemComparison">
-						<dcsset:left xsi:type="dcscor:Field">Сотрудники.СтавкаКонкурсВыборы</dcsset:left>
-						<dcsset:comparisonType>NotFilled</dcsset:comparisonType>
-					</dcsset:item>
-				</dcsset:filter>
-				<dcsset:appearance>
-					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
-						<dcscor:parameter>ОтметкаНезаполненного</dcscor:parameter>
-						<dcscor:value xsi:type="xs:boolean">true</dcscor:value>
-					</dcscor:item>
-				</dcsset:appearance>
-			</dcsset:item>
-			<dcsset:item>
-				<dcsset:selection>
-					<dcsset:item>
-						<dcsset:field>СотрудникиПричинаПрохожденияКонкурсаВыборов</dcsset:field>
-					</dcsset:item>
-				</dcsset:selection>
-				<dcsset:filter>
-					<dcsset:item xsi:type="dcsset:FilterItemComparison">
-						<dcsset:left xsi:type="dcscor:Field">Сотрудники.ПричинаПрохожденияКонкурсаВыборов</dcsset:left>
-						<dcsset:comparisonType>NotFilled</dcsset:comparisonType>
-					</dcsset:item>
-				</dcsset:filter>
-				<dcsset:appearance>
-					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
-						<dcscor:parameter>ОтметкаНезаполненного</dcscor:parameter>
-						<dcscor:value xsi:type="xs:boolean">true</dcscor:value>
-					</dcscor:item>
-				</dcsset:appearance>
-			</dcsset:item>
-		</ConditionalAppearance>
 	</Attributes>
 </Form>

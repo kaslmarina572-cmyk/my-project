@@ -150,6 +150,21 @@
 		</right>
 	</object>
 	<object>
+		<name>Document.ургюу_ИзбраниеПоКонкурсуВыборам</name>
+		<right>
+			<name>Read</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>InputByString</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
 		<name>Catalog.ургюу_ИндивидуальныеРекомендацииИзбрания</name>
 		<right>
 			<name>Read</name>
@@ -327,6 +342,17 @@
 		</right>
 	</object>
 	<object>
+		<name>Document.ургюу_НесостоявшийсяКонкурсВыборы</name>
+		<right>
+			<name>Read</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
 		<name>Document.ургюу_ЗаявлениеКонкурс.Attribute.ДатаРезолюции</name>
 		<right>
 			<name>View</name>
@@ -459,6 +485,17 @@
 		</right>
 	</object>
 	<object>
+		<name>InformationRegister.ургюу_ЗаявленияПоКонкурсу</name>
+		<right>
+			<name>Read</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
 		<name>InformationRegister.ургюу_ОбъявлениеКонкурса</name>
 		<right>
 			<name>Read</name>
@@ -485,6 +522,17 @@
 		<right>
 			<name>Edit</name>
 			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>InformationRegister.ургюу_ИзбранныеСотрудники</name>
+		<right>
+			<name>Read</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>View</name>
+			<value>true</value>
 		</right>
 	</object>
 	<object>

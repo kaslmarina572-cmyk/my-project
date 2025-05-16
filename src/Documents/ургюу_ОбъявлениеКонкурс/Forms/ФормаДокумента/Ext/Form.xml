@@ -1,5 +1,8 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
 <Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.18">
+	<CommandSet>
+		<ExcludedCommand>Delete</ExcludedCommand>
+	</CommandSet>
 	<AutoTime>CurrentOrLast</AutoTime>
 	<UsePostingMode>Auto</UsePostingMode>
 	<RepostOnWrite>true</RepostOnWrite>
@@ -371,6 +374,26 @@
 					<ContextMenu name="КонкурсИндивидуальнаяРекомендацияКонтекстноеМеню" id="100"/>
 					<ExtendedTooltip name="КонкурсИндивидуальнаяРекомендацияРасширеннаяПодсказка" id="101"/>
 				</InputField>
+				<InputField name="КонкурсИзменениеШтатногоРасписания" id="104">
+					<DataPath>Объект.Конкурс.ИзменениеШтатногоРасписания</DataPath>
+					<ReadOnly>true</ReadOnly>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="КонкурсИзменениеШтатногоРасписанияКонтекстноеМеню" id="105"/>
+					<ExtendedTooltip name="КонкурсИзменениеШтатногоРасписанияРасширеннаяПодсказка" id="106"/>
+				</InputField>
+				<LabelField name="КонкурсИзменениеШтатногоРасписанияургюу_НомерПриказа" id="107">
+					<DataPath>Объект.Конкурс.ИзменениеШтатногоРасписания.ургюу_НомерПриказа</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="КонкурсИзменениеШтатногоРасписанияургюу_НомерПриказаКонтекстноеМеню" id="108"/>
+					<ExtendedTooltip name="КонкурсИзменениеШтатногоРасписанияургюу_НомерПриказаРасширеннаяПодсказка" id="109"/>
+				</LabelField>
+				<LabelField name="КонкурсИзменениеШтатногоРасписанияургюу_ДатаПриказа" id="110">
+					<DataPath>Объект.Конкурс.ИзменениеШтатногоРасписания.ургюу_ДатаПриказа</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="КонкурсИзменениеШтатногоРасписанияургюу_ДатаПриказаКонтекстноеМеню" id="111"/>
+					<ExtendedTooltip name="КонкурсИзменениеШтатногоРасписанияургюу_ДатаПриказаРасширеннаяПодсказка" id="112"/>
+				</LabelField>
 			</ChildItems>
 		</Table>
 		<UsualGroup name="ПодписиГруппа" id="102">
@@ -479,6 +502,7 @@
 					<v8:content>Заполнить</v8:content>
 				</v8:item>
 			</ToolTip>
+			<Action>Заполнить</Action>
 		</Command>
 	</Commands>
 </Form>

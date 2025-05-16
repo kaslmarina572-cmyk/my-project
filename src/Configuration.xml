@@ -87,6 +87,7 @@
 			<CommonPicture>ПиктограммыГруппСотрудников</CommonPicture>
 			<CommonPicture>Напоминание</CommonPicture>
 			<CommonPicture>ПиктограммыЭлементов</CommonPicture>
+			<CommonPicture>ЗаполнитьФорму</CommonPicture>
 			<Role>БазовыеПраваАналитикаДанных</Role>
 			<Role>ургюу_Кадры</Role>
 			<Role>ургюу_Категории</Role>
@@ -100,6 +101,7 @@
 			<Role>ургюу_ЧтениеПросмотрВидыОперацийПоИзменениюШтатногоРасписания</Role>
 			<Role>ургюу_ДобавлениеИзменениеКонкурс</Role>
 			<Role>ургюу_ЧтениеПросмотрКонкурс</Role>
+			<Role>ургюу_ИзменениеСлужебнойЗапискиФЭУ</Role>
 			<CommonModule>ЗарплатаКадры</CommonModule>
 			<CommonModule>РасчетЗарплатыРасширенныйКлиент</CommonModule>
 			<CommonModule>СтатистикаПерсоналаРасширенный</CommonModule>
@@ -112,6 +114,7 @@
 			<CommonModule>ФизическиеЛицаЗарплатаКадрыКлиентСервер</CommonModule>
 			<CommonModule>ЭлектронныеТрудовыеКнижки</CommonModule>
 			<CommonModule>ургюу_ОбщегоНазначения</CommonModule>
+			<CommonModule>КадровыйУчетКлиентСервер</CommonModule>
 			<EventSubscription>ЗаписатьВерсиюДокументаЗарплатаКадрыРасширенная</EventSubscription>
 			<SettingsStorage>ХранилищеВариантовОтчетов</SettingsStorage>
 			<DefinedType>ВладелецПрисоединенныхФайлов</DefinedType>
@@ -123,6 +126,7 @@
 			<DefinedType>ТерриторияВыполненияРаботВОрганизации</DefinedType>
 			<DefinedType>ОбъектСНастраиваемымПорядком</DefinedType>
 			<Constant>СтруктураПредприятияНеСоответствуетСтруктуреЮридическихЛиц</Constant>
+			<CommonForm>ВводКоличестваСтавок</CommonForm>
 			<Catalog>ВидыВычетовНДФЛ</Catalog>
 			<Catalog>ВидыДокументовОбОбразовании</Catalog>
 			<Catalog>ВидыИспользованияРабочегоВремени</Catalog>
@@ -201,6 +205,9 @@
 			<Document>ургюу_ОтказКонкурс</Document>
 			<Document>ургюу_СлужебнаяЗапискаКонкурс</Document>
 			<Document>ургюу_ОбъявлениеОбИстеченииСроковТрудовыхДоговоров</Document>
+			<Document>ургюу_ИзбраниеПоКонкурсуВыборам</Document>
+			<Document>ургюу_НесостоявшийсяКонкурсВыборы</Document>
+			<Document>КадровыйПереводСписком</Document>
 			<Enum>ВариантыИспользованияПериодаНачисления</Enum>
 			<Enum>ВидыДоговоровССотрудниками</Enum>
 			<Enum>ВидыЗанятости</Enum>
@@ -235,6 +242,10 @@
 			<Enum>ВидыЗастрахованныхЛицОбязательногоСтрахования</Enum>
 			<Enum>ургюу_ВидыПретенденовКонкурс</Enum>
 			<Enum>ургюу_ВидыИзбрания</Enum>
+			<Enum>ургюу_РекомендацииСтруктурногоПодразделения</Enum>
+			<Enum>ургюу_РекомендацииКонкурснойКомиссии</Enum>
+			<Enum>ургюу_РешенияУченогоСовета</Enum>
+			<Enum>ургюу_ПричиныПризнанияКонкурсаВыборовНесостоявшимися</Enum>
 			<Report>Доработка_СтатистикаПерсонала</Report>
 			<Report>ургюу_СписокШтатныхРаботников</Report>
 			<Report>ШтатноеРасписаниеНачисления</Report>
@@ -248,6 +259,9 @@
 			<InformationRegister>СотрудникиОсвободившиеСтавкиВОрганизациях</InformationRegister>
 			<InformationRegister>ШтатноеРасписаниеОрганизаций</InformationRegister>
 			<InformationRegister>ургюу_ОбъявлениеКонкурса</InformationRegister>
+			<InformationRegister>ургюу_ИзбранныеСотрудники</InformationRegister>
+			<InformationRegister>ургюу_ЗаявленияПоКонкурсу</InformationRegister>
+			<InformationRegister>ургюу_ОснованиеОбъявлениеКонкурса</InformationRegister>
 			<AccumulationRegister>БронированиеШтатныхЕдиницОрганизаций</AccumulationRegister>
 			<ChartOfCharacteristicTypes>ДополнительныеРеквизитыИСведения</ChartOfCharacteristicTypes>
 			<ChartOfCharacteristicTypes>ургюу_Константы</ChartOfCharacteristicTypes>
