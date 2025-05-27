@@ -4,7 +4,84 @@
 	<setForAttributesByDefault>true</setForAttributesByDefault>
 	<independentRightsOfChildObjects>false</independentRightsOfChildObjects>
 	<object>
-		<name>Document.ургюу_ЗаявлениеКонкурс.Attribute.ФизическоеЛицо</name>
+		<name>InformationRegister.ургюу_ЗаявленияПоКонкурсу.Dimension.ОбъявлениеКонкурса</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>Catalog.Должности.Attribute.ургюу_УдалитьПоказательВПО1</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>InformationRegister.ургюу_ЗаявленияПоКонкурсу.Resource.Активна</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>InformationRegister.ургюу_ОснованиеОбъявлениеКонкурса.Resource.ПричинаПрохожденияКонкурсаВыборов</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>Catalog.Должности.TabularSection.ургюу_ПоказателиВПО1.Attribute.Показатель</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>InformationRegister.ургюу_ИзбранныеСотрудники.Resource.Активна</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>InformationRegister.ургюу_ИзбранныеСотрудники.Resource.КоличествоСтавок</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>InformationRegister.ургюу_ИзбранныеСотрудники.Dimension.Сотрудник</name>
 		<right>
 			<name>View</name>
 			<value>false</value>
@@ -114,17 +191,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Document.ургюу_ЗаявлениеКонкурс.Attribute.ОснованиеПодписи</name>
-		<right>
-			<name>View</name>
-			<value>false</value>
-		</right>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Catalog.ургюу_ПричиныПрохожденияКонкурсаВыборов</name>
 		<right>
 			<name>Read</name>
@@ -137,6 +203,17 @@
 		<right>
 			<name>InputByString</name>
 			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>InformationRegister.ургюу_ЗаявленияПоКонкурсу.Dimension.ФизическоеЛицо</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -187,6 +264,28 @@
 		</right>
 	</object>
 	<object>
+		<name>Catalog.Должности.TabularSection.ургюу_ПоказателиВПО1</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>InformationRegister.ургюу_ОснованиеОбъявлениеКонкурса.Resource.ДолжностьПоШтатномуРасписанию</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
 		<name>InformationRegister.ургюу_ОбъявлениеКонкурса.Dimension.ОбъявлениеКонкурса</name>
 		<right>
 			<name>View</name>
@@ -198,29 +297,7 @@
 		</right>
 	</object>
 	<object>
-		<name>Document.ургюу_ЗаявлениеКонкурс.Attribute.Ответственный</name>
-		<right>
-			<name>View</name>
-			<value>false</value>
-		</right>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Document.ургюу_ЗаявлениеКонкурс.Attribute.Комментарий</name>
-		<right>
-			<name>View</name>
-			<value>false</value>
-		</right>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Document.ургюу_ЗаявлениеКонкурс.Attribute.ДолжностьПоШтатномуРасписаниюКонкурс</name>
+		<name>InformationRegister.ургюу_ОснованиеОбъявлениеКонкурса.Resource.ДатаИстеченияСрокаТрудовогоДоговора</name>
 		<right>
 			<name>View</name>
 			<value>false</value>
@@ -431,7 +508,7 @@
 		</right>
 	</object>
 	<object>
-		<name>Document.ургюу_ЗаявлениеКонкурс.Attribute.ДатаЗаявления</name>
+		<name>InformationRegister.ургюу_ИзбранныеСотрудники.Resource.СрокЗаключения</name>
 		<right>
 			<name>View</name>
 			<value>false</value>
@@ -541,7 +618,62 @@
 		</right>
 	</object>
 	<object>
-		<name>Document.ургюу_ЗаявлениеКонкурс.Attribute.Организация</name>
+		<name>InformationRegister.ургюу_ИзбранныеСотрудники.Resource.ПричинаПрохожденияКонкурсаВыборов</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>Catalog.ургюу_Константы</name>
+		<right>
+			<name>Read</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>InformationRegister.ургюу_ИзбранныеСотрудники.Resource.ДолжностьПоШтатномуРасписанию</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>InformationRegister.ургюу_ОснованиеОбъявлениеКонкурса.Resource.Активна</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>InformationRegister.ургюу_ИзбранныеСотрудники.Resource.ВидЗанятости</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>InformationRegister.ургюу_ЗаявленияПоКонкурсу.Resource.ВидЗанятости</name>
 		<right>
 			<name>View</name>
 			<value>false</value>
@@ -651,7 +783,95 @@
 		</right>
 	</object>
 	<object>
-		<name>Document.ургюу_ЗаявлениеКонкурс.Attribute.ВидПретендента</name>
+		<name>Catalog.Должности.Attribute.КатегорияПерсонала</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>InformationRegister.ургюу_ОснованиеОбъявлениеКонкурса</name>
+		<right>
+			<name>Read</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>Update</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>InformationRegister.ургюу_ОснованиеОбъявлениеКонкурса.StandardAttribute.Active</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>InformationRegister.ургюу_ОснованиеОбъявлениеКонкурса.StandardAttribute.LineNumber</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>InformationRegister.ургюу_ОснованиеОбъявлениеКонкурса.StandardAttribute.Recorder</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>InformationRegister.ургюу_ОснованиеОбъявлениеКонкурса.StandardAttribute.Period</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>InformationRegister.ургюу_ИзбранныеСотрудники.Dimension.ИзбраниеПоКонкурсуВыборам</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>InformationRegister.ургюу_ОснованиеОбъявлениеКонкурса.Resource.ВидЗанятости</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>InformationRegister.ургюу_ОснованиеОбъявлениеКонкурса.Dimension.Сотрудник</name>
 		<right>
 			<name>View</name>
 			<value>false</value>
@@ -673,7 +893,40 @@
 		</right>
 	</object>
 	<object>
+		<name>InformationRegister.ургюу_ОснованиеОбъявлениеКонкурса.Dimension.Основание</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
 		<name>InformationRegister.ургюу_ОбъявлениеКонкурса.Dimension.ВидЗанятости</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>InformationRegister.ургюу_ОснованиеОбъявлениеКонкурса.Dimension.ФизическоеЛицо</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>InformationRegister.ургюу_ОснованиеОбъявлениеКонкурса.Resource.КоличествоСтавок</name>
 		<right>
 			<name>View</name>
 			<value>false</value>
@@ -783,17 +1036,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Document.ургюу_ЗаявлениеКонкурс.Attribute.ДатаРезолюции</name>
-		<right>
-			<name>View</name>
-			<value>false</value>
-		</right>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Document.ургюу_ЗаявлениеКонкурс</name>
 		<right>
 			<name>Read</name>
@@ -890,61 +1132,6 @@
 		<right>
 			<name>SwitchToDataHistoryVersion</name>
 			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Document.ургюу_ЗаявлениеКонкурс.StandardAttribute.Posted</name>
-		<right>
-			<name>View</name>
-			<value>false</value>
-		</right>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Document.ургюу_ЗаявлениеКонкурс.StandardAttribute.Ref</name>
-		<right>
-			<name>View</name>
-			<value>false</value>
-		</right>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Document.ургюу_ЗаявлениеКонкурс.StandardAttribute.DeletionMark</name>
-		<right>
-			<name>View</name>
-			<value>false</value>
-		</right>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Document.ургюу_ЗаявлениеКонкурс.StandardAttribute.Date</name>
-		<right>
-			<name>View</name>
-			<value>false</value>
-		</right>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Document.ургюу_ЗаявлениеКонкурс.StandardAttribute.Number</name>
-		<right>
-			<name>View</name>
-			<value>false</value>
-		</right>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -1047,28 +1234,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Document.ургюу_ЗаявлениеКонкурс.Attribute.Сотрудник</name>
-		<right>
-			<name>View</name>
-			<value>false</value>
-		</right>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Document.ургюу_ЗаявлениеКонкурс.Attribute.ОбъявлениеКонкурса</name>
-		<right>
-			<name>View</name>
-			<value>false</value>
-		</right>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>InformationRegister.ургюу_ЗаявленияПоКонкурсу</name>
 		<right>
 			<name>Read</name>
@@ -1077,6 +1242,58 @@
 		<right>
 			<name>Update</name>
 			<value>true</value>
+		</right>
+		<right>
+			<name>TotalsControl</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>ReadDataHistory</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>InformationRegister.ургюу_ЗаявленияПоКонкурсу.StandardAttribute.Active</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>InformationRegister.ургюу_ЗаявленияПоКонкурсу.StandardAttribute.LineNumber</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>InformationRegister.ургюу_ЗаявленияПоКонкурсу.StandardAttribute.Recorder</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>InformationRegister.ургюу_ЗаявленияПоКонкурсу.StandardAttribute.Period</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -1163,7 +1380,7 @@
 		</right>
 	</object>
 	<object>
-		<name>Document.ургюу_ЗаявлениеКонкурс.Attribute.ДолжностьРуководителя</name>
+		<name>InformationRegister.ургюу_ОснованиеОбъявлениеКонкурса.Resource.ИзменениеШтатногоРасписания</name>
 		<right>
 			<name>View</name>
 			<value>false</value>
@@ -1174,7 +1391,29 @@
 		</right>
 	</object>
 	<object>
-		<name>Document.ургюу_ЗаявлениеКонкурс.Attribute.ВидЗанятостиКонкурс</name>
+		<name>InformationRegister.ургюу_ИзбранныеСотрудники.Dimension.ФизическоеЛицо</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>Catalog.Должности.Attribute.ургюу_КодОКВЭД</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>Catalog.Должности.Attribute.ургюу_ВидИзбрания</name>
 		<right>
 			<name>View</name>
 			<value>false</value>
@@ -1194,9 +1433,33 @@
 			<name>Update</name>
 			<value>true</value>
 		</right>
+		<right>
+			<name>ReadDataHistory</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>ReadDataHistoryOfMissingData</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>UpdateDataHistory</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>UpdateDataHistoryOfMissingData</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>UpdateDataHistorySettings</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>UpdateDataHistoryVersionComment</name>
+			<value>true</value>
+		</right>
 	</object>
 	<object>
-		<name>Document.ургюу_ЗаявлениеКонкурс.Attribute.Допущен</name>
+		<name>InformationRegister.ургюу_ИзбранныеСотрудники.StandardAttribute.Active</name>
 		<right>
 			<name>View</name>
 			<value>false</value>
@@ -1204,6 +1467,50 @@
 		<right>
 			<name>Edit</name>
 			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>InformationRegister.ургюу_ИзбранныеСотрудники.StandardAttribute.LineNumber</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>InformationRegister.ургюу_ИзбранныеСотрудники.StandardAttribute.Recorder</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>InformationRegister.ургюу_ИзбранныеСотрудники.StandardAttribute.Period</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>ChartOfCharacteristicTypes.ургюу_Константы</name>
+		<right>
+			<name>Read</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>View</name>
+			<value>true</value>
 		</right>
 	</object>
 	<object>
@@ -1218,7 +1525,29 @@
 		</right>
 	</object>
 	<object>
-		<name>Document.ургюу_ЗаявлениеКонкурс.Attribute.Руководитель</name>
+		<name>InformationRegister.ургюу_ИзбранныеСотрудники.Resource.ПредельнаяДата</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>InformationRegister.ургюу_ОснованиеОбъявлениеКонкурса.Resource.ВидЗаписки</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>InformationRegister.ургюу_ЗаявленияПоКонкурсу.Resource.ДолжностьПоШтатному</name>
 		<right>
 			<name>View</name>
 			<value>false</value>
