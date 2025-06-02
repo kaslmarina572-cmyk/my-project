@@ -4,6 +4,9 @@
 		<ExcludedCommand>Delete</ExcludedCommand>
 	</CommandSet>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
 	<ChildItems>
 		<UsualGroup name="СписокКомпоновщикНастроекПользовательскиеНастройки" id="1">
 			<Title>
@@ -82,11 +85,6 @@
 					<ContextMenu name="НомерКонтекстноеМеню" id="20"/>
 					<ExtendedTooltip name="НомерРасширеннаяПодсказка" id="21"/>
 				</LabelField>
-				<LabelField name="Организация" id="28">
-					<DataPath>Список.Организация</DataPath>
-					<ContextMenu name="ОрганизацияКонтекстноеМеню" id="29"/>
-					<ExtendedTooltip name="ОрганизацияРасширеннаяПодсказка" id="30"/>
-				</LabelField>
 				<LabelField name="ВидИзбрания" id="31">
 					<DataPath>Список.ВидИзбрания</DataPath>
 					<ContextMenu name="ВидИзбранияКонтекстноеМеню" id="32"/>
@@ -94,23 +92,67 @@
 				</LabelField>
 				<LabelField name="КатегорияДолжности" id="34">
 					<DataPath>Список.КатегорияДолжности</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Категория должности</v8:content>
+						</v8:item>
+					</Title>
 					<ContextMenu name="КатегорияДолжностиКонтекстноеМеню" id="35"/>
 					<ExtendedTooltip name="КатегорияДолжностиРасширеннаяПодсказка" id="36"/>
 				</LabelField>
+				<InputField name="КраткийСоставДокумента" id="43">
+					<DataPath>Список.КраткийСоставДокумента</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Сотрудники</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="КраткийСоставДокументаКонтекстноеМеню" id="44"/>
+					<ExtendedTooltip name="КраткийСоставДокументаРасширеннаяПодсказка" id="45"/>
+				</InputField>
 				<LabelField name="ПричинаПризнанияКонкурсаВыборовНесостоявшимися" id="37">
 					<DataPath>Список.ПричинаПризнанияКонкурсаВыборовНесостоявшимися</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Причина признания конкурса/выборов несостоявшимся</v8:content>
+						</v8:item>
+					</Title>
 					<ContextMenu name="ПричинаПризнанияКонкурсаВыборовНесостоявшимисяКонтекстноеМеню" id="38"/>
 					<ExtendedTooltip name="ПричинаПризнанияКонкурсаВыборовНесостоявшимисяРасширеннаяПодсказка" id="39"/>
+				</LabelField>
+				<LabelField name="Организация" id="28">
+					<DataPath>Список.Организация</DataPath>
+					<Visible>false</Visible>
+					<ContextMenu name="ОрганизацияКонтекстноеМеню" id="29"/>
+					<ExtendedTooltip name="ОрганизацияРасширеннаяПодсказка" id="30"/>
+				</LabelField>
+				<LabelField name="Комментарий" id="25">
+					<DataPath>Список.Комментарий</DataPath>
+					<ContextMenu name="КомментарийКонтекстноеМеню" id="26"/>
+					<ExtendedTooltip name="КомментарийРасширеннаяПодсказка" id="27"/>
 				</LabelField>
 				<LabelField name="Ответственный" id="22">
 					<DataPath>Список.Ответственный</DataPath>
 					<ContextMenu name="ОтветственныйКонтекстноеМеню" id="23"/>
 					<ExtendedTooltip name="ОтветственныйРасширеннаяПодсказка" id="24"/>
 				</LabelField>
-				<LabelField name="Комментарий" id="25">
-					<DataPath>Список.Комментарий</DataPath>
-					<ContextMenu name="КомментарийКонтекстноеМеню" id="26"/>
-					<ExtendedTooltip name="КомментарийРасширеннаяПодсказка" id="27"/>
+				<LabelField name="КоличествоСтрок" id="46">
+					<DataPath>Список.КоличествоСтрок</DataPath>
+					<Visible>false</Visible>
+					<ContextMenu name="КоличествоСтрокКонтекстноеМеню" id="47"/>
+					<ExtendedTooltip name="КоличествоСтрокРасширеннаяПодсказка" id="48"/>
+				</LabelField>
+				<LabelField name="Ссылка" id="40">
+					<DataPath>Список.Ref</DataPath>
+					<UserVisible>
+						<xr:Common>false</xr:Common>
+					</UserVisible>
+					<ContextMenu name="СсылкаКонтекстноеМеню" id="41"/>
+					<ExtendedTooltip name="СсылкаРасширеннаяПодсказка" id="42"/>
 				</LabelField>
 			</ChildItems>
 		</Table>
@@ -121,6 +163,9 @@
 				<v8:Type>cfg:DynamicList</v8:Type>
 			</Type>
 			<MainAttribute>true</MainAttribute>
+			<UseAlways>
+				<Field>Список.Ref</Field>
+			</UseAlways>
 			<Settings xsi:type="DynamicList">
 				<ManualQuery>false</ManualQuery>
 				<DynamicDataRead>true</DynamicDataRead>
