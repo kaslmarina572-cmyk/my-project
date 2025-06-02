@@ -4,6 +4,9 @@
 		<ExcludedCommand>Delete</ExcludedCommand>
 	</CommandSet>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
 	<ChildItems>
 		<UsualGroup name="СписокКомпоновщикНастроекПользовательскиеНастройки" id="1">
 			<Title>
@@ -82,6 +85,52 @@
 					<ContextMenu name="НомерКонтекстноеМеню" id="20"/>
 					<ExtendedTooltip name="НомерРасширеннаяПодсказка" id="21"/>
 				</LabelField>
+				<LabelField name="ДатаПриказа" id="37">
+					<DataPath>Список.ДатаПриказа</DataPath>
+					<ContextMenu name="ДатаПриказаКонтекстноеМеню" id="38"/>
+					<ExtendedTooltip name="ДатаПриказаРасширеннаяПодсказка" id="39"/>
+				</LabelField>
+				<LabelField name="НомерПриказа" id="40">
+					<DataPath>Список.НомерПриказа</DataPath>
+					<ContextMenu name="НомерПриказаКонтекстноеМеню" id="41"/>
+					<ExtendedTooltip name="НомерПриказаРасширеннаяПодсказка" id="42"/>
+				</LabelField>
+				<LabelField name="ДатаНачалаУчебныйГод" id="43">
+					<DataPath>Список.ДатаНачалаУчебныйГод</DataPath>
+					<ContextMenu name="ДатаНачалаУчебныйГодКонтекстноеМеню" id="44"/>
+					<ExtendedTooltip name="ДатаНачалаУчебныйГодРасширеннаяПодсказка" id="45"/>
+				</LabelField>
+				<LabelField name="ДатаОкончанияУчебныйГод" id="46">
+					<DataPath>Список.ДатаОкончанияУчебныйГод</DataPath>
+					<ContextMenu name="ДатаОкончанияУчебныйГодКонтекстноеМеню" id="47"/>
+					<ExtendedTooltip name="ДатаОкончанияУчебныйГодРасширеннаяПодсказка" id="48"/>
+				</LabelField>
+				<LabelField name="ДатаЗаседанияУченогоСовета" id="49">
+					<DataPath>Список.ДатаЗаседанияУченогоСовета</DataPath>
+					<ContextMenu name="ДатаЗаседанияУченогоСоветаКонтекстноеМеню" id="50"/>
+					<ExtendedTooltip name="ДатаЗаседанияУченогоСоветаРасширеннаяПодсказка" id="51"/>
+				</LabelField>
+				<LabelField name="ВидИзбрания" id="52">
+					<DataPath>Список.ВидИзбрания</DataPath>
+					<ContextMenu name="ВидИзбранияКонтекстноеМеню" id="53"/>
+					<ExtendedTooltip name="ВидИзбранияРасширеннаяПодсказка" id="54"/>
+				</LabelField>
+				<LabelField name="КатегорияПерсонала" id="55">
+					<DataPath>Список.КатегорияПерсонала</DataPath>
+					<ContextMenu name="КатегорияПерсоналаКонтекстноеМеню" id="56"/>
+					<ExtendedTooltip name="КатегорияПерсоналаРасширеннаяПодсказка" id="57"/>
+				</LabelField>
+				<LabelField name="КраткийСоставДокумента" id="34">
+					<DataPath>Список.КраткийСоставДокумента</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Сотрудники</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="КраткийСоставДокументаКонтекстноеМеню" id="35"/>
+					<ExtendedTooltip name="КраткийСоставДокументаРасширеннаяПодсказка" id="36"/>
+				</LabelField>
 				<LabelField name="Комментарий" id="25">
 					<DataPath>Список.Комментарий</DataPath>
 					<ContextMenu name="КомментарийКонтекстноеМеню" id="26"/>
@@ -91,6 +140,12 @@
 					<DataPath>Список.Ответственный</DataPath>
 					<ContextMenu name="ОтветственныйКонтекстноеМеню" id="23"/>
 					<ExtendedTooltip name="ОтветственныйРасширеннаяПодсказка" id="24"/>
+				</LabelField>
+				<LabelField name="КоличествоСтрок" id="31">
+					<DataPath>Список.КоличествоСтрок</DataPath>
+					<Visible>false</Visible>
+					<ContextMenu name="КоличествоСтрокКонтекстноеМеню" id="32"/>
+					<ExtendedTooltip name="КоличествоСтрокРасширеннаяПодсказка" id="33"/>
 				</LabelField>
 				<LabelField name="Ссылка" id="28">
 					<DataPath>Список.Ref</DataPath>

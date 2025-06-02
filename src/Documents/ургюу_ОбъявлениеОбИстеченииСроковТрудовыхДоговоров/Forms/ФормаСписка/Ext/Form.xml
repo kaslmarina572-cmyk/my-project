@@ -4,6 +4,9 @@
 		<ExcludedCommand>Delete</ExcludedCommand>
 	</CommandSet>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
 	<ChildItems>
 		<UsualGroup name="СписокКомпоновщикНастроекПользовательскиеНастройки" id="1">
 			<Title>
@@ -92,6 +95,27 @@
 					<ContextMenu name="КатегорияПерсоналаКонтекстноеМеню" id="32"/>
 					<ExtendedTooltip name="КатегорияПерсоналаРасширеннаяПодсказка" id="33"/>
 				</LabelField>
+				<LabelField name="ДатаНачалаИстеченияСроков" id="43">
+					<DataPath>Список.ДатаНачалаИстеченияСроков</DataPath>
+					<ContextMenu name="ДатаНачалаИстеченияСроковКонтекстноеМеню" id="44"/>
+					<ExtendedTooltip name="ДатаНачалаИстеченияСроковРасширеннаяПодсказка" id="45"/>
+				</LabelField>
+				<LabelField name="ДатаОкончанияИстеченияСроков" id="46">
+					<DataPath>Список.ДатаОкончанияИстеченияСроков</DataPath>
+					<ContextMenu name="ДатаОкончанияИстеченияСроковКонтекстноеМеню" id="47"/>
+					<ExtendedTooltip name="ДатаОкончанияИстеченияСроковРасширеннаяПодсказка" id="48"/>
+				</LabelField>
+				<LabelField name="КраткийСоставДокумента" id="37">
+					<DataPath>Список.КраткийСоставДокумента</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Сотрудники</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="КраткийСоставДокументаКонтекстноеМеню" id="38"/>
+					<ExtendedTooltip name="КраткийСоставДокументаРасширеннаяПодсказка" id="39"/>
+				</LabelField>
 				<LabelField name="Комментарий" id="22">
 					<DataPath>Список.Комментарий</DataPath>
 					<ContextMenu name="КомментарийКонтекстноеМеню" id="23"/>
@@ -102,6 +126,21 @@
 					<ContextMenu name="ОтветственныйКонтекстноеМеню" id="26"/>
 					<ExtendedTooltip name="ОтветственныйРасширеннаяПодсказка" id="27"/>
 				</LabelField>
+				<LabelField name="КоличествоСтрок" id="40">
+					<DataPath>Список.КоличествоСтрок</DataPath>
+					<Visible>false</Visible>
+					<ContextMenu name="КоличествоСтрокКонтекстноеМеню" id="41"/>
+					<ExtendedTooltip name="КоличествоСтрокРасширеннаяПодсказка" id="42"/>
+				</LabelField>
+				<InputField name="Ссылка" id="34">
+					<DataPath>Список.Ref</DataPath>
+					<UserVisible>
+						<xr:Common>false</xr:Common>
+					</UserVisible>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="СсылкаКонтекстноеМеню" id="35"/>
+					<ExtendedTooltip name="СсылкаРасширеннаяПодсказка" id="36"/>
+				</InputField>
 			</ChildItems>
 		</Table>
 	</ChildItems>
@@ -111,6 +150,9 @@
 				<v8:Type>cfg:DynamicList</v8:Type>
 			</Type>
 			<MainAttribute>true</MainAttribute>
+			<UseAlways>
+				<Field>Список.Ref</Field>
+			</UseAlways>
 			<Settings xsi:type="DynamicList">
 				<ManualQuery>false</ManualQuery>
 				<DynamicDataRead>true</DynamicDataRead>

@@ -345,6 +345,7 @@
 					</Synonym>
 					<Comment/>
 					<Type>
+						<v8:Type>cfg:CatalogRef.ОснованияЗаключенияСрочныхТрудовыхДоговоров</v8:Type>
 						<v8:Type>cfg:CatalogRef.Сотрудники</v8:Type>
 						<v8:Type>cfg:CatalogRef.ургюу_Категории</v8:Type>
 						<v8:Type>cfg:CatalogRef.ПоказателиРасчетаЗарплаты</v8:Type>

@@ -125,6 +125,7 @@
 			<DefinedType>ОснованиеУдержания</DefinedType>
 			<DefinedType>ТерриторияВыполненияРаботВОрганизации</DefinedType>
 			<DefinedType>ОбъектСНастраиваемымПорядком</DefinedType>
+			<DefinedType>ОбъектСНастраиваемымПредставлением</DefinedType>
 			<Constant>СтруктураПредприятияНеСоответствуетСтруктуреЮридическихЛиц</Constant>
 			<CommonForm>ВводКоличестваСтавок</CommonForm>
 			<Catalog>ВидыВычетовНДФЛ</Catalog>
@@ -262,6 +263,7 @@
 			<InformationRegister>ургюу_ИзбранныеСотрудники</InformationRegister>
 			<InformationRegister>ургюу_ЗаявленияПоКонкурсу</InformationRegister>
 			<InformationRegister>ургюу_ОснованиеОбъявлениеКонкурса</InformationRegister>
+			<InformationRegister>ургюу_СрокПредыдущегоИзбранияПоКонкурсу</InformationRegister>
 			<AccumulationRegister>БронированиеШтатныхЕдиницОрганизаций</AccumulationRegister>
 			<ChartOfCharacteristicTypes>ДополнительныеРеквизитыИСведения</ChartOfCharacteristicTypes>
 			<ChartOfCharacteristicTypes>ургюу_Константы</ChartOfCharacteristicTypes>
