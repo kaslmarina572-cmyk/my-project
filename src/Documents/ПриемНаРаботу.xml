@@ -968,6 +968,23 @@
 					</Type>
 				</Properties>
 			</Attribute>
+			<Attribute uuid="15741e32-c1ce-4b63-b794-9f71e7b6509e">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>КоличествоСтавок</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>33fca5e0-ea3f-469f-a0e4-ea704e8da9f0</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>22</v8:Digits>
+							<v8:FractionDigits>20</v8:FractionDigits>
+							<v8:AllowedSign>Nonnegative</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Properties>
+			</Attribute>
 			<Form>ФормаДокумента</Form>
 			<TabularSection uuid="6331f8be-79d9-4914-8ba2-a0e6a8384b58">
 				<InternalInfo>
