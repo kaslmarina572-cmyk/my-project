@@ -286,6 +286,61 @@
 		</right>
 	</object>
 	<object>
+		<name>InformationRegister.ургюу_СрокПредыдущегоИзбранияПоКонкурсу</name>
+		<right>
+			<name>Read</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>Update</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>InformationRegister.ургюу_СрокПредыдущегоИзбранияПоКонкурсу.StandardAttribute.Active</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>InformationRegister.ургюу_СрокПредыдущегоИзбранияПоКонкурсу.StandardAttribute.LineNumber</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>InformationRegister.ургюу_СрокПредыдущегоИзбранияПоКонкурсу.StandardAttribute.Recorder</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>InformationRegister.ургюу_СрокПредыдущегоИзбранияПоКонкурсу.StandardAttribute.Period</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
 		<name>InformationRegister.ургюу_ОбъявлениеКонкурса.Dimension.ОбъявлениеКонкурса</name>
 		<right>
 			<name>View</name>
@@ -298,6 +353,17 @@
 	</object>
 	<object>
 		<name>InformationRegister.ургюу_ОснованиеОбъявлениеКонкурса.Resource.ДатаИстеченияСрокаТрудовогоДоговора</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>InformationRegister.ургюу_СрокПредыдущегоИзбранияПоКонкурсу.Dimension.Сотрудник</name>
 		<right>
 			<name>View</name>
 			<value>false</value>
@@ -794,6 +860,17 @@
 		</right>
 	</object>
 	<object>
+		<name>InformationRegister.ургюу_СрокПредыдущегоИзбранияПоКонкурсу.Resource.ДатаОкончания</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
 		<name>InformationRegister.ургюу_ОснованиеОбъявлениеКонкурса</name>
 		<right>
 			<name>Read</name>
@@ -861,6 +938,17 @@
 	</object>
 	<object>
 		<name>InformationRegister.ургюу_ОснованиеОбъявлениеКонкурса.Resource.ВидЗанятости</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>InformationRegister.ургюу_СрокПредыдущегоИзбранияПоКонкурсу.Resource.ДатаНачала</name>
 		<right>
 			<name>View</name>
 			<value>false</value>
