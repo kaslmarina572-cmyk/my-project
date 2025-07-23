@@ -89,6 +89,7 @@
 			<CommonPicture>Скрепка</CommonPicture>
 			<CommonPicture>Сумма</CommonPicture>
 			<CommonPicture>ургюу_Логотип</CommonPicture>
+			<CommonPicture>ургюу_ДоговорГПХ</CommonPicture>
 			<Role>БазовыеПраваАналитикаДанных</Role>
 			<Role>ургюу_ДобавлениеИзменениеКонкурс</Role>
 			<Role>ургюу_ДобавлениеИзменениеПоказателиВПО1</Role>
@@ -121,6 +122,9 @@
 			<CommonModule>УчетДоговоровГПХВызовСервера</CommonModule>
 			<CommonModule>УчетДоговоровГПХКлиент</CommonModule>
 			<CommonModule>РасчетНВС</CommonModule>
+			<CommonModule>УчетДоговоровГПХПолучениеДополнительныхДанныхСервер</CommonModule>
+			<CommonModule>УчетДоговоровГПХПодборКлиент</CommonModule>
+			<CommonModule>УчетДоговоровГПХКонтрольКадровыхПриказов</CommonModule>
 			<EventSubscription>ЗаписатьВерсиюДокументаЗарплатаКадрыРасширенная</EventSubscription>
 			<SettingsStorage>ХранилищеВариантовОтчетов</SettingsStorage>
 			<DefinedType>ВладелецПрисоединенныхФайлов</DefinedType>
@@ -193,6 +197,9 @@
 			<Catalog>ВидыУчебнойПреподавательскойРаботы</Catalog>
 			<Catalog>ВидыРаботГПХ</Catalog>
 			<Catalog>ПреподаваемыеДисциплины</Catalog>
+			<Catalog>ДолжностиГПХ</Catalog>
+			<Catalog>ДоговорыГПХСтатусыДокументов</Catalog>
+			<Catalog>УровниПодготовкиОбучающихся</Catalog>
 			<Document>ГрафикОтпусков</Document>
 			<Document>ДоговорЗаймаСотруднику</Document>
 			<Document>ДоговорРаботыУслуги</Document>
@@ -221,6 +228,8 @@
 			<Document>ургюу_ФормированиеПремиальныхФондов</Document>
 			<Document>УтверждениеТарифнойСетки</Document>
 			<Document>СметаГПХ</Document>
+			<Document>АктПриемкиВыполненныхРаботОказанныхУслуг</Document>
+			<Document>РазмерыСтавокДляРасчетаГПХ</Document>
 			<Enum>ВариантыИспользованияПериодаНачисления</Enum>
 			<Enum>ВидыДоговоровССотрудниками</Enum>
 			<Enum>ВидыЗанятости</Enum>
@@ -260,6 +269,10 @@
 			<Enum>ургюу_РешенияУченогоСовета</Enum>
 			<Enum>ургюу_УсловияТруда</Enum>
 			<Enum>СпособРасчетаОплаты</Enum>
+			<Enum>КФО</Enum>
+			<Enum>СпортивныеИлиПочетныеЗвания</Enum>
+			<Enum>ТипыДоговоровГПХ</Enum>
+			<Enum>ПечатьПунктов</Enum>
 			<Report>Доработка_СтатистикаПерсонала</Report>
 			<Report>ургюу_СписокШтатныхРаботников</Report>
 			<Report>ШтатноеРасписаниеНачисления</Report>
@@ -280,6 +293,10 @@
 			<InformationRegister>ШтатноеРасписаниеОрганизаций</InformationRegister>
 			<InformationRegister>СуффиксыНомеровДокументовГПХ</InformationRegister>
 			<InformationRegister>КоэффициентыВидовУчебноПреподавательскойРаботы</InformationRegister>
+			<InformationRegister>РазмерыСтавокДляРасчетаГПХ</InformationRegister>
+			<InformationRegister>ДанныеДоговоровГПХ</InformationRegister>
+			<InformationRegister>ДанныеАктовГПХ</InformationRegister>
+			<InformationRegister>СотрудникиДоговоровГПХ</InformationRegister>
 			<AccumulationRegister>БронированиеШтатныхЕдиницОрганизаций</AccumulationRegister>
 			<AccumulationRegister>НачисленияПоСметамГПХ</AccumulationRegister>
 			<ChartOfCharacteristicTypes>ДополнительныеРеквизитыИСведения</ChartOfCharacteristicTypes>

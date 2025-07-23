@@ -14,7 +14,10 @@
 			<IncludeInCommandInterface>true</IncludeInCommandInterface>
 			<UseOneCommand>false</UseOneCommand>
 			<Explanation/>
-			<Picture/>
+			<Picture>
+				<xr:Ref>CommonPicture.ургюу_ДоговорГПХ</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
 			<Content>
 				<xr:Item xsi:type="xr:MDObjectRef">Report.АнализСметГПХ</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Catalog.ВидыДоговоровГПХ</xr:Item>
@@ -27,6 +30,19 @@
 				<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.СуффиксыНомеровДокументовГПХ</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">AccumulationRegister.НачисленияПоСметамГПХ</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.КоэффициентыВидовУчебноПреподавательскойРаботы</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.ДоговорРаботыУслуги</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">CommonPicture.ургюу_ДоговорГПХ</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Catalog.УровниПодготовкиОбучающихся</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Catalog.ДоговорыГПХСтатусыДокументов</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Catalog.ДолжностиГПХ</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Enum.ТипыДоговоровГПХ</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Enum.СпортивныеИлиПочетныеЗвания</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.СотрудникиДоговоровГПХ</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.ДанныеАктовГПХ</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.ДанныеДоговоровГПХ</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.РазмерыСтавокДляРасчетаГПХ</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Enum.ПечатьПунктов</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.РазмерыСтавокДляРасчетаГПХ</xr:Item>
 			</Content>
 		</Properties>
 		<ChildObjects/>
