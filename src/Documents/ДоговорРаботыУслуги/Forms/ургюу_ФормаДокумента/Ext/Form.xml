@@ -609,12 +609,6 @@
 							<ShowTitle>false</ShowTitle>
 							<ExtendedTooltip name="ГруппаВыполнениеТрудовойФункцииСШРРасширеннаяПодсказка" id="343"/>
 							<ChildItems>
-								<InputField name="ВыполнениеТрудовойФункцииПодразделение" id="336">
-									<DataPath>Объект.ургюу_ВыполнениеТрудовойФункцииПодразделение</DataPath>
-									<AutoMarkIncomplete>true</AutoMarkIncomplete>
-									<ContextMenu name="ВыполнениеТрудовойФункцииПодразделениеКонтекстноеМеню" id="337"/>
-									<ExtendedTooltip name="ВыполнениеТрудовойФункцииПодразделениеРасширеннаяПодсказка" id="338"/>
-								</InputField>
 								<InputField name="ВыполнениеТрудовойФункцииДолжность" id="339">
 									<DataPath>Объект.ургюу_ВыполнениеТрудовойФункцииДолжность</DataPath>
 									<AutoMarkIncomplete>true</AutoMarkIncomplete>
