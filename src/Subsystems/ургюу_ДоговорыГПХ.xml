@@ -43,6 +43,7 @@
 				<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.РазмерыСтавокДляРасчетаГПХ</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Enum.ПечатьПунктов</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Document.РазмерыСтавокДляРасчетаГПХ</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">AccumulationRegister.ургюу_НачисленияПоДоговорамГПХ</xr:Item>
 			</Content>
 		</Properties>
 		<ChildObjects/>

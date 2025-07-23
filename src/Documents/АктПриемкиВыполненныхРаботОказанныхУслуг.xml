@@ -29,6 +29,7 @@
 			<Comment/>
 			<ExtendedConfigurationObject>78f006f4-839b-4d33-8b25-c8809c35dc3e</ExtendedConfigurationObject>
 			<RegisterRecords>
+				<xr:Item xsi:type="xr:MDObjectRef">AccumulationRegister.ургюу_НачисленияПоДоговорамГПХ</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.ДанныеАктовГПХ</xr:Item>
 			</RegisterRecords>
 		</Properties>

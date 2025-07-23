@@ -217,7 +217,7 @@
 									<ExtendedTooltip name="ГруппаДатаНомерРасширеннаяПодсказка" id="241"/>
 									<ChildItems>
 										<InputField name="НомерОбъекта" id="248">
-											<DataPath>Объект.НомерОбъекта</DataPath>
+											<DataPath>Объект.ургюу_НомерОбъекта</DataPath>
 											<SkipOnInput>true</SkipOnInput>
 											<HorizontalAlign>Center</HorizontalAlign>
 											<Width>8</Width>
@@ -240,7 +240,7 @@
 											<ExtendedTooltip name="НадписьСуффиксНомерОбъектаРасширеннаяПодсказка" id="256"/>
 										</LabelDecoration>
 										<InputField name="СуффиксНомерОбъекта" id="251">
-											<DataPath>Объект.СуффиксНомерОбъекта</DataPath>
+											<DataPath>Объект.ургюу_СуффиксНомерОбъекта</DataPath>
 											<SkipOnInput>true</SkipOnInput>
 											<TitleLocation>None</TitleLocation>
 											<HorizontalAlign>Center</HorizontalAlign>
@@ -285,7 +285,7 @@
 									<ExtendedTooltip name="ГруппаДополнительнаяНумерацияРасширеннаяПодсказка" id="247"/>
 									<ChildItems>
 										<InputField name="ВходящийНомер" id="237">
-											<DataPath>Объект.ВходящийНомер</DataPath>
+											<DataPath>Объект.ургюу_ВходящийНомер</DataPath>
 											<ToolTip>
 												<v8:item>
 													<v8:lang>ru</v8:lang>
@@ -340,7 +340,7 @@
 			<ExtendedTooltip name="ГруппаШапка2РасширеннаяПодсказка" id="245"/>
 			<ChildItems>
 				<InputField name="СтатусДокумента" id="344">
-					<DataPath>Объект.СтатусДокумента</DataPath>
+					<DataPath>Объект.ургюу_СтатусДокумента</DataPath>
 					<ContextMenu name="СтатусДокументаКонтекстноеМеню" id="345"/>
 					<ExtendedTooltip name="СтатусДокументаРасширеннаяПодсказка" id="346"/>
 					<Events>
@@ -348,7 +348,7 @@
 					</Events>
 				</InputField>
 				<InputField name="ВидОперации" id="221">
-					<DataPath>Объект.ВидОперации</DataPath>
+					<DataPath>Объект.ургюу_ВидОперации</DataPath>
 					<QuickChoice>true</QuickChoice>
 					<ContextMenu name="ВидОперацииКонтекстноеМеню" id="222"/>
 					<ExtendedTooltip name="ВидОперацииРасширеннаяПодсказка" id="223"/>
@@ -415,7 +415,7 @@
 							</Events>
 						</InputField>
 						<CheckBoxField name="ЭтоВременныйТворческийКоллектив" id="300">
-							<DataPath>Объект.ЭтоВременныйТворческийКоллектив</DataPath>
+							<DataPath>Объект.ургюу_ЭтоВременныйТворческийКоллектив</DataPath>
 							<TitleLocation>Right</TitleLocation>
 							<CheckBoxType>Auto</CheckBoxType>
 							<ContextMenu name="ЭтоВременныйТворческийКоллективКонтекстноеМеню" id="301"/>
@@ -425,7 +425,7 @@
 							</Events>
 						</CheckBoxField>
 						<LabelField name="ВнештатныйСотрудник" id="28">
-							<DataPath>Объект.ВнештатныйСотрудник</DataPath>
+							<DataPath>Объект.ургюу_ВнештатныйСотрудник</DataPath>
 							<TitleLocation>None</TitleLocation>
 							<EditMode>EnterOnInput</EditMode>
 							<Format>
@@ -465,7 +465,7 @@
 					<ExtendedTooltip name="ДанныеСотрудникаРасширеннаяПодсказка" id="402"/>
 					<ChildItems>
 						<InputField name="УченаяСтепень" id="403">
-							<DataPath>Объект.УченаяСтепень</DataPath>
+							<DataPath>Объект.ургюу_УченаяСтепень</DataPath>
 							<ContextMenu name="УченаяСтепеньКонтекстноеМеню" id="404"/>
 							<ExtendedTooltip name="УченаяСтепеньРасширеннаяПодсказка" id="405"/>
 							<Events>
@@ -473,7 +473,7 @@
 							</Events>
 						</InputField>
 						<InputField name="УченоеЗвание" id="406">
-							<DataPath>Объект.УченоеЗвание</DataPath>
+							<DataPath>Объект.ургюу_УченоеЗвание</DataPath>
 							<ContextMenu name="УченоеЗваниеКонтекстноеМеню" id="407"/>
 							<ExtendedTooltip name="УченоеЗваниеРасширеннаяПодсказка" id="408"/>
 							<Events>
@@ -481,7 +481,7 @@
 							</Events>
 						</InputField>
 						<InputField name="СпортивноеИлиПочетноеЗвание" id="409">
-							<DataPath>Объект.СпортивноеИлиПочетноеЗвание</DataPath>
+							<DataPath>Объект.ургюу_СпортивноеИлиПочетноеЗвание</DataPath>
 							<ContextMenu name="СпортивноеИлиПочетноеЗваниеКонтекстноеМеню" id="410"/>
 							<ExtendedTooltip name="СпортивноеИлиПочетноеЗваниеРасширеннаяПодсказка" id="411"/>
 							<Events>
@@ -538,7 +538,7 @@
 					<ExtendedTooltip name="ГруппаВыборИсходногоДоговораРасширеннаяПодсказка" id="288"/>
 					<ChildItems>
 						<InputField name="ИсходныйДоговор" id="224">
-							<DataPath>Объект.ИсходныйДоговор</DataPath>
+							<DataPath>Объект.ургюу_ИсходныйДоговор</DataPath>
 							<SkipOnInput>false</SkipOnInput>
 							<Title>
 								<v8:item>
@@ -582,7 +582,7 @@
 					<ExtendedTooltip name="ГруппаВыполнениеТрудовойФункцииРасширеннаяПодсказка" id="332"/>
 					<ChildItems>
 						<CheckBoxField name="ВыполнениеТрудовойФункции" id="333">
-							<DataPath>Объект.ВыполнениеТрудовойФункции</DataPath>
+							<DataPath>Объект.ургюу_ВыполнениеТрудовойФункции</DataPath>
 							<CheckBoxType>Auto</CheckBoxType>
 							<ContextMenu name="ВыполнениеТрудовойФункцииКонтекстноеМеню" id="334"/>
 							<ExtendedTooltip name="ВыполнениеТрудовойФункцииРасширеннаяПодсказка" id="335"/>
@@ -610,13 +610,13 @@
 							<ExtendedTooltip name="ГруппаВыполнениеТрудовойФункцииСШРРасширеннаяПодсказка" id="343"/>
 							<ChildItems>
 								<InputField name="ВыполнениеТрудовойФункцииПодразделение" id="336">
-									<DataPath>Объект.ВыполнениеТрудовойФункцииПодразделение</DataPath>
+									<DataPath>Объект.ургюу_ВыполнениеТрудовойФункцииПодразделение</DataPath>
 									<AutoMarkIncomplete>true</AutoMarkIncomplete>
 									<ContextMenu name="ВыполнениеТрудовойФункцииПодразделениеКонтекстноеМеню" id="337"/>
 									<ExtendedTooltip name="ВыполнениеТрудовойФункцииПодразделениеРасширеннаяПодсказка" id="338"/>
 								</InputField>
 								<InputField name="ВыполнениеТрудовойФункцииДолжность" id="339">
-									<DataPath>Объект.ВыполнениеТрудовойФункцииДолжность</DataPath>
+									<DataPath>Объект.ургюу_ВыполнениеТрудовойФункцииДолжность</DataPath>
 									<AutoMarkIncomplete>true</AutoMarkIncomplete>
 									<ChoiceListButton>true</ChoiceListButton>
 									<ContextMenu name="ВыполнениеТрудовойФункцииДолжностьКонтекстноеМеню" id="340"/>
@@ -626,7 +626,7 @@
 									</Events>
 								</InputField>
 								<InputField name="ВыполнениеТрудовойФункцииКоличествоСтавок" id="371">
-									<DataPath>Объект.ВыполнениеТрудовойФункцииКоличествоСтавок</DataPath>
+									<DataPath>Объект.ургюу_ВыполнениеТрудовойФункцииКоличествоСтавок</DataPath>
 									<ChoiceButton>false</ChoiceButton>
 									<SpinButton>true</SpinButton>
 									<MinValue xsi:type="xs:decimal">0</MinValue>
@@ -721,7 +721,7 @@
 													<ExtendedTooltip name="Группа2РасширеннаяПодсказка" id="127"/>
 													<ChildItems>
 														<InputField name="ВидДоговора" id="132">
-															<DataPath>Объект.ВидДоговора</DataPath>
+															<DataPath>Объект.ургюу_ВидДоговора</DataPath>
 															<ContextMenu name="ВидДоговораКонтекстноеМеню" id="133"/>
 															<ExtendedTooltip name="ВидДоговораРасширеннаяПодсказка" id="134"/>
 															<Events>
@@ -731,7 +731,7 @@
 													</ChildItems>
 												</UsualGroup>
 												<InputField name="ДолжностьГПХ" id="214">
-													<DataPath>Объект.ДолжностьГПХ</DataPath>
+													<DataPath>Объект.ургюу_ДолжностьГПХ</DataPath>
 													<ClearButton>true</ClearButton>
 													<ContextMenu name="ДолжностьГПХКонтекстноеМеню" id="215"/>
 													<ExtendedTooltip name="ДолжностьГПХРасширеннаяПодсказка" id="216"/>
@@ -759,7 +759,7 @@
 													<ExtendedTooltip name="ГруппаСметаРасширеннаяПодсказка" id="293"/>
 													<ChildItems>
 														<InputField name="Смета" id="110">
-															<DataPath>Объект.Смета</DataPath>
+															<DataPath>Объект.ургюу_Смета</DataPath>
 															<Title>
 																<v8:item>
 																	<v8:lang>ru</v8:lang>
@@ -810,7 +810,7 @@
 													</ChildItems>
 												</UsualGroup>
 												<InputField name="ТипДоговора" id="412">
-													<DataPath>Объект.ТипДоговора</DataPath>
+													<DataPath>Объект.ургюу_ТипДоговора</DataPath>
 													<ContextMenu name="ТипДоговораКонтекстноеМеню" id="413"/>
 													<ExtendedTooltip name="ТипДоговораРасширеннаяПодсказка" id="414"/>
 												</InputField>
@@ -973,7 +973,7 @@
 											<ExtendedTooltip name="ГруппаУровеньПодготовкиОбучающихсяРасширеннаяПодсказка" id="356"/>
 											<ChildItems>
 												<CheckBoxField name="УровеньПодготовкиОбучающихсяВШапке" id="357">
-													<DataPath>Объект.УровеньПодготовкиОбучающихсяВШапке</DataPath>
+													<DataPath>Объект.ургюу_УровеньПодготовкиОбучающихсяВШапке</DataPath>
 													<Title>
 														<v8:item>
 															<v8:lang>ru</v8:lang>
@@ -989,7 +989,7 @@
 													</Events>
 												</CheckBoxField>
 												<InputField name="УровеньПодготовкиОбучающихся" id="360">
-													<DataPath>Объект.УровеньПодготовкиОбучающихся</DataPath>
+													<DataPath>Объект.ургюу_УровеньПодготовкиОбучающихся</DataPath>
 													<TitleLocation>None</TitleLocation>
 													<ContextMenu name="УровеньПодготовкиОбучающихсяКонтекстноеМеню" id="361"/>
 													<ExtendedTooltip name="УровеньПодготовкиОбучающихсяРасширеннаяПодсказка" id="362"/>
@@ -1019,7 +1019,7 @@
 											<ExtendedTooltip name="ГруппаПодразделениеЗатратРасширеннаяПодсказка" id="364"/>
 											<ChildItems>
 												<CheckBoxField name="ПодразделениеЗатратВШапке" id="365">
-													<DataPath>Объект.ПодразделениеЗатратВШапке</DataPath>
+													<DataPath>Объект.ургюу_ПодразделениеЗатратВШапке</DataPath>
 													<Title>
 														<v8:item>
 															<v8:lang>ru</v8:lang>
@@ -1035,7 +1035,7 @@
 													</Events>
 												</CheckBoxField>
 												<InputField name="ПодразделениеЗатрат" id="368">
-													<DataPath>Объект.ПодразделениеЗатрат</DataPath>
+													<DataPath>Объект.ургюу_ПодразделениеЗатрат</DataPath>
 													<TitleLocation>None</TitleLocation>
 													<ContextMenu name="ПодразделениеЗатратКонтекстноеМеню" id="369"/>
 													<ExtendedTooltip name="ПодразделениеЗатратРасширеннаяПодсказка" id="370"/>
@@ -1334,7 +1334,7 @@
 							<EnableStartDrag>true</EnableStartDrag>
 							<EnableDrag>true</EnableDrag>
 							<FileDragMode>AsFile</FileDragMode>
-							<DataPath>Объект.ВременныйТворческийКоллектив</DataPath>
+							<DataPath>Объект.ургюу_ВременныйТворческийКоллектив</DataPath>
 							<CommandSet>
 								<ExcludedCommand>Copy</ExcludedCommand>
 							</CommandSet>
@@ -1371,14 +1371,14 @@
 							</Events>
 							<ChildItems>
 								<InputField name="ВременныйТворческийКоллективСотрудник" id="433">
-									<DataPath>Объект.ВременныйТворческийКоллектив.Сотрудник</DataPath>
+									<DataPath>Объект.ургюу_ВременныйТворческийКоллектив.Сотрудник</DataPath>
 									<EditMode>EnterOnInput</EditMode>
 									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
 									<ContextMenu name="ВременныйТворческийКоллективСотрудникКонтекстноеМеню" id="434"/>
 									<ExtendedTooltip name="ВременныйТворческийКоллективСотрудникРасширеннаяПодсказка" id="435"/>
 								</InputField>
 								<LabelField name="ВременныйТворческийКоллективВнештатныйСотрудник" id="436">
-									<DataPath>Объект.ВременныйТворческийКоллектив.ВнештатныйСотрудник</DataPath>
+									<DataPath>Объект.ургюу_ВременныйТворческийКоллектив.ВнештатныйСотрудник</DataPath>
 									<Title>
 										<v8:item>
 											<v8:lang>ru</v8:lang>

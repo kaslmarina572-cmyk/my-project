@@ -299,6 +299,7 @@
 			<InformationRegister>СотрудникиДоговоровГПХ</InformationRegister>
 			<AccumulationRegister>БронированиеШтатныхЕдиницОрганизаций</AccumulationRegister>
 			<AccumulationRegister>НачисленияПоСметамГПХ</AccumulationRegister>
+			<AccumulationRegister>ургюу_НачисленияПоДоговорамГПХ</AccumulationRegister>
 			<ChartOfCharacteristicTypes>ДополнительныеРеквизитыИСведения</ChartOfCharacteristicTypes>
 			<ChartOfCharacteristicTypes>ургюу_Константы</ChartOfCharacteristicTypes>
 			<ChartOfCalculationTypes>Начисления</ChartOfCalculationTypes>
