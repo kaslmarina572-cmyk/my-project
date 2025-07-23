@@ -145,6 +145,9 @@
 							<OpenButton>true</OpenButton>
 							<ContextMenu name="ОбъявлениеКонкурсаВыборовКонтекстноеМеню" id="53"/>
 							<ExtendedTooltip name="ОбъявлениеКонкурсаВыборовРасширеннаяПодсказка" id="54"/>
+							<Events>
+								<Event name="OnChange">ОбъявлениеКонкурсаВыборовПриИзменении</Event>
+							</Events>
 						</InputField>
 						<UsualGroup name="ГруппаПриказ" id="20">
 							<Title>
@@ -197,9 +200,67 @@
 						<InputField name="ПричинаПризнанияКонкурсаВыборовНесостоявшимися" id="105">
 							<DataPath>Объект.ПричинаПризнанияКонкурсаВыборовНесостоявшимися</DataPath>
 							<AutoMaxWidth>false</AutoMaxWidth>
+							<ListChoiceMode>true</ListChoiceMode>
 							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ChoiceList>
+								<xr:Item>
+									<xr:Presentation/>
+									<xr:CheckState>0</xr:CheckState>
+									<xr:Value xsi:type="FormChoiceListDesTimeValue">
+										<Presentation>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Отмена конкурса (выборов)</v8:content>
+											</v8:item>
+										</Presentation>
+										<Value xsi:type="xr:DesignTimeRef">Enum.ургюу_ПричиныПризнанияКонкурсаВыборовНесостоявшимися.EnumValue.ОтменаКонкурсаВыборов</Value>
+									</xr:Value>
+								</xr:Item>
+								<xr:Item>
+									<xr:Presentation/>
+									<xr:CheckState>0</xr:CheckState>
+									<xr:Value xsi:type="FormChoiceListDesTimeValue">
+										<Presentation>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Заявление на участие в конкурсе (выборах) отозвано</v8:content>
+											</v8:item>
+										</Presentation>
+										<Value xsi:type="xr:DesignTimeRef">Enum.ургюу_ПричиныПризнанияКонкурсаВыборовНесостоявшимися.EnumValue.ЗаявлениеНаУчастиеВКонкурсеВыборахОтозвано</Value>
+									</xr:Value>
+								</xr:Item>
+								<xr:Item>
+									<xr:Presentation/>
+									<xr:CheckState>0</xr:CheckState>
+									<xr:Value xsi:type="FormChoiceListDesTimeValue">
+										<Presentation>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Кандидат не избран</v8:content>
+											</v8:item>
+										</Presentation>
+										<Value xsi:type="xr:DesignTimeRef">Enum.ургюу_ПричиныПризнанияКонкурсаВыборовНесостоявшимися.EnumValue.КандидатНеИзбран</Value>
+									</xr:Value>
+								</xr:Item>
+								<xr:Item>
+									<xr:Presentation/>
+									<xr:CheckState>0</xr:CheckState>
+									<xr:Value xsi:type="FormChoiceListDesTimeValue">
+										<Presentation>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Заявления на участие в конкурсе (выборах) не поданы</v8:content>
+											</v8:item>
+										</Presentation>
+										<Value xsi:type="xr:DesignTimeRef">Enum.ургюу_ПричиныПризнанияКонкурсаВыборовНесостоявшимися.EnumValue.ЗаявленияНаУчастиеВКонкурсеВыборахНеПоданы</Value>
+									</xr:Value>
+								</xr:Item>
+							</ChoiceList>
 							<ContextMenu name="ПричинаПризнанияКонкурсаВыборовНесостоявшимисяКонтекстноеМеню" id="106"/>
 							<ExtendedTooltip name="ПричинаПризнанияКонкурсаВыборовНесостоявшимисяРасширеннаяПодсказка" id="107"/>
+							<Events>
+								<Event name="OnChange">ПричинаПризнанияКонкурсаВыборовНесостоявшимисяПриИзменении</Event>
+							</Events>
 						</InputField>
 					</ChildItems>
 				</UsualGroup>
@@ -235,23 +296,25 @@
 			<ContextMenu name="КатегорияДолжностиКонтекстноеМеню" id="62"/>
 			<ExtendedTooltip name="КатегорияДолжностиРасширеннаяПодсказка" id="63"/>
 		</InputField>
-		<Button name="Заполнить" id="26">
-			<Type>UsualButton</Type>
-			<CommandName>Form.Command.Заполнить</CommandName>
-			<Title>
-				<v8:item>
-					<v8:lang>ru</v8:lang>
-					<v8:content>Заполнить</v8:content>
-				</v8:item>
-			</Title>
-			<ExtendedTooltip name="ЗаполнитьРасширеннаяПодсказка" id="64"/>
-		</Button>
 		<Table name="Сотрудники" id="27">
-			<CommandBarLocation>None</CommandBarLocation>
 			<DataPath>Объект.Сотрудники</DataPath>
 			<RowFilter xsi:nil="true"/>
 			<ContextMenu name="СотрудникиКонтекстноеМеню" id="65"/>
-			<AutoCommandBar name="СотрудникиКоманднаяПанель" id="66"/>
+			<AutoCommandBar name="СотрудникиКоманднаяПанель" id="66">
+				<ChildItems>
+					<Button name="Заполнить" id="26">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Command.Заполнить</CommandName>
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Заполнить</v8:content>
+							</v8:item>
+						</Title>
+						<ExtendedTooltip name="ЗаполнитьРасширеннаяПодсказка" id="64"/>
+					</Button>
+				</ChildItems>
+			</AutoCommandBar>
 			<ExtendedTooltip name="СотрудникиРасширеннаяПодсказка" id="67"/>
 			<SearchStringAddition name="СотрудникиСтрокаПоиска" id="68">
 				<AdditionSource>
@@ -415,6 +478,8 @@
 		</Attribute>
 	</Attributes>
 	<Commands>
-		<Command name="Заполнить" id="25"/>
+		<Command name="Заполнить" id="25">
+			<Action>Заполнить</Action>
+		</Command>
 	</Commands>
 </Form>

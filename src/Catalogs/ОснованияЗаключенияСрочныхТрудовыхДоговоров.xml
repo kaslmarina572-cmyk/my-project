@@ -28,6 +28,7 @@
 			<Name>ОснованияЗаключенияСрочныхТрудовыхДоговоров</Name>
 			<Comment/>
 			<ExtendedConfigurationObject>d0a7b4ae-40c8-4914-92d5-ed292607ea67</ExtendedConfigurationObject>
+			<DescriptionLength>25</DescriptionLength>
 		</Properties>
 		<ChildObjects>
 			<Attribute uuid="e73efeb1-0b70-4f25-a7f4-69dffd3b9815">
