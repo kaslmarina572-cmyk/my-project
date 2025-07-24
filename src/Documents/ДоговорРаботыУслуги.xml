@@ -33,9 +33,9 @@
 			<NumberAllowedLength>Variable</NumberAllowedLength>
 			<DefaultObjectForm>Document.ДоговорРаботыУслуги.Form.ургюу_ФормаДокумента</DefaultObjectForm>
 			<RegisterRecords>
-				<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.ДанныеДоговоровГПХ</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.ургюу_ДанныеДоговоровГПХ</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">AccumulationRegister.ургюу_НачисленияПоДоговорамГПХ</xr:Item>
-				<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.СотрудникиДоговоровГПХ</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.ургюу_СотрудникиДоговоровГПХ</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">AccumulationRegister.НачисленияПоСметамГПХ</xr:Item>
 			</RegisterRecords>
 		</Properties>
@@ -449,7 +449,7 @@
 					</Synonym>
 					<Comment/>
 					<Type>
-						<v8:Type>cfg:CatalogRef.ВидыДоговоровГПХ</v8:Type>
+						<v8:Type>cfg:CatalogRef.ургюу_ВидыДоговоровГПХ</v8:Type>
 					</Type>
 					<PasswordMode>false</PasswordMode>
 					<Format/>
@@ -488,7 +488,7 @@
 					</Synonym>
 					<Comment/>
 					<Type>
-						<v8:Type>cfg:CatalogRef.ВидыОперацийДоговорГПХ</v8:Type>
+						<v8:Type>cfg:CatalogRef.ургюу_ВидыОперацийДоговорГПХ</v8:Type>
 					</Type>
 					<PasswordMode>false</PasswordMode>
 					<Format/>
@@ -831,7 +831,7 @@
 					</Synonym>
 					<Comment/>
 					<Type>
-						<v8:Type>cfg:CatalogRef.ДолжностиГПХ</v8:Type>
+						<v8:Type>cfg:CatalogRef.ургюу_ДолжностиГПХ</v8:Type>
 					</Type>
 					<PasswordMode>false</PasswordMode>
 					<Format/>
@@ -1084,7 +1084,7 @@
 					</Synonym>
 					<Comment/>
 					<Type>
-						<v8:Type>cfg:DocumentRef.СметаГПХ</v8:Type>
+						<v8:Type>cfg:DocumentRef.ургюу_СметаГПХ</v8:Type>
 					</Type>
 					<PasswordMode>false</PasswordMode>
 					<Format/>
@@ -1162,7 +1162,7 @@
 					</Synonym>
 					<Comment/>
 					<Type>
-						<v8:Type>cfg:CatalogRef.ДоговорыГПХСтатусыДокументов</v8:Type>
+						<v8:Type>cfg:CatalogRef.ургюу_ДоговорыГПХСтатусыДокументов</v8:Type>
 					</Type>
 					<PasswordMode>false</PasswordMode>
 					<Format/>
@@ -1175,7 +1175,7 @@
 					<MinValue xsi:nil="true"/>
 					<MaxValue xsi:nil="true"/>
 					<FillFromFillingValue>true</FillFromFillingValue>
-					<FillValue xsi:type="xr:DesignTimeRef">ee36353f-de75-4a2a-8dcb-76771385f0c4.da5ea306-b84c-406f-a7d6-93cd41469b9e</FillValue>
+					<FillValue xsi:type="xr:DesignTimeRef">Catalog.ургюу_ДоговорыГПХСтатусыДокументов.Получен</FillValue>
 					<FillChecking>ShowError</FillChecking>
 					<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
 					<ChoiceParameterLinks/>
@@ -1283,7 +1283,7 @@
 					</Synonym>
 					<Comment/>
 					<Type>
-						<v8:Type>cfg:CatalogRef.УровниПодготовкиОбучающихся</v8:Type>
+						<v8:Type>cfg:CatalogRef.ургюу_УровниПодготовкиОбучающихся</v8:Type>
 					</Type>
 					<PasswordMode>false</PasswordMode>
 					<Format/>
@@ -1545,7 +1545,7 @@
 							</Synonym>
 							<Comment/>
 							<Type>
-								<v8:Type>cfg:CatalogRef.ВидыРаботГПХ</v8:Type>
+								<v8:Type>cfg:CatalogRef.ургюу_ВидыРаботГПХ</v8:Type>
 							</Type>
 							<PasswordMode>false</PasswordMode>
 							<Format/>
@@ -1582,7 +1582,7 @@
 							</Synonym>
 							<Comment/>
 							<Type>
-								<v8:Type>cfg:CatalogRef.ПреподаваемыеДисциплины</v8:Type>
+								<v8:Type>cfg:CatalogRef.ургюу_ПреподаваемыеДисциплины</v8:Type>
 							</Type>
 							<PasswordMode>false</PasswordMode>
 							<Format/>
@@ -1782,7 +1782,7 @@
 							</Synonym>
 							<Comment/>
 							<Type>
-								<v8:Type>cfg:CatalogRef.УровниПодготовкиОбучающихся</v8:Type>
+								<v8:Type>cfg:CatalogRef.ургюу_УровниПодготовкиОбучающихся</v8:Type>
 							</Type>
 							<PasswordMode>false</PasswordMode>
 							<Format/>
@@ -2003,7 +2003,7 @@
 							</Synonym>
 							<Comment/>
 							<Type>
-								<v8:Type>cfg:CatalogRef.ДоговорыГПХСтатусыДокументов</v8:Type>
+								<v8:Type>cfg:CatalogRef.ургюу_ДоговорыГПХСтатусыДокументов</v8:Type>
 							</Type>
 							<PasswordMode>false</PasswordMode>
 							<Format/>

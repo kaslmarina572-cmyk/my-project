@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<PredefinedData xmlns="http://v8.1c.ru/8.3/xcf/predef" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="CatalogPredefinedItems" version="2.18">
+	<Item id="2bde3247-be41-4872-9d56-1c9439251d04">
+		<Name>АктыВыполненныхРабот</Name>
+		<Code>000000005</Code>
+		<Description>Акты выполненных работ</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="bed3bd77-5553-4785-b157-aa9cdabc9cf1">
+		<Name>Завершен</Name>
+		<Code>000000006</Code>
+		<Description>Завершен</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="b480e1ca-c209-45ff-8c36-af048bfc99fb">
+		<Name>НаПодписи</Name>
+		<Code>000000002</Code>
+		<Description>На подписи</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="349306bc-dfff-4247-9a78-e867e5a6c391">
+		<Name>Отменен</Name>
+		<Code>000000007</Code>
+		<Description>Отменен</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="fd2ddc7d-8353-4a4b-b042-d77174ffc2bb">
+		<Name>ПодписанБухгалтерией</Name>
+		<Code>000000004</Code>
+		<Description>Подписан бухгалтерией</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="908a547f-5b44-4c08-84b0-d1396a292024">
+		<Name>ПодписанРуководителем</Name>
+		<Code>000000003</Code>
+		<Description>Подписан руководителем</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="605d055d-b2cf-4038-96ef-302b1b8c3cc5">
+		<Name>Получен</Name>
+		<Code>000000001</Code>
+		<Description>Получен</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+</PredefinedData>

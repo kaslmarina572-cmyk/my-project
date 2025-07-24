@@ -51,7 +51,7 @@
 		</right>
 	</object>
 	<object>
-		<name>Report.АнализСметГПХ</name>
+		<name>Report.ургюу_АнализСметГПХ</name>
 		<right>
 			<name>Use</name>
 			<value>true</value>
@@ -62,7 +62,7 @@
 		</right>
 	</object>
 	<object>
-		<name>Document.СметаГПХ</name>
+		<name>Document.ургюу_СметаГПХ</name>
 		<right>
 			<name>Read</name>
 			<value>true</value>
@@ -77,7 +77,7 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.ВидыДоговоровГПХ</name>
+		<name>Catalog.ургюу_ВидыДоговоровГПХ</name>
 		<right>
 			<name>Read</name>
 			<value>true</value>
@@ -92,7 +92,7 @@
 		</right>
 	</object>
 	<object>
-		<name>InformationRegister.СуффиксыНомеровДокументовГПХ</name>
+		<name>InformationRegister.ургюу_СуффиксыНомеровДокументовГПХ</name>
 		<right>
 			<name>Read</name>
 			<value>true</value>
@@ -110,7 +110,7 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.ВидыОперацийДоговорГПХ</name>
+		<name>Catalog.ургюу_ВидыОперацийДоговорГПХ</name>
 		<right>
 			<name>Read</name>
 			<value>true</value>
@@ -136,7 +136,7 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.ПреподаваемыеДисциплины</name>
+		<name>Catalog.ургюу_ПреподаваемыеДисциплины</name>
 		<right>
 			<name>Read</name>
 			<value>true</value>
@@ -151,7 +151,7 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.ВидыРаботГПХ</name>
+		<name>Catalog.ургюу_ВидыРаботГПХ</name>
 		<right>
 			<name>Read</name>
 			<value>true</value>
@@ -166,7 +166,7 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.ВидыУчебнойПреподавательскойРаботы</name>
+		<name>Catalog.ургюу_ВидыУчебнойПреподавательскойРаботы</name>
 		<right>
 			<name>Read</name>
 			<value>true</value>
@@ -181,7 +181,7 @@
 		</right>
 	</object>
 	<object>
-		<name>InformationRegister.КоэффициентыВидовУчебноПреподавательскойРаботы</name>
+		<name>InformationRegister.ургюу_КоэффициентыВидовУчебноПреподавательскойРаботы</name>
 		<right>
 			<name>Read</name>
 			<value>true</value>

@@ -192,14 +192,15 @@
 			<Catalog>УченыеСтепени</Catalog>
 			<Catalog>ФизическиеЛица</Catalog>
 			<Catalog>ШтатноеРасписание</Catalog>
-			<Catalog>ВидыДоговоровГПХ</Catalog>
-			<Catalog>ВидыОперацийДоговорГПХ</Catalog>
-			<Catalog>ВидыУчебнойПреподавательскойРаботы</Catalog>
-			<Catalog>ВидыРаботГПХ</Catalog>
-			<Catalog>ПреподаваемыеДисциплины</Catalog>
-			<Catalog>ДолжностиГПХ</Catalog>
-			<Catalog>ДоговорыГПХСтатусыДокументов</Catalog>
-			<Catalog>УровниПодготовкиОбучающихся</Catalog>
+			<Catalog>ургюу_ВидыДоговоровГПХ</Catalog>
+			<Catalog>ургюу_ВидыОперацийДоговорГПХ</Catalog>
+			<Catalog>ургюу_ВидыУчебнойПреподавательскойРаботы</Catalog>
+			<Catalog>ургюу_ВидыРаботГПХ</Catalog>
+			<Catalog>ургюу_ПреподаваемыеДисциплины</Catalog>
+			<Catalog>ургюу_ДолжностиГПХ</Catalog>
+			<Catalog>ургюу_ДоговорыГПХСтатусыДокументов</Catalog>
+			<Catalog>ургюу_УровниПодготовкиОбучающихся</Catalog>
+			<Catalog>ургюу_СтатусыДокументовАктПриемкиВыполненныхРаботГПХ</Catalog>
 			<Document>ГрафикОтпусков</Document>
 			<Document>ДоговорЗаймаСотруднику</Document>
 			<Document>ДоговорРаботыУслуги</Document>
@@ -227,9 +228,9 @@
 			<Document>ургюу_СлужебнаяЗапискаКонкурс</Document>
 			<Document>ургюу_ФормированиеПремиальныхФондов</Document>
 			<Document>УтверждениеТарифнойСетки</Document>
-			<Document>СметаГПХ</Document>
+			<Document>ургюу_СметаГПХ</Document>
 			<Document>АктПриемкиВыполненныхРаботОказанныхУслуг</Document>
-			<Document>РазмерыСтавокДляРасчетаГПХ</Document>
+			<Document>ургюу_РазмерыСтавокДляРасчетаГПХ</Document>
 			<Enum>ВариантыИспользованияПериодаНачисления</Enum>
 			<Enum>ВидыДоговоровССотрудниками</Enum>
 			<Enum>ВидыЗанятости</Enum>
@@ -276,7 +277,8 @@
 			<Report>Доработка_СтатистикаПерсонала</Report>
 			<Report>ургюу_СписокШтатныхРаботников</Report>
 			<Report>ШтатноеРасписаниеНачисления</Report>
-			<Report>АнализСметГПХ</Report>
+			<Report>ургюу_АнализСметГПХ</Report>
+			<Report>ургюу_АнализДоговоровГПХ</Report>
 			<DataProcessor>УниверсальныйОбменДаннымиXML</DataProcessor>
 			<InformationRegister>ИсторияИспользованияШтатногоРасписания</InformationRegister>
 			<InformationRegister>МинимальнаяОплатаТрудаРФ</InformationRegister>
@@ -291,12 +293,12 @@
 			<InformationRegister>ургюу_ОснованиеОбъявлениеКонкурса</InformationRegister>
 			<InformationRegister>ургюу_СрокПредыдущегоИзбранияПоКонкурсу</InformationRegister>
 			<InformationRegister>ШтатноеРасписаниеОрганизаций</InformationRegister>
-			<InformationRegister>СуффиксыНомеровДокументовГПХ</InformationRegister>
-			<InformationRegister>КоэффициентыВидовУчебноПреподавательскойРаботы</InformationRegister>
-			<InformationRegister>РазмерыСтавокДляРасчетаГПХ</InformationRegister>
-			<InformationRegister>ДанныеДоговоровГПХ</InformationRegister>
-			<InformationRegister>ДанныеАктовГПХ</InformationRegister>
-			<InformationRegister>СотрудникиДоговоровГПХ</InformationRegister>
+			<InformationRegister>ургюу_СуффиксыНомеровДокументовГПХ</InformationRegister>
+			<InformationRegister>ургюу_КоэффициентыВидовУчебноПреподавательскойРаботы</InformationRegister>
+			<InformationRegister>ургюу_РазмерыСтавокДляРасчетаГПХ</InformationRegister>
+			<InformationRegister>ургюу_ДанныеДоговоровГПХ</InformationRegister>
+			<InformationRegister>ургюу_ДанныеАктовГПХ</InformationRegister>
+			<InformationRegister>ургюу_СотрудникиДоговоровГПХ</InformationRegister>
 			<AccumulationRegister>БронированиеШтатныхЕдиницОрганизаций</AccumulationRegister>
 			<AccumulationRegister>НачисленияПоСметамГПХ</AccumulationRegister>
 			<AccumulationRegister>ургюу_НачисленияПоДоговорамГПХ</AccumulationRegister>

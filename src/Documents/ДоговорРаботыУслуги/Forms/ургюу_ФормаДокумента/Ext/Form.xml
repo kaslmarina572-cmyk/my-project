@@ -1597,7 +1597,7 @@
 						</v8:item>
 					</Title>
 					<Type>
-						<v8:Type>cfg:CatalogRef.ВидыРаботГПХ</v8:Type>
+						<v8:Type>cfg:CatalogRef.ургюу_ВидыРаботГПХ</v8:Type>
 					</Type>
 				</Column>
 				<Column name="ПреподаваемаяДисциплина" id="2">
@@ -1608,7 +1608,7 @@
 						</v8:item>
 					</Title>
 					<Type>
-						<v8:Type>cfg:CatalogRef.ПреподаваемыеДисциплины</v8:Type>
+						<v8:Type>cfg:CatalogRef.ургюу_ПреподаваемыеДисциплины</v8:Type>
 					</Type>
 				</Column>
 				<Column name="Количество" id="3">
@@ -1794,7 +1794,7 @@
 						</v8:item>
 					</Title>
 					<Type>
-						<v8:Type>cfg:CatalogRef.УровниПодготовкиОбучающихся</v8:Type>
+						<v8:Type>cfg:CatalogRef.ургюу_УровниПодготовкиОбучающихся</v8:Type>
 					</Type>
 				</Column>
 				<Column name="СуммовойУчет" id="16">
@@ -1851,7 +1851,7 @@
 				</v8:item>
 			</Title>
 			<Type>
-				<v8:Type>cfg:CatalogRef.ВидыДоговоровГПХ</v8:Type>
+				<v8:Type>cfg:CatalogRef.ургюу_ВидыДоговоровГПХ</v8:Type>
 			</Type>
 		</Attribute>
 		<Attribute name="ТекСмета" id="13">
@@ -1862,7 +1862,7 @@
 				</v8:item>
 			</Title>
 			<Type>
-				<v8:Type>cfg:DocumentRef.СметаГПХ</v8:Type>
+				<v8:Type>cfg:DocumentRef.ургюу_СметаГПХ</v8:Type>
 			</Type>
 		</Attribute>
 		<Attribute name="ТекПериод" id="14">
@@ -1895,7 +1895,7 @@
 						</v8:item>
 					</Title>
 					<Type>
-						<v8:Type>cfg:CatalogRef.ВидыРаботГПХ</v8:Type>
+						<v8:Type>cfg:CatalogRef.ургюу_ВидыРаботГПХ</v8:Type>
 					</Type>
 				</Column>
 				<Column name="ПреподаваемаяДисциплина" id="2">
@@ -1906,7 +1906,7 @@
 						</v8:item>
 					</Title>
 					<Type>
-						<v8:Type>cfg:CatalogRef.ПреподаваемыеДисциплины</v8:Type>
+						<v8:Type>cfg:CatalogRef.ургюу_ПреподаваемыеДисциплины</v8:Type>
 					</Type>
 				</Column>
 				<Column name="СуммаНачисленоРанее" id="3">
@@ -2091,7 +2091,7 @@
 				</v8:item>
 			</Title>
 			<Type>
-				<v8:Type>cfg:CatalogRef.ВидыОперацийДоговорГПХ</v8:Type>
+				<v8:Type>cfg:CatalogRef.ургюу_ВидыОперацийДоговорГПХ</v8:Type>
 			</Type>
 		</Attribute>
 		<Attribute name="ИтогСумма" id="22">

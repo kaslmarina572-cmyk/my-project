@@ -19,31 +19,33 @@
 				<xr:LoadTransparent>true</xr:LoadTransparent>
 			</Picture>
 			<Content>
-				<xr:Item xsi:type="xr:MDObjectRef">Report.АнализСметГПХ</xr:Item>
-				<xr:Item xsi:type="xr:MDObjectRef">Catalog.ВидыДоговоровГПХ</xr:Item>
-				<xr:Item xsi:type="xr:MDObjectRef">Catalog.ВидыОперацийДоговорГПХ</xr:Item>
-				<xr:Item xsi:type="xr:MDObjectRef">Catalog.ВидыУчебнойПреподавательскойРаботы</xr:Item>
-				<xr:Item xsi:type="xr:MDObjectRef">Catalog.ВидыРаботГПХ</xr:Item>
-				<xr:Item xsi:type="xr:MDObjectRef">Catalog.ПреподаваемыеДисциплины</xr:Item>
-				<xr:Item xsi:type="xr:MDObjectRef">Document.СметаГПХ</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Report.ургюу_АнализСметГПХ</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Catalog.ургюу_ВидыДоговоровГПХ</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Catalog.ургюу_ВидыОперацийДоговорГПХ</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Catalog.ургюу_ВидыУчебнойПреподавательскойРаботы</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Catalog.ургюу_ВидыРаботГПХ</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Catalog.ургюу_ПреподаваемыеДисциплины</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.ургюу_СметаГПХ</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Enum.СпособРасчетаОплаты</xr:Item>
-				<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.СуффиксыНомеровДокументовГПХ</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.ургюу_СуффиксыНомеровДокументовГПХ</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">AccumulationRegister.НачисленияПоСметамГПХ</xr:Item>
-				<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.КоэффициентыВидовУчебноПреподавательскойРаботы</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.ургюу_КоэффициентыВидовУчебноПреподавательскойРаботы</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Document.ДоговорРаботыУслуги</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">CommonPicture.ургюу_ДоговорГПХ</xr:Item>
-				<xr:Item xsi:type="xr:MDObjectRef">Catalog.УровниПодготовкиОбучающихся</xr:Item>
-				<xr:Item xsi:type="xr:MDObjectRef">Catalog.ДоговорыГПХСтатусыДокументов</xr:Item>
-				<xr:Item xsi:type="xr:MDObjectRef">Catalog.ДолжностиГПХ</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Catalog.ургюу_УровниПодготовкиОбучающихся</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Catalog.ургюу_ДоговорыГПХСтатусыДокументов</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Catalog.ургюу_ДолжностиГПХ</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Enum.ТипыДоговоровГПХ</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Enum.СпортивныеИлиПочетныеЗвания</xr:Item>
-				<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.СотрудникиДоговоровГПХ</xr:Item>
-				<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.ДанныеАктовГПХ</xr:Item>
-				<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.ДанныеДоговоровГПХ</xr:Item>
-				<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.РазмерыСтавокДляРасчетаГПХ</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.ургюу_СотрудникиДоговоровГПХ</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.ургюу_ДанныеАктовГПХ</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.ургюу_ДанныеДоговоровГПХ</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.ургюу_РазмерыСтавокДляРасчетаГПХ</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Enum.ПечатьПунктов</xr:Item>
-				<xr:Item xsi:type="xr:MDObjectRef">Document.РазмерыСтавокДляРасчетаГПХ</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.ургюу_РазмерыСтавокДляРасчетаГПХ</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">AccumulationRegister.ургюу_НачисленияПоДоговорамГПХ</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.АктПриемкиВыполненныхРаботОказанныхУслуг</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Report.ургюу_АнализДоговоровГПХ</xr:Item>
 			</Content>
 		</Properties>
 		<ChildObjects/>

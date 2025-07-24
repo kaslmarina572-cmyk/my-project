@@ -465,7 +465,7 @@
 					</Synonym>
 					<Comment/>
 					<Type>
-						<v8:Type>cfg:CatalogRef.ВидыРаботГПХ</v8:Type>
+						<v8:Type>cfg:CatalogRef.ургюу_ВидыРаботГПХ</v8:Type>
 					</Type>
 					<PasswordMode>false</PasswordMode>
 					<Format/>
@@ -503,7 +503,7 @@
 					</Synonym>
 					<Comment/>
 					<Type>
-						<v8:Type>cfg:CatalogRef.ПреподаваемыеДисциплины</v8:Type>
+						<v8:Type>cfg:CatalogRef.ургюу_ПреподаваемыеДисциплины</v8:Type>
 					</Type>
 					<PasswordMode>false</PasswordMode>
 					<Format/>
@@ -579,7 +579,7 @@
 					</Synonym>
 					<Comment/>
 					<Type>
-						<v8:Type>cfg:CatalogRef.УровниПодготовкиОбучающихся</v8:Type>
+						<v8:Type>cfg:CatalogRef.ургюу_УровниПодготовкиОбучающихся</v8:Type>
 					</Type>
 					<PasswordMode>false</PasswordMode>
 					<Format/>
