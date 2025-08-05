@@ -2,21 +2,21 @@
 <MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.18">
 	<Enum uuid="971a8483-198d-4d83-91d7-680eaebda140">
 		<InternalInfo>
-			<xr:GeneratedType name="EnumRef.СпортивныеИлиПочетныеЗвания" category="Ref">
+			<xr:GeneratedType name="EnumRef.ургюу_СпортивныеИлиПочетныеЗвания" category="Ref">
 				<xr:TypeId>eb159540-265f-4cb4-9bae-2b186f524885</xr:TypeId>
 				<xr:ValueId>53a305b2-85df-4417-bb3d-4eca22fbc7e3</xr:ValueId>
 			</xr:GeneratedType>
-			<xr:GeneratedType name="EnumManager.СпортивныеИлиПочетныеЗвания" category="Manager">
+			<xr:GeneratedType name="EnumManager.ургюу_СпортивныеИлиПочетныеЗвания" category="Manager">
 				<xr:TypeId>f203e5ea-5f0e-409c-98a5-0eda60c9d338</xr:TypeId>
 				<xr:ValueId>194ac5aa-16de-4c29-8c6b-834ba2f175b3</xr:ValueId>
 			</xr:GeneratedType>
-			<xr:GeneratedType name="EnumList.СпортивныеИлиПочетныеЗвания" category="List">
+			<xr:GeneratedType name="EnumList.ургюу_СпортивныеИлиПочетныеЗвания" category="List">
 				<xr:TypeId>7edd93c2-33aa-49f5-b8e4-4f251e204903</xr:TypeId>
 				<xr:ValueId>3f62402a-c8d6-4e00-9280-706613358004</xr:ValueId>
 			</xr:GeneratedType>
 		</InternalInfo>
 		<Properties>
-			<Name>СпортивныеИлиПочетныеЗвания</Name>
+			<Name>ургюу_СпортивныеИлиПочетныеЗвания</Name>
 			<Synonym>
 				<v8:item>
 					<v8:lang>ru</v8:lang>

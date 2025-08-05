@@ -6,6 +6,16 @@
 	<RepostOnWrite>true</RepostOnWrite>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
 		<ChildItems>
+			<Button name="ФормаОткрытьСтандартнуюФорму" id="277">
+				<Type>CommandBarButton</Type>
+				<Representation>PictureAndText</Representation>
+				<CommandName>Form.Command.ОткрытьСтандартнуюФорму</CommandName>
+				<Picture>
+					<xr:Ref>StdPicture.Document</xr:Ref>
+					<xr:LoadTransparent>true</xr:LoadTransparent>
+				</Picture>
+				<ExtendedTooltip name="ФормаОткрытьСтандартнуюФормуРасширеннаяПодсказка" id="278"/>
+			</Button>
 			<Button name="ФормаАнализДоговора" id="170">
 				<Type>CommandBarButton</Type>
 				<CommandName>Form.Command.АнализДоговора</CommandName>
@@ -264,6 +274,18 @@
 				</InputField>
 			</ChildItems>
 		</UsualGroup>
+		<InputField name="ПланируемаяДатаВыплаты" id="274">
+			<DataPath>Объект.ПланируемаяДатаВыплаты</DataPath>
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Дата выплаты</v8:content>
+				</v8:item>
+			</Title>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="ПланируемаяДатаВыплатыКонтекстноеМеню" id="275"/>
+			<ExtendedTooltip name="ПланируемаяДатаВыплатыРасширеннаяПодсказка" id="276"/>
+		</InputField>
 		<UsualGroup name="ДанныеСотрудника" id="157">
 			<Title>
 				<v8:item>
@@ -348,6 +370,7 @@
 					<ExtendedTooltip name="ДоговорРасширеннаяПодсказка" id="24"/>
 					<Events>
 						<Event name="Opening">ДоговорОткрытие</Event>
+						<Event name="ChoiceProcessing">ДоговорОбработкаВыбора</Event>
 					</Events>
 				</InputField>
 				<Button name="ВыборДоговора" id="225">
@@ -358,6 +381,7 @@
 			</ChildItems>
 		</UsualGroup>
 		<UsualGroup name="ДанныеДоговора" id="61">
+			<ReadOnly>true</ReadOnly>
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
@@ -376,11 +400,13 @@
 			<ExtendedTooltip name="ДанныеДоговораРасширеннаяПодсказка" id="62"/>
 			<ChildItems>
 				<InputField name="ДоговорВидДоговора" id="149">
+					<DataPath>ДД_ВидДоговора</DataPath>
 					<ChoiceButton>false</ChoiceButton>
 					<ContextMenu name="ДоговорВидДоговораКонтекстноеМеню" id="150"/>
 					<ExtendedTooltip name="ДоговорВидДоговораРасширеннаяПодсказка" id="151"/>
 				</InputField>
 				<InputField name="ДоговорСмета" id="66">
+					<DataPath>ДД_Смета</DataPath>
 					<Title>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -399,11 +425,13 @@
 					<ExtendedTooltip name="Группа1РасширеннаяПодсказка" id="81"/>
 					<ChildItems>
 						<InputField name="ДоговорПодразделениеОрганизации" id="69">
+							<DataPath>ДД_ПодразделениеОрганизации</DataPath>
 							<ChoiceButton>false</ChoiceButton>
 							<ContextMenu name="ДоговорПодразделениеОрганизацииКонтекстноеМеню" id="70"/>
 							<ExtendedTooltip name="ДоговорПодразделениеОрганизацииРасширеннаяПодсказка" id="71"/>
 						</InputField>
 						<InputField name="ДоговорКФО" id="82">
+							<DataPath>ДД_КФО</DataPath>
 							<ChoiceButton>false</ChoiceButton>
 							<ContextMenu name="ДоговорКФОКонтекстноеМеню" id="83"/>
 							<ExtendedTooltip name="ДоговорКФОРасширеннаяПодсказка" id="84"/>
@@ -430,6 +458,7 @@
 					<ExtendedTooltip name="СрокДействияРасширеннаяПодсказка" id="73"/>
 					<ChildItems>
 						<InputField name="ДоговорДатаНачала" id="74">
+							<DataPath>ДД_ДатаНачала</DataPath>
 							<Title>
 								<v8:item>
 									<v8:lang>ru</v8:lang>
@@ -441,6 +470,7 @@
 							<ExtendedTooltip name="ДоговорДатаНачалаРасширеннаяПодсказка" id="76"/>
 						</InputField>
 						<InputField name="ДоговорДатаОкончания" id="77">
+							<DataPath>ДД_ДатаОкончания</DataPath>
 							<Title>
 								<v8:item>
 									<v8:lang>ru</v8:lang>
@@ -663,7 +693,6 @@
 										</PictureField>
 										<InputField name="ВидыРаботИнтерфейсЦена" id="114">
 											<DataPath>ВидыРаботИнтерфейс.Цена</DataPath>
-											<ReadOnly>true</ReadOnly>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInFooter>false</ShowInFooter>
 											<BackColor>style:FormBackColor</BackColor>
@@ -1269,7 +1298,7 @@
 				</v8:item>
 			</Title>
 			<Type>
-				<v8:Type>cfg:EnumRef.СпособРасчетаОплаты</v8:Type>
+				<v8:Type>cfg:EnumRef.ургюу_СпособРасчетаОплаты</v8:Type>
 			</Type>
 		</Attribute>
 		<Attribute name="ДоговорПредставление" id="10">
@@ -1328,6 +1357,82 @@
 			</Title>
 			<Type>
 				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ДД_ВидДоговора" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Вид договора</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.ургюу_ВидыДоговоровГПХ</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ДД_Смета" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Смета</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:DocumentRef.ургюу_СметаГПХ</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ДД_ПодразделениеОрганизации" id="14">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Подразделение организации</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ДД_КФО" id="15">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>КФО</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.СтатьиФинансированияЗарплата</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ДД_ДатаНачала" id="16">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Дата начала</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:dateTime</v8:Type>
+				<v8:DateQualifiers>
+					<v8:DateFractions>Date</v8:DateFractions>
+				</v8:DateQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ДД_ДатаОкончания" id="17">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Дата окончания</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:dateTime</v8:Type>
+				<v8:DateQualifiers>
+					<v8:DateFractions>Date</v8:DateFractions>
+				</v8:DateQualifiers>
 			</Type>
 		</Attribute>
 		<ConditionalAppearance>
@@ -1677,6 +1782,21 @@
 			<Representation>Picture</Representation>
 			<ModifiesSavedData>true</ModifiesSavedData>
 			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="ОткрытьСтандартнуюФорму" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Стандартная форма</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Открыть стандартную форму</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ОткрытьСтандартнуюФорму</Action>
 		</Command>
 	</Commands>
 </Form>

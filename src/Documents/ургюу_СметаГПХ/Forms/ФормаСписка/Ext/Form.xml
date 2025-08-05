@@ -167,53 +167,53 @@
 					</Events>
 					<ChildItems>
 						<LabelField name="ВидДокумента" id="62">
-							<DataPath>~Список.ВидДокумента</DataPath>
+							<DataPath>Список.ВидДокумента</DataPath>
 							<ContextMenu name="ВидДокументаКонтекстноеМеню" id="63"/>
 							<ExtendedTooltip name="ВидДокументаРасширеннаяПодсказка" id="64"/>
 						</LabelField>
 						<LabelField name="Дата" id="14">
-							<DataPath>~Список.Date~Список.Дата</DataPath>
+							<DataPath>Список.Дата</DataPath>
 							<DefaultItem>true</DefaultItem>
 							<ContextMenu name="ДатаКонтекстноеМеню" id="15"/>
 							<ExtendedTooltip name="ДатаРасширеннаяПодсказка" id="16"/>
 						</LabelField>
 						<LabelField name="НомерОбъекта" id="53">
-							<DataPath>~Список.НомерОбъекта</DataPath>
+							<DataPath>Список.НомерОбъекта</DataPath>
 							<ContextMenu name="НомерОбъектаКонтекстноеМеню" id="54"/>
 							<ExtendedTooltip name="НомерОбъектаРасширеннаяПодсказка" id="55"/>
 						</LabelField>
 						<LabelField name="СуффиксНомерОбъекта" id="56">
-							<DataPath>~Список.СуффиксНомерОбъекта</DataPath>
+							<DataPath>Список.СуффиксНомерОбъекта</DataPath>
 							<ContextMenu name="СуффиксНомерОбъектаКонтекстноеМеню" id="57"/>
 							<ExtendedTooltip name="СуффиксНомерОбъектаРасширеннаяПодсказка" id="58"/>
 						</LabelField>
 						<LabelField name="ВидДоговора" id="23">
-							<DataPath>~Список.ВидДоговора</DataPath>
+							<DataPath>Список.ВидДоговора</DataPath>
 							<ContextMenu name="ВидДоговораКонтекстноеМеню" id="24"/>
 							<ExtendedTooltip name="ВидДоговораРасширеннаяПодсказка" id="25"/>
 						</LabelField>
 						<LabelField name="ПодразделениеЗатрат" id="59">
-							<DataPath>~Список.ПодразделениеЗатрат</DataPath>
+							<DataPath>Список.ПодразделениеЗатрат</DataPath>
 							<ContextMenu name="ПодразделениеЗатратКонтекстноеМеню" id="60"/>
 							<ExtendedTooltip name="ПодразделениеЗатратРасширеннаяПодсказка" id="61"/>
 						</LabelField>
 						<LabelField name="Описание" id="29">
-							<DataPath>~Список.Описание</DataPath>
+							<DataPath>Список.Описание</DataPath>
 							<ContextMenu name="ОписаниеКонтекстноеМеню" id="30"/>
 							<ExtendedTooltip name="ОписаниеРасширеннаяПодсказка" id="31"/>
 						</LabelField>
 						<LabelField name="Ответственный" id="26">
-							<DataPath>~Список.Ответственный</DataPath>
+							<DataPath>Список.Ответственный</DataPath>
 							<ContextMenu name="ОтветственныйКонтекстноеМеню" id="27"/>
 							<ExtendedTooltip name="ОтветственныйРасширеннаяПодсказка" id="28"/>
 						</LabelField>
 						<LabelField name="Комментарий" id="20">
-							<DataPath>~Список.Комментарий</DataPath>
+							<DataPath>Список.Комментарий</DataPath>
 							<ContextMenu name="КомментарийКонтекстноеМеню" id="21"/>
 							<ExtendedTooltip name="КомментарийРасширеннаяПодсказка" id="22"/>
 						</LabelField>
 						<LabelField name="Номер" id="17">
-							<DataPath>~Список.Number~Список.Номер</DataPath>
+							<DataPath>Список.Номер</DataPath>
 							<ContextMenu name="НомерКонтекстноеМеню" id="18"/>
 							<ExtendedTooltip name="НомерРасширеннаяПодсказка" id="19"/>
 						</LabelField>
@@ -243,7 +243,7 @@
 	ДокументСметаГПХ.ПодразделениеЗатрат,
 	ДокументСметаГПХ.ВидДоговора,
 	ДокументСметаГПХ.Описание,
-	ДокументСметаГПХ.Представление_,
+	ДокументСметаГПХ.ПредставлениеДокумента,
 	ДокументСметаГПХ.НомерОбъекта,
 	ДокументСметаГПХ.СуффиксНомерОбъекта,
 	ДокументСметаГПХ.ВнешнийДоговор,
@@ -255,7 +255,89 @@
 		ИНАЧЕ "Смета доходов и расходов"
 	КОНЕЦ КАК ВидДокумента
 ИЗ
-	Документ.СметаГПХ КАК ДокументСметаГПХ</QueryText>
+	Документ.ургюу_СметаГПХ КАК ДокументСметаГПХ</QueryText>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ВидыРабот</dcssch:dataPath>
+					<dcssch:field>ВидыРабот</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Дата</dcssch:dataPath>
+					<dcssch:field>Дата</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Ответственный</dcssch:dataPath>
+					<dcssch:field>Ответственный</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ВнешнийДоговор</dcssch:dataPath>
+					<dcssch:field>ВнешнийДоговор</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Комментарий</dcssch:dataPath>
+					<dcssch:field>Комментарий</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Ссылка</dcssch:dataPath>
+					<dcssch:field>Ссылка</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Номер</dcssch:dataPath>
+					<dcssch:field>Номер</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Проведен</dcssch:dataPath>
+					<dcssch:field>Проведен</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ПометкаУдаления</dcssch:dataPath>
+					<dcssch:field>ПометкаУдаления</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Организация</dcssch:dataPath>
+					<dcssch:field>Организация</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ПодразделениеЗатрат</dcssch:dataPath>
+					<dcssch:field>ПодразделениеЗатрат</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ВидДокумента</dcssch:dataPath>
+					<dcssch:field>ВидДокумента</dcssch:field>
+					<dcssch:title xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Вид документа</v8:content>
+						</v8:item>
+					</dcssch:title>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ВидДоговора</dcssch:dataPath>
+					<dcssch:field>ВидДоговора</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Описание</dcssch:dataPath>
+					<dcssch:field>Описание</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ПредставлениеДокумента</dcssch:dataPath>
+					<dcssch:field>ПредставлениеДокумента</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>НомерОбъекта</dcssch:dataPath>
+					<dcssch:field>НомерОбъекта</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>СуффиксНомерОбъекта</dcssch:dataPath>
+					<dcssch:field>СуффиксНомерОбъекта</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Калькуляция</dcssch:dataPath>
+					<dcssch:field>Калькуляция</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>МоментВремени</dcssch:dataPath>
+					<dcssch:field>МоментВремени</dcssch:field>
+				</Field>
 				<MainTable>Document.ургюу_СметаГПХ</MainTable>
 				<ListSettings>
 					<dcsset:filter>

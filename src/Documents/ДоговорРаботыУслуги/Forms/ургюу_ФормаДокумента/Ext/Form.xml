@@ -6,6 +6,16 @@
 	<RepostOnWrite>true</RepostOnWrite>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
 		<ChildItems>
+			<Button name="ФормаОткрытьОсновнуюФорму" id="454">
+				<Type>CommandBarButton</Type>
+				<Representation>PictureAndText</Representation>
+				<CommandName>Form.Command.ОткрытьСтандартнуюФорму</CommandName>
+				<Picture>
+					<xr:Ref>StdPicture.Document</xr:Ref>
+					<xr:LoadTransparent>true</xr:LoadTransparent>
+				</Picture>
+				<ExtendedTooltip name="ФормаОткрытьОсновнуюФормуРасширеннаяПодсказка" id="455"/>
+			</Button>
 			<Button name="ФормаАнализСметы" id="219">
 				<Type>CommandBarButton</Type>
 				<CommandName>Form.Command.АнализСметы</CommandName>
@@ -808,6 +818,24 @@
 													<ContextMenu name="ТипДоговораКонтекстноеМеню" id="413"/>
 													<ExtendedTooltip name="ТипДоговораРасширеннаяПодсказка" id="414"/>
 												</InputField>
+												<InputField name="СпособОплаты" id="445">
+													<DataPath>Объект.СпособОплаты</DataPath>
+													<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+													<ContextMenu name="СпособОплатыКонтекстноеМеню" id="446"/>
+													<ExtendedTooltip name="СпособОплатыРасширеннаяПодсказка" id="447"/>
+												</InputField>
+												<CheckBoxField name="РазрешитьИзменятьЦену" id="448">
+													<DataPath>РазрешитьИзменятьЦену</DataPath>
+													<CheckBoxType>Auto</CheckBoxType>
+													<ContextMenu name="РазрешитьИзменятьЦенуКонтекстноеМеню" id="449"/>
+													<ExtendedTooltip name="РазрешитьИзменятьЦенуРасширеннаяПодсказка" id="450"/>
+												</CheckBoxField>
+												<CheckBoxField name="КонтрольИсполненияСметы" id="451">
+													<DataPath>КонтрольИсполненияСметы</DataPath>
+													<CheckBoxType>Auto</CheckBoxType>
+													<ContextMenu name="КонтрольИсполненияСметыКонтекстноеМеню" id="452"/>
+													<ExtendedTooltip name="КонтрольИсполненияСметыРасширеннаяПодсказка" id="453"/>
+												</CheckBoxField>
 											</ChildItems>
 										</UsualGroup>
 									</ChildItems>
@@ -877,6 +905,7 @@
 										</InputField>
 										<Button name="ВыборПериода" id="118">
 											<Type>UsualButton</Type>
+											<Visible>false</Visible>
 											<CommandName>Form.Command.ВыборСрокаДоговора</CommandName>
 											<ExtendedTooltip name="ВыборПериодаРасширеннаяПодсказка" id="119"/>
 										</Button>
@@ -924,6 +953,7 @@
 										</InputField>
 										<Button name="ВыборСрокаОказанияУслуг" id="431">
 											<Type>UsualButton</Type>
+											<Visible>false</Visible>
 											<CommandName>Form.Command.ВыборСрокаОказанияУслуг</CommandName>
 											<ExtendedTooltip name="ВыборСрокаОказанияУслугРасширеннаяПодсказка" id="432"/>
 										</Button>
@@ -1552,7 +1582,7 @@
 				</v8:item>
 			</Title>
 			<Type>
-				<v8:Type>cfg:EnumRef.СпособРасчетаОплаты</v8:Type>
+				<v8:Type>cfg:EnumRef.ургюу_СпособРасчетаОплаты</v8:Type>
 			</Type>
 		</Attribute>
 		<Attribute name="УчетЦеныВДоговоре" id="6">
@@ -2668,6 +2698,21 @@
 			<Representation>Picture</Representation>
 			<ModifiesSavedData>true</ModifiesSavedData>
 			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="ОткрытьСтандартнуюФорму" id="11">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Стандартная форма</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Открыть стандартную форму</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ОткрытьСтандартнуюФорму</Action>
 		</Command>
 	</Commands>
 	<Parameters>

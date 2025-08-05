@@ -342,7 +342,7 @@
 					</Synonym>
 					<Comment/>
 					<Type>
-						<v8:Type>cfg:EnumRef.СпортивныеИлиПочетныеЗвания</v8:Type>
+						<v8:Type>cfg:EnumRef.ургюу_СпортивныеИлиПочетныеЗвания</v8:Type>
 					</Type>
 					<PasswordMode>false</PasswordMode>
 					<Format/>
@@ -415,7 +415,7 @@
 					<Synonym>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>Ургюу ученая степень</v8:content>
+							<v8:content>Ученая степень</v8:content>
 						</v8:item>
 					</Synonym>
 					<Comment/>
@@ -496,6 +496,21 @@
 					<ExtendedConfigurationObject>0eadf3b4-7a4f-435a-9734-bd309e341a1a</ExtendedConfigurationObject>
 					<Type>
 						<v8:Type>cfg:CatalogRef.ФизическиеЛица</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="9a51224a-7be4-4266-ac00-f1b175c48576">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ПланируемаяДатаВыплаты</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>e5ad1182-94c2-4d94-b990-79976a199b98</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:dateTime</v8:Type>
+						<v8:DateQualifiers>
+							<v8:DateFractions>Date</v8:DateFractions>
+						</v8:DateQualifiers>
 					</Type>
 				</Properties>
 			</Attribute>

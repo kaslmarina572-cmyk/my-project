@@ -1,26 +1,26 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
 <MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.18">
-	<Enum uuid="9b7a5969-5b74-4c0b-8c34-e0a1b45e18b4">
+	<Enum uuid="f402bc29-4415-43bc-aca0-38b6207cf402">
 		<InternalInfo>
-			<xr:GeneratedType name="EnumRef.СпособРасчетаОплаты" category="Ref">
-				<xr:TypeId>dd8ec8af-ab0d-4977-a942-cc7c2cf9c915</xr:TypeId>
-				<xr:ValueId>83a36335-e840-40b4-9343-af3d1e769950</xr:ValueId>
+			<xr:GeneratedType name="EnumRef.ургюу_ТипыДоговоровГПХ" category="Ref">
+				<xr:TypeId>7abc6c70-479f-4a3b-b337-5d55a33748d7</xr:TypeId>
+				<xr:ValueId>7f7e5715-a8c6-4789-92cf-0ec1de0ab48f</xr:ValueId>
 			</xr:GeneratedType>
-			<xr:GeneratedType name="EnumManager.СпособРасчетаОплаты" category="Manager">
-				<xr:TypeId>19e5d95d-4c69-443c-8fc4-1aaef10a0d19</xr:TypeId>
-				<xr:ValueId>a00023ae-9966-4779-8517-aae6e207b0fc</xr:ValueId>
+			<xr:GeneratedType name="EnumManager.ургюу_ТипыДоговоровГПХ" category="Manager">
+				<xr:TypeId>e1d5c0d8-036b-4b72-9b61-ebc1a34c3b05</xr:TypeId>
+				<xr:ValueId>53819380-9bfe-4d63-8f62-46149efb596a</xr:ValueId>
 			</xr:GeneratedType>
-			<xr:GeneratedType name="EnumList.СпособРасчетаОплаты" category="List">
-				<xr:TypeId>6f00be6d-2f65-49aa-a6ad-b551ed1c0a3d</xr:TypeId>
-				<xr:ValueId>e917f607-ae99-497e-b943-e2a46ccecdf0</xr:ValueId>
+			<xr:GeneratedType name="EnumList.ургюу_ТипыДоговоровГПХ" category="List">
+				<xr:TypeId>926ed412-5d83-4256-9bb9-7dc12235aa08</xr:TypeId>
+				<xr:ValueId>7d2188ec-4736-454a-804e-68aad767afc6</xr:ValueId>
 			</xr:GeneratedType>
 		</InternalInfo>
 		<Properties>
-			<Name>СпособРасчетаОплаты</Name>
+			<Name>ургюу_ТипыДоговоровГПХ</Name>
 			<Synonym>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
-					<v8:content>Способ расчета оплаты</v8:content>
+					<v8:content>Типы договоров ГПХ</v8:content>
 				</v8:item>
 			</Synonym>
 			<Comment/>
@@ -94,49 +94,61 @@
 			<ChoiceHistoryOnInput>Auto</ChoiceHistoryOnInput>
 		</Properties>
 		<ChildObjects>
-			<EnumValue uuid="1cf8c1bd-3902-464b-919b-3d2914249baf">
+			<EnumValue uuid="1be86cd5-6e24-4670-9db5-36fac9b2ef8d">
 				<Properties>
-					<Name>ФиксированнойСуммой</Name>
+					<Name>ДГПХ</Name>
 					<Synonym>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>Фиксированной суммой</v8:content>
+							<v8:content>ДГПХ</v8:content>
 						</v8:item>
 					</Synonym>
 					<Comment/>
 				</Properties>
 			</EnumValue>
-			<EnumValue uuid="c244a079-7d49-4903-9292-1a6f5556c478">
+			<EnumValue uuid="25ad28f2-31a8-48cd-a3e1-a535a9a7babb">
 				<Properties>
-					<Name>ПоНаличиюУченойСтепениИУченогоЗвания</Name>
+					<Name>ДАВТ</Name>
 					<Synonym>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>По наличию ученой степени и ученого звания</v8:content>
+							<v8:content>ДАВТ</v8:content>
 						</v8:item>
 					</Synonym>
 					<Comment/>
 				</Properties>
 			</EnumValue>
-			<EnumValue uuid="fad699b0-78dd-4f4a-9099-324a4c277e3b">
+			<EnumValue uuid="9439cf4c-e5b7-4eb8-ab68-087f2b9893b9">
 				<Properties>
-					<Name>ПоСпортивномуИлиПочетномуЗванию</Name>
+					<Name>ДОИП</Name>
 					<Synonym>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>По спортивному или почетному званию</v8:content>
+							<v8:content>ДОИП</v8:content>
 						</v8:item>
 					</Synonym>
 					<Comment/>
 				</Properties>
 			</EnumValue>
-			<EnumValue uuid="06d99d0b-cfd9-409f-ad9a-8e57a4da0e1c">
+			<EnumValue uuid="28734d57-62db-4875-ad57-ebc750a1c83c">
 				<Properties>
-					<Name>ПоВидамРабот</Name>
+					<Name>ИЗЛД</Name>
 					<Synonym>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>По видам работ</v8:content>
+							<v8:content>ИЗЛД</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="42cfeeb3-5dc8-41a1-9858-861e02986487">
+				<Properties>
+					<Name>ЛДПИ</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>ЛДПИ</v8:content>
 						</v8:item>
 					</Synonym>
 					<Comment/>

@@ -1123,7 +1123,7 @@
 					</Synonym>
 					<Comment/>
 					<Type>
-						<v8:Type>cfg:EnumRef.СпортивныеИлиПочетныеЗвания</v8:Type>
+						<v8:Type>cfg:EnumRef.ургюу_СпортивныеИлиПочетныеЗвания</v8:Type>
 					</Type>
 					<PasswordMode>false</PasswordMode>
 					<Format/>
@@ -1244,7 +1244,7 @@
 					</Synonym>
 					<Comment/>
 					<Type>
-						<v8:Type>cfg:EnumRef.ТипыДоговоровГПХ</v8:Type>
+						<v8:Type>cfg:EnumRef.ургюу_ТипыДоговоровГПХ</v8:Type>
 					</Type>
 					<PasswordMode>false</PasswordMode>
 					<Format/>
