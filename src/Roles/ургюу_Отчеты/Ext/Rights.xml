@@ -51,7 +51,7 @@
 		</right>
 	</object>
 	<object>
-		<name>InformationRegister.СотрудникиОсвободившиеСтавкиВОрганизациях.Resource.ОсвобождатьСтавкуЗавершения</name>
+		<name>InformationRegister.ургюу_СотрудникиОсвободившиеСтавкиВОрганизациях.Resource.ОсвобождатьСтавкуЗавершения</name>
 		<right>
 			<name>Edit</name>
 			<value>false</value>
@@ -69,14 +69,14 @@
 		</right>
 	</object>
 	<object>
-		<name>InformationRegister.СотрудникиОсвободившиеСтавкиВОрганизациях.Dimension.ПериодНачала</name>
+		<name>InformationRegister.ургюу_СотрудникиОсвободившиеСтавкиВОрганизациях.Dimension.ПериодНачала</name>
 		<right>
 			<name>Edit</name>
 			<value>false</value>
 		</right>
 	</object>
 	<object>
-		<name>InformationRegister.СостояниеРаботниковОрганизаций</name>
+		<name>InformationRegister.ургюу_СостояниеРаботниковОрганизаций</name>
 		<right>
 			<name>Read</name>
 			<value>true</value>
@@ -87,7 +87,7 @@
 		</right>
 	</object>
 	<object>
-		<name>InformationRegister.СотрудникиОсвободившиеСтавкиВОрганизациях</name>
+		<name>InformationRegister.ургюу_СотрудникиОсвободившиеСтавкиВОрганизациях</name>
 		<right>
 			<name>Read</name>
 			<value>true</value>
@@ -98,35 +98,35 @@
 		</right>
 	</object>
 	<object>
-		<name>InformationRegister.СотрудникиОсвободившиеСтавкиВОрганизациях.StandardAttribute.Active</name>
+		<name>InformationRegister.ургюу_СотрудникиОсвободившиеСтавкиВОрганизациях.StandardAttribute.Active</name>
 		<right>
 			<name>Edit</name>
 			<value>false</value>
 		</right>
 	</object>
 	<object>
-		<name>InformationRegister.СотрудникиОсвободившиеСтавкиВОрганизациях.StandardAttribute.LineNumber</name>
+		<name>InformationRegister.ургюу_СотрудникиОсвободившиеСтавкиВОрганизациях.StandardAttribute.LineNumber</name>
 		<right>
 			<name>Edit</name>
 			<value>false</value>
 		</right>
 	</object>
 	<object>
-		<name>InformationRegister.СотрудникиОсвободившиеСтавкиВОрганизациях.StandardAttribute.Recorder</name>
+		<name>InformationRegister.ургюу_СотрудникиОсвободившиеСтавкиВОрганизациях.StandardAttribute.Recorder</name>
 		<right>
 			<name>Edit</name>
 			<value>false</value>
 		</right>
 	</object>
 	<object>
-		<name>InformationRegister.СотрудникиОсвободившиеСтавкиВОрганизациях.StandardAttribute.Period</name>
+		<name>InformationRegister.ургюу_СотрудникиОсвободившиеСтавкиВОрганизациях.StandardAttribute.Period</name>
 		<right>
 			<name>Edit</name>
 			<value>false</value>
 		</right>
 	</object>
 	<object>
-		<name>AccumulationRegister.БронированиеШтатныхЕдиницОрганизаций</name>
+		<name>AccumulationRegister.ургюу_БронированиеШтатныхЕдиницОрганизаций</name>
 		<right>
 			<name>Read</name>
 			<value>true</value>
@@ -148,7 +148,7 @@
 		</right>
 	</object>
 	<object>
-		<name>InformationRegister.СотрудникиОсвободившиеСтавкиВОрганизациях.Dimension.Организация</name>
+		<name>InformationRegister.ургюу_СотрудникиОсвободившиеСтавкиВОрганизациях.Dimension.Организация</name>
 		<right>
 			<name>Edit</name>
 			<value>false</value>
@@ -166,7 +166,7 @@
 		</right>
 	</object>
 	<object>
-		<name>InformationRegister.ПлановыеНачисленияРаботниковОрганизаций</name>
+		<name>InformationRegister.ургюу_ПлановыеНачисленияРаботниковОрганизаций</name>
 		<right>
 			<name>Read</name>
 			<value>true</value>
@@ -177,7 +177,7 @@
 		</right>
 	</object>
 	<object>
-		<name>InformationRegister.ШтатноеРасписаниеОрганизаций</name>
+		<name>InformationRegister.ургюу_ШтатноеРасписаниеОрганизаций</name>
 		<right>
 			<name>Read</name>
 			<value>true</value>
@@ -188,14 +188,14 @@
 		</right>
 	</object>
 	<object>
-		<name>InformationRegister.СотрудникиОсвободившиеСтавкиВОрганизациях.Resource.ОсвобождатьСтавку</name>
+		<name>InformationRegister.ургюу_СотрудникиОсвободившиеСтавкиВОрганизациях.Resource.ОсвобождатьСтавку</name>
 		<right>
 			<name>Edit</name>
 			<value>false</value>
 		</right>
 	</object>
 	<object>
-		<name>InformationRegister.РаботникиОрганизаций</name>
+		<name>InformationRegister.ургюу_РаботникиОрганизаций</name>
 		<right>
 			<name>Read</name>
 			<value>true</value>
@@ -206,14 +206,14 @@
 		</right>
 	</object>
 	<object>
-		<name>InformationRegister.СотрудникиОсвободившиеСтавкиВОрганизациях.Dimension.Сотрудник</name>
+		<name>InformationRegister.ургюу_СотрудникиОсвободившиеСтавкиВОрганизациях.Dimension.Сотрудник</name>
 		<right>
 			<name>Edit</name>
 			<value>false</value>
 		</right>
 	</object>
 	<object>
-		<name>InformationRegister.СотрудникиОсвободившиеСтавкиВОрганизациях.Resource.ПериодЗавершения</name>
+		<name>InformationRegister.ургюу_СотрудникиОсвободившиеСтавкиВОрганизациях.Resource.ПериодЗавершения</name>
 		<right>
 			<name>Edit</name>
 			<value>false</value>

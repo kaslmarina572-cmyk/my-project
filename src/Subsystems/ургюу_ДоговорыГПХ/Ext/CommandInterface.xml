@@ -80,7 +80,7 @@
 		<Command name="Document.ургюу_РазмерыСтавокДляРасчетаГПХ.StandardCommand.OpenList">
 			<CommandGroup>NavigationPanelOrdinary</CommandGroup>
 		</Command>
-		<Command name="AccumulationRegister.НачисленияПоСметамГПХ.StandardCommand.OpenList">
+		<Command name="AccumulationRegister.ургюу_НачисленияПоСметамГПХ.StandardCommand.OpenList">
 			<CommandGroup>NavigationPanelOrdinary</CommandGroup>
 		</Command>
 		<Command name="Catalog.ургюу_ПреподаваемыеДисциплины.StandardCommand.OpenList">

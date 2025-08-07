@@ -553,6 +553,7 @@
 				</Properties>
 			</Attribute>
 			<Form>ФормаДокумента</Form>
+			<Form>ФормаСписка</Form>
 			<TabularSection uuid="3a8eb04b-a21f-4e8b-be55-aa22e888f748">
 				<InternalInfo>
 					<xr:GeneratedType name="DocumentTabularSection.ургюу_РазмерыСтавокДляРасчетаГПХ.Ставки" category="TabularSection">

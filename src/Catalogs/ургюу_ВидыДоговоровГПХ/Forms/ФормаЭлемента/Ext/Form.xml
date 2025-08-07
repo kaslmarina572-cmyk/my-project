@@ -97,6 +97,13 @@
 				</CheckBoxField>
 			</ChildItems>
 		</UsualGroup>
+		<CheckBoxField name="Архив" id="23">
+			<DataPath>Объект.Архив</DataPath>
+			<TitleLocation>Right</TitleLocation>
+			<CheckBoxType>Auto</CheckBoxType>
+			<ContextMenu name="АрхивКонтекстноеМеню" id="24"/>
+			<ExtendedTooltip name="АрхивРасширеннаяПодсказка" id="25"/>
+		</CheckBoxField>
 	</ChildItems>
 	<Attributes>
 		<Attribute name="Объект" id="1">

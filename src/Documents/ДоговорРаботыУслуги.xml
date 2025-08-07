@@ -36,7 +36,7 @@
 				<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.ургюу_ДанныеДоговоровГПХ</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">AccumulationRegister.ургюу_НачисленияПоДоговорамГПХ</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.ургюу_СотрудникиДоговоровГПХ</xr:Item>
-				<xr:Item xsi:type="xr:MDObjectRef">AccumulationRegister.НачисленияПоСметамГПХ</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">AccumulationRegister.ургюу_НачисленияПоСметамГПХ</xr:Item>
 			</RegisterRecords>
 		</Properties>
 		<ChildObjects>

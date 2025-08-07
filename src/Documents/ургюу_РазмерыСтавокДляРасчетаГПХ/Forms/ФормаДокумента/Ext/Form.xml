@@ -331,6 +331,7 @@
 					</ChildItems>
 				</Page>
 				<Page name="ГруппаПункты" id="123">
+					<Visible>false</Visible>
 					<Title>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
