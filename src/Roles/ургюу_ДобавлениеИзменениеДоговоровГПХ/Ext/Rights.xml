@@ -651,7 +651,7 @@
 		</right>
 	</object>
 	<object>
-		<name>AccumulationRegister.НачисленияПоСметамГПХ</name>
+		<name>AccumulationRegister.ургюу_НачисленияПоСметамГПХ</name>
 		<right>
 			<name>Read</name>
 			<value>true</value>

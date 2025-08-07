@@ -28,7 +28,7 @@
 				<xr:Item xsi:type="xr:MDObjectRef">Document.ургюу_СметаГПХ</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Enum.ургюу_СпособРасчетаОплаты</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.ургюу_СуффиксыНомеровДокументовГПХ</xr:Item>
-				<xr:Item xsi:type="xr:MDObjectRef">AccumulationRegister.НачисленияПоСметамГПХ</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">AccumulationRegister.ургюу_НачисленияПоСметамГПХ</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.ургюу_КоэффициентыВидовУчебноПреподавательскойРаботы</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Document.ДоговорРаботыУслуги</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">CommonPicture.ургюу_ДоговорГПХ</xr:Item>

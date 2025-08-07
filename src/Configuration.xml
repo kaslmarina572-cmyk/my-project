@@ -88,9 +88,10 @@
 			<CommonPicture>ПротоколСОшибкой</CommonPicture>
 			<CommonPicture>Скрепка</CommonPicture>
 			<CommonPicture>Сумма</CommonPicture>
-			<CommonPicture>ургюу_Логотип</CommonPicture>
 			<CommonPicture>ургюу_ДоговорГПХ</CommonPicture>
+			<CommonPicture>ургюу_Логотип</CommonPicture>
 			<Role>БазовыеПраваАналитикаДанных</Role>
+			<Role>ургюу_ДобавлениеИзменениеДоговоровГПХ</Role>
 			<Role>ургюу_ДобавлениеИзменениеКонкурс</Role>
 			<Role>ургюу_ДобавлениеИзменениеПоказателиВПО1</Role>
 			<Role>ургюу_ДобавлениеИзменениеФормированиеПремиальныхФондов</Role>
@@ -101,11 +102,10 @@
 			<Role>ургюу_Отчеты</Role>
 			<Role>ургюу_ФЭУ</Role>
 			<Role>ургюу_ЧтениеПросмотрВидыОперацийПоИзменениюШтатногоРасписания</Role>
+			<Role>ургюу_ЧтениеПросмотрДоговоровГПХ</Role>
 			<Role>ургюу_ЧтениеПросмотрКонкурс</Role>
 			<Role>ургюу_ЧтениеПросмотрПоказателиВПО1</Role>
 			<Role>ургюу_ЧтениеПросмотрФормированиеПремиальныхФондов</Role>
-			<Role>ургюу_ДобавлениеИзменениеДоговоровГПХ</Role>
-			<Role>ургюу_ЧтениеПросмотрДоговоровГПХ</Role>
 			<CommonModule>ЗарплатаКадры</CommonModule>
 			<CommonModule>КадровыйУчетКлиентСервер</CommonModule>
 			<CommonModule>РасчетЗарплатыРасширенныйКлиент</CommonModule>
@@ -116,15 +116,16 @@
 			<CommonModule>ургюу_ОбщегоНазначения</CommonModule>
 			<CommonModule>ургюу_Отпуска</CommonModule>
 			<CommonModule>ургюу_Печать</CommonModule>
+			<CommonModule>ургюу_РасчетНВС</CommonModule>
+			<CommonModule>ургюу_УчетДоговоровГПХВызовСервера</CommonModule>
+			<CommonModule>ургюу_УчетДоговоровГПХКлиент</CommonModule>
+			<CommonModule>ургюу_УчетДоговоровГПХКонтрольКадровыхПриказов</CommonModule>
+			<CommonModule>ургюу_УчетДоговоровГПХПодборКлиент</CommonModule>
+			<CommonModule>ургюу_УчетДоговоровГПХПолучениеДополнительныхДанныхСервер</CommonModule>
 			<CommonModule>УчетПособийСоциальногоСтрахования</CommonModule>
 			<CommonModule>ФизическиеЛицаЗарплатаКадрыКлиентСервер</CommonModule>
 			<CommonModule>ЭлектронныеТрудовыеКнижки</CommonModule>
-			<CommonModule>УчетДоговоровГПХВызовСервера</CommonModule>
-			<CommonModule>УчетДоговоровГПХКлиент</CommonModule>
-			<CommonModule>РасчетНВС</CommonModule>
-			<CommonModule>УчетДоговоровГПХПолучениеДополнительныхДанныхСервер</CommonModule>
-			<CommonModule>УчетДоговоровГПХПодборКлиент</CommonModule>
-			<CommonModule>УчетДоговоровГПХКонтрольКадровыхПриказов</CommonModule>
+			<CommonModule>ургюу_ОбщегоНазначенияКлиентСервер</CommonModule>
 			<EventSubscription>ЗаписатьВерсиюДокументаЗарплатаКадрыРасширенная</EventSubscription>
 			<SettingsStorage>ХранилищеВариантовОтчетов</SettingsStorage>
 			<DefinedType>ВладелецПрисоединенныхФайлов</DefinedType>
@@ -137,7 +138,6 @@
 			<DefinedType>ОснованиеУдержания</DefinedType>
 			<DefinedType>ТерриторияВыполненияРаботВОрганизации</DefinedType>
 			<CommonCommand>ургюу_СоздатьДоговорГПХНаОснованииСметы</CommonCommand>
-			<DefinedType>ОбъектСНастраиваемымПредставлением</DefinedType>
 			<Constant>СтруктураПредприятияНеСоответствуетСтруктуреЮридическихЛиц</Constant>
 			<CommonForm>ВводКоличестваСтавок</CommonForm>
 			<Catalog>ВидыВычетовНДФЛ</Catalog>
@@ -203,6 +203,7 @@
 			<Catalog>УченыеСтепени</Catalog>
 			<Catalog>ФизическиеЛица</Catalog>
 			<Catalog>ШтатноеРасписание</Catalog>
+			<Document>АктПриемкиВыполненныхРаботОказанныхУслуг</Document>
 			<Document>ГрафикОтпусков</Document>
 			<Document>ДоговорЗаймаСотруднику</Document>
 			<Document>ДоговорРаботыУслуги</Document>
@@ -227,12 +228,11 @@
 			<Document>ургюу_ОбъявлениеОбИстеченииСроковТрудовыхДоговоров</Document>
 			<Document>ургюу_ОтказКонкурс</Document>
 			<Document>ургюу_ПоручениеДополнительнойРаботыДС</Document>
+			<Document>ургюу_РазмерыСтавокДляРасчетаГПХ</Document>
 			<Document>ургюу_СлужебнаяЗапискаКонкурс</Document>
+			<Document>ургюу_СметаГПХ</Document>
 			<Document>ургюу_ФормированиеПремиальныхФондов</Document>
 			<Document>УтверждениеТарифнойСетки</Document>
-			<Document>ургюу_СметаГПХ</Document>
-			<Document>АктПриемкиВыполненныхРаботОказанныхУслуг</Document>
-			<Document>ургюу_РазмерыСтавокДляРасчетаГПХ</Document>
 			<Enum>ВариантыИспользованияПериодаНачисления</Enum>
 			<Enum>ВидыДоговоровССотрудниками</Enum>
 			<Enum>ВидыЗанятости</Enum>
@@ -251,6 +251,7 @@
 			<Enum>КатегорииДоходовНДФЛ</Enum>
 			<Enum>КатегорииУдержаний</Enum>
 			<Enum>КомпенсацияУдержаниеОтпускаПриУвольнении</Enum>
+			<Enum>КФО</Enum>
 			<Enum>ОснованияФинансированияПособияФедеральнымБюджетом</Enum>
 			<Enum>ОтношениеКЕНВДЗатратНаЗарплату</Enum>
 			<Enum>ПолФизическогоЛица</Enum>
@@ -265,45 +266,46 @@
 			<Enum>ургюу_ВидыПретенденовКонкурс</Enum>
 			<Enum>ургюу_ДниНедели</Enum>
 			<Enum>ургюу_НормальноеСокращенное</Enum>
+			<Enum>ургюу_ПечатьПунктов</Enum>
 			<Enum>ургюу_ПричиныПризнанияКонкурсаВыборовНесостоявшимися</Enum>
 			<Enum>ургюу_РабочиеДни</Enum>
 			<Enum>ургюу_РекомендацииКонкурснойКомиссии</Enum>
 			<Enum>ургюу_РекомендацииСтруктурногоПодразделения</Enum>
 			<Enum>ургюу_РешенияУченогоСовета</Enum>
-			<Enum>ургюу_УсловияТруда</Enum>
-			<Enum>ургюу_СпособРасчетаОплаты</Enum>
-			<Enum>КФО</Enum>
 			<Enum>ургюу_СпортивныеИлиПочетныеЗвания</Enum>
+			<Enum>ургюу_СпособРасчетаОплаты</Enum>
 			<Enum>ургюу_ТипыДоговоровГПХ</Enum>
-			<Enum>ургюу_ПечатьПунктов</Enum>
-			<Report>Доработка_СтатистикаПерсонала</Report>
+			<Enum>ургюу_УсловияТруда</Enum>
+			<Enum>ургюу_УченыеЗвания</Enum>
+			<Enum>ургюу_УченыеСтепени</Enum>
+			<Report>ургюу_АнализДоговоровГПХ</Report>
+			<Report>ургюу_АнализСметГПХ</Report>
+			<Report>ургюу_Доработка_СтатистикаПерсонала</Report>
 			<Report>ургюу_СписокШтатныхРаботников</Report>
 			<Report>ШтатноеРасписаниеНачисления</Report>
-			<Report>ургюу_АнализСметГПХ</Report>
-			<Report>ургюу_АнализДоговоровГПХ</Report>
 			<DataProcessor>УниверсальныйОбменДаннымиXML</DataProcessor>
 			<InformationRegister>ИсторияИспользованияШтатногоРасписания</InformationRegister>
 			<InformationRegister>МинимальнаяОплатаТрудаРФ</InformationRegister>
 			<InformationRegister>НаличиеФайлов</InformationRegister>
-			<InformationRegister>ПлановыеНачисленияРаботниковОрганизаций</InformationRegister>
-			<InformationRegister>РаботникиОрганизаций</InformationRegister>
-			<InformationRegister>СостояниеРаботниковОрганизаций</InformationRegister>
-			<InformationRegister>СотрудникиОсвободившиеСтавкиВОрганизациях</InformationRegister>
+			<InformationRegister>ургюу_ДанныеАктовГПХ</InformationRegister>
+			<InformationRegister>ургюу_ДанныеДоговоровГПХ</InformationRegister>
 			<InformationRegister>ургюу_ЗаявленияПоКонкурсу</InformationRegister>
 			<InformationRegister>ургюу_ИзбранныеСотрудники</InformationRegister>
+			<InformationRegister>ургюу_КоэффициентыВидовУчебноПреподавательскойРаботы</InformationRegister>
 			<InformationRegister>ургюу_ОбъявлениеКонкурса</InformationRegister>
 			<InformationRegister>ургюу_ОснованиеОбъявлениеКонкурса</InformationRegister>
-			<InformationRegister>ургюу_СрокПредыдущегоИзбранияПоКонкурсу</InformationRegister>
-			<InformationRegister>ШтатноеРасписаниеОрганизаций</InformationRegister>
-			<InformationRegister>ургюу_СуффиксыНомеровДокументовГПХ</InformationRegister>
-			<InformationRegister>ургюу_КоэффициентыВидовУчебноПреподавательскойРаботы</InformationRegister>
+			<InformationRegister>ургюу_ПлановыеНачисленияРаботниковОрганизаций</InformationRegister>
+			<InformationRegister>ургюу_РаботникиОрганизаций</InformationRegister>
 			<InformationRegister>ургюу_РазмерыСтавокДляРасчетаГПХ</InformationRegister>
-			<InformationRegister>ургюу_ДанныеДоговоровГПХ</InformationRegister>
-			<InformationRegister>ургюу_ДанныеАктовГПХ</InformationRegister>
+			<InformationRegister>ургюу_СостояниеРаботниковОрганизаций</InformationRegister>
 			<InformationRegister>ургюу_СотрудникиДоговоровГПХ</InformationRegister>
-			<AccumulationRegister>БронированиеШтатныхЕдиницОрганизаций</AccumulationRegister>
-			<AccumulationRegister>НачисленияПоСметамГПХ</AccumulationRegister>
+			<InformationRegister>ургюу_СотрудникиОсвободившиеСтавкиВОрганизациях</InformationRegister>
+			<InformationRegister>ургюу_СрокПредыдущегоИзбранияПоКонкурсу</InformationRegister>
+			<InformationRegister>ургюу_СуффиксыНомеровДокументовГПХ</InformationRegister>
+			<InformationRegister>ургюу_ШтатноеРасписаниеОрганизаций</InformationRegister>
+			<AccumulationRegister>ургюу_БронированиеШтатныхЕдиницОрганизаций</AccumulationRegister>
 			<AccumulationRegister>ургюу_НачисленияПоДоговорамГПХ</AccumulationRegister>
+			<AccumulationRegister>ургюу_НачисленияПоСметамГПХ</AccumulationRegister>
 			<ChartOfCharacteristicTypes>ДополнительныеРеквизитыИСведения</ChartOfCharacteristicTypes>
 			<ChartOfCharacteristicTypes>ургюу_Константы</ChartOfCharacteristicTypes>
 			<ChartOfCalculationTypes>Начисления</ChartOfCalculationTypes>

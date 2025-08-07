@@ -108,6 +108,12 @@
 				</InputField>
 			</ChildItems>
 		</Table>
+		<CheckBoxField name="Архив" id="38">
+			<DataPath>Объект.Архив</DataPath>
+			<CheckBoxType>Auto</CheckBoxType>
+			<ContextMenu name="АрхивКонтекстноеМеню" id="39"/>
+			<ExtendedTooltip name="АрхивРасширеннаяПодсказка" id="40"/>
+		</CheckBoxField>
 	</ChildItems>
 	<Attributes>
 		<Attribute name="Объект" id="1">
