@@ -779,6 +779,28 @@
 														</Title>
 													</ExtendedTooltip>
 												</InputField>
+												<InputField name="СуммаВычетаДополнительная" id="354">
+													<DataPath>Объект.СуммаВычетаДополнительная</DataPath>
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Сумма вычета</v8:content>
+														</v8:item>
+													</Title>
+													<ToolTipRepresentation>ShowAuto</ToolTipRepresentation>
+													<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+													<ContextMenu name="СуммаВычетаДополнительнаяКонтекстноеМеню" id="368"/>
+													<ExtendedTooltip name="СуммаВычетаДополнительнаяРасширеннаяПодсказка" id="356">
+														<AutoMaxWidth>false</AutoMaxWidth>
+														<MaxWidth>70</MaxWidth>
+														<Title formatted="false">
+															<v8:item>
+																<v8:lang>ru</v8:lang>
+																<v8:content>Если при вводе информации о договоре работы уже выполнены и известна сумма фактически произведенных и документально подтвержденных расходов по уплате страховых взносов, исчисленных в соответствии со статьей 430 НК РФ и принимаемая в качестве налогового вычета, введите эту сумму.</v8:content>
+															</v8:item>
+														</Title>
+													</ExtendedTooltip>
+												</InputField>
 											</ChildItems>
 										</Page>
 										<Page name="СтраницаВычетПоАкту" id="158">
@@ -1022,6 +1044,10 @@
 									<ContextMenu name="АктыСуммаВычетаКонтекстноеМеню" id="215"/>
 									<ExtendedTooltip name="АктыСуммаВычетаРасширеннаяПодсказка" id="216"/>
 								</LabelField>
+								<LabelField name="АктыСуммаВычетаДополнительная" id="364">
+									<ContextMenu name="АктыСуммаВычетаДополнительнаяКонтекстноеМеню" id="369"/>
+									<ExtendedTooltip name="АктыСуммаВычетаДополнительнаяРасширеннаяПодсказка" id="359"/>
+								</LabelField>
 								<LabelField name="АктыПодразделение" id="217">
 									<ContextMenu name="АктыПодразделениеКонтекстноеМеню" id="218"/>
 									<ExtendedTooltip name="АктыПодразделениеРасширеннаяПодсказка" id="219"/>
@@ -1059,6 +1085,19 @@
 			<Representation>None</Representation>
 			<ShowTitle>false</ShowTitle>
 			<ExtendedTooltip name="ПодписиГруппаРасширеннаяПодсказка" id="122"/>
+		</UsualGroup>
+		<UsualGroup name="ГруппаИсправление" id="366">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Исправление</v8:content>
+				</v8:item>
+			</Title>
+			<Group>Horizontal</Group>
+			<Behavior>Usual</Behavior>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаИсправлениеExtendedTooltip" id="353"/>
 		</UsualGroup>
 		<UsualGroup name="ГруппаДополнительныеРеквизиты" id="166">
 			<Title>
@@ -1844,6 +1883,28 @@
 															</Title>
 														</ExtendedTooltip>
 													</InputField>
+													<InputField name="СуммаВычетаДополнительная" id="354">
+														<DataPath>Объект.СуммаВычетаДополнительная</DataPath>
+														<Title>
+															<v8:item>
+																<v8:lang>ru</v8:lang>
+																<v8:content>Сумма вычета</v8:content>
+															</v8:item>
+														</Title>
+														<ToolTipRepresentation>ShowAuto</ToolTipRepresentation>
+														<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+														<ContextMenu name="СуммаВычетаДополнительнаяКонтекстноеМеню" id="355"/>
+														<ExtendedTooltip name="СуммаВычетаДополнительнаяРасширеннаяПодсказка" id="356">
+															<AutoMaxWidth>false</AutoMaxWidth>
+															<MaxWidth>70</MaxWidth>
+															<Title formatted="false">
+																<v8:item>
+																	<v8:lang>ru</v8:lang>
+																	<v8:content>Если при вводе информации о договоре работы уже выполнены и известна сумма фактически произведенных и документально подтвержденных расходов по уплате страховых взносов, исчисленных в соответствии со статьей 430 НК РФ и принимаемая в качестве налогового вычета, введите эту сумму.</v8:content>
+																</v8:item>
+															</Title>
+														</ExtendedTooltip>
+													</InputField>
 												</ChildItems>
 											</Page>
 											<Page name="СтраницаВычетПоАкту" id="158">
@@ -2087,6 +2148,10 @@
 										<ContextMenu name="АктыСуммаВычетаКонтекстноеМеню" id="215"/>
 										<ExtendedTooltip name="АктыСуммаВычетаРасширеннаяПодсказка" id="216"/>
 									</LabelField>
+									<LabelField name="АктыСуммаВычетаДополнительная" id="357">
+										<ContextMenu name="АктыСуммаВычетаДополнительнаяКонтекстноеМеню" id="358"/>
+										<ExtendedTooltip name="АктыСуммаВычетаДополнительнаяРасширеннаяПодсказка" id="359"/>
+									</LabelField>
 									<LabelField name="АктыПодразделение" id="217">
 										<ContextMenu name="АктыПодразделениеКонтекстноеМеню" id="218"/>
 										<ExtendedTooltip name="АктыПодразделениеРасширеннаяПодсказка" id="219"/>
@@ -2124,6 +2189,19 @@
 				<Representation>None</Representation>
 				<ShowTitle>false</ShowTitle>
 				<ExtendedTooltip name="ПодписиГруппаРасширеннаяПодсказка" id="122"/>
+			</UsualGroup>
+			<UsualGroup name="ГруппаИсправление" id="352">
+				<Title>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Исправление</v8:content>
+					</v8:item>
+				</Title>
+				<Group>Horizontal</Group>
+				<Behavior>Usual</Behavior>
+				<Representation>None</Representation>
+				<ShowTitle>false</ShowTitle>
+				<ExtendedTooltip name="ГруппаИсправлениеExtendedTooltip" id="353"/>
 			</UsualGroup>
 			<UsualGroup name="ГруппаДополнительныеРеквизиты" id="166">
 				<Title>
