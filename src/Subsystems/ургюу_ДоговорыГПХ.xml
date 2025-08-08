@@ -46,6 +46,7 @@
 				<xr:Item xsi:type="xr:MDObjectRef">AccumulationRegister.ургюу_НачисленияПоДоговорамГПХ</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Document.АктПриемкиВыполненныхРаботОказанныхУслуг</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Report.ургюу_АнализДоговоровГПХ</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.ургюу_РеестрДокументовГПХ</xr:Item>
 			</Content>
 		</Properties>
 		<ChildObjects/>
