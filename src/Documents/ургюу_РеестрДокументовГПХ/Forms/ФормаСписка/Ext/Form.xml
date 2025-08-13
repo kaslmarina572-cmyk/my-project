@@ -78,13 +78,13 @@
 					<ExtendedTooltip name="СтатусДокументаРасширеннаяПодсказка" id="24"/>
 				</LabelField>
 				<LabelField name="Дата" id="16">
-					<DataPath>Список.Date</DataPath>
+					<DataPath>Список.Дата</DataPath>
 					<DefaultItem>true</DefaultItem>
 					<ContextMenu name="ДатаКонтекстноеМеню" id="17"/>
 					<ExtendedTooltip name="ДатаРасширеннаяПодсказка" id="18"/>
 				</LabelField>
 				<LabelField name="Номер" id="19">
-					<DataPath>Список.Number</DataPath>
+					<DataPath>Список.Номер</DataPath>
 					<ContextMenu name="НомерКонтекстноеМеню" id="20"/>
 					<ExtendedTooltip name="НомерРасширеннаяПодсказка" id="21"/>
 				</LabelField>
@@ -113,6 +113,16 @@
 					<ContextMenu name="КомментарийКонтекстноеМеню" id="38"/>
 					<ExtendedTooltip name="КомментарийРасширеннаяПодсказка" id="39"/>
 				</LabelField>
+				<LabelField name="КоличествоСтрок" id="43">
+					<DataPath>Список.КоличествоСтрок</DataPath>
+					<ContextMenu name="КоличествоСтрокКонтекстноеМеню" id="44"/>
+					<ExtendedTooltip name="КоличествоСтрокРасширеннаяПодсказка" id="45"/>
+				</LabelField>
+				<LabelField name="Ссылка" id="40">
+					<DataPath>Список.Ссылка</DataPath>
+					<ContextMenu name="СсылкаКонтекстноеМеню" id="41"/>
+					<ExtendedTooltip name="СсылкаРасширеннаяПодсказка" id="42"/>
+				</LabelField>
 			</ChildItems>
 		</Table>
 	</ChildItems>
@@ -123,8 +133,97 @@
 			</Type>
 			<MainAttribute>true</MainAttribute>
 			<Settings xsi:type="DynamicList">
-				<ManualQuery>false</ManualQuery>
-				<DynamicDataRead>true</DynamicDataRead>
+				<ManualQuery>true</ManualQuery>
+				<DynamicDataRead>false</DynamicDataRead>
+				<QueryText>ВЫБРАТЬ
+	ургюу_РеестрДокументовГПХРеестрДокументов.Ссылка КАК Ссылка,
+	КОЛИЧЕСТВО(ургюу_РеестрДокументовГПХРеестрДокументов.Ссылка) КАК КоличествоСтрок
+ПОМЕСТИТЬ ТЧ_РД
+ИЗ
+	Документ.ургюу_РеестрДокументовГПХ.РеестрДокументов КАК ургюу_РеестрДокументовГПХРеестрДокументов
+
+СГРУППИРОВАТЬ ПО
+	ургюу_РеестрДокументовГПХРеестрДокументов.Ссылка
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	Док.Ссылка КАК Ссылка,
+	Док.Номер КАК Номер,
+	Док.Дата КАК Дата,
+	Док.Организация КАК Организация,
+	Док.Ответственный КАК Ответственный,
+	Док.Комментарий КАК Комментарий,
+	Док.СтатусДокумента КАК СтатусДокумента,
+	Док.ДатаНачала КАК ДатаНачала,
+	Док.ДатаОкончания КАК ДатаОкончания,
+	ТЧ_РД.КоличествоСтрок КАК КоличествоСтрок
+ИЗ
+	Документ.ургюу_РеестрДокументовГПХ КАК Док
+		ЛЕВОЕ СОЕДИНЕНИЕ ТЧ_РД КАК ТЧ_РД
+		ПО Док.Ссылка = ТЧ_РД.Ссылка</QueryText>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Комментарий</dcssch:dataPath>
+					<dcssch:field>Комментарий</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Ответственный</dcssch:dataPath>
+					<dcssch:field>Ответственный</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ДатаНачала</dcssch:dataPath>
+					<dcssch:field>ДатаНачала</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Ссылка</dcssch:dataPath>
+					<dcssch:field>Ссылка</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Номер</dcssch:dataPath>
+					<dcssch:field>Номер</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Проведен</dcssch:dataPath>
+					<dcssch:field>Проведен</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ПометкаУдаления</dcssch:dataPath>
+					<dcssch:field>ПометкаУдаления</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Дата</dcssch:dataPath>
+					<dcssch:field>Дата</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Организация</dcssch:dataPath>
+					<dcssch:field>Организация</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>СтатусДокумента</dcssch:dataPath>
+					<dcssch:field>СтатусДокумента</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ДатаОкончания</dcssch:dataPath>
+					<dcssch:field>ДатаОкончания</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldNestedDataSet">
+					<dcssch:dataPath>РеестрДокументов</dcssch:dataPath>
+					<dcssch:field>РеестрДокументов</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>МоментВремени</dcssch:dataPath>
+					<dcssch:field>МоментВремени</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>КоличествоСтрок</dcssch:dataPath>
+					<dcssch:field>КоличествоСтрок</dcssch:field>
+					<dcssch:title xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Количество строк</v8:content>
+						</v8:item>
+					</dcssch:title>
+				</Field>
 				<MainTable>Document.ургюу_РеестрДокументовГПХ</MainTable>
 				<ListSettings>
 					<dcsset:filter>
