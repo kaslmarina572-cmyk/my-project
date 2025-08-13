@@ -278,6 +278,17 @@
 		</right>
 	</object>
 	<object>
+		<name>Document.ургюу_РеестрГПД</name>
+		<right>
+			<name>Read</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
 		<name>Catalog.ургюу_СтатусыДокументов.Attribute.БелыйТекст</name>
 		<right>
 			<name>Edit</name>

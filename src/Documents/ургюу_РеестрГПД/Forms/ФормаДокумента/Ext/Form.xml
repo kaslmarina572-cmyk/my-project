@@ -1,0 +1,320 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.18">
+	<AutoTime>CurrentOrLast</AutoTime>
+	<UsePostingMode>Auto</UsePostingMode>
+	<RepostOnWrite>true</RepostOnWrite>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="OnReadAtServer">ПриЧтенииНаСервере</Event>
+		<Event name="OnOpen">ПриОткрытии</Event>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<UsualGroup name="ГруппаНомерДата" id="137">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа номер дата</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа номер дата</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаНомерДатаРасширеннаяПодсказка" id="138"/>
+			<ChildItems>
+				<InputField name="Номер" id="1">
+					<DataPath>Объект.Number</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="НомерКонтекстноеМеню" id="2"/>
+					<ExtendedTooltip name="НомерРасширеннаяПодсказка" id="3"/>
+				</InputField>
+				<InputField name="Дата" id="4">
+					<DataPath>Объект.Date</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ДатаКонтекстноеМеню" id="5"/>
+					<ExtendedTooltip name="ДатаРасширеннаяПодсказка" id="6"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<InputField name="Организация" id="141">
+			<DataPath>Объект.Организация</DataPath>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="ОрганизацияКонтекстноеМеню" id="142"/>
+			<ExtendedTooltip name="ОрганизацияРасширеннаяПодсказка" id="143"/>
+		</InputField>
+		<UsualGroup name="ГруппаПериоды" id="153">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа периоды</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа периоды</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаПериодыРасширеннаяПодсказка" id="154"/>
+			<ChildItems>
+				<InputField name="ДатаНачала" id="147">
+					<DataPath>Объект.ДатаНачала</DataPath>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ДатаНачалаКонтекстноеМеню" id="148"/>
+					<ExtendedTooltip name="ДатаНачалаРасширеннаяПодсказка" id="149"/>
+				</InputField>
+				<InputField name="ДатаОкончания" id="150">
+					<DataPath>Объект.ДатаОкончания</DataPath>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ДатаОкончанияКонтекстноеМеню" id="151"/>
+					<ExtendedTooltip name="ДатаОкончанияРасширеннаяПодсказка" id="152"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<InputField name="СтатусДокумента" id="144">
+			<DataPath>Объект.СтатусДокумента</DataPath>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="СтатусДокументаКонтекстноеМеню" id="145"/>
+			<ExtendedTooltip name="СтатусДокументаРасширеннаяПодсказка" id="146"/>
+		</InputField>
+		<Table name="Документы" id="76">
+			<Representation>List</Representation>
+			<AutoInsertNewRow>true</AutoInsertNewRow>
+			<EnableStartDrag>true</EnableStartDrag>
+			<EnableDrag>true</EnableDrag>
+			<DataPath>Объект.Документы</DataPath>
+			<RowFilter xsi:nil="true"/>
+			<ContextMenu name="ДокументыКонтекстноеМеню" id="77"/>
+			<AutoCommandBar name="ДокументыКоманднаяПанель" id="78">
+				<Autofill>false</Autofill>
+				<ChildItems>
+					<Button name="Заполнить" id="158">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Command.Заполнить</CommandName>
+						<ExtendedTooltip name="ЗаполнитьРасширеннаяПодсказка" id="159"/>
+					</Button>
+				</ChildItems>
+			</AutoCommandBar>
+			<ExtendedTooltip name="ДокументыРасширеннаяПодсказка" id="79"/>
+			<SearchStringAddition name="ДокументыСтрокаПоиска" id="80">
+				<AdditionSource>
+					<Item>Документы</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ДокументыСтрокаПоискаКонтекстноеМеню" id="81"/>
+				<ExtendedTooltip name="ДокументыСтрокаПоискаРасширеннаяПодсказка" id="82"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="ДокументыСостояниеПросмотра" id="83">
+				<AdditionSource>
+					<Item>Документы</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ДокументыСостояниеПросмотраКонтекстноеМеню" id="84"/>
+				<ExtendedTooltip name="ДокументыСостояниеПросмотраРасширеннаяПодсказка" id="85"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="ДокументыУправлениеПоиском" id="86">
+				<AdditionSource>
+					<Item>Документы</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="ДокументыУправлениеПоискомКонтекстноеМеню" id="87"/>
+				<ExtendedTooltip name="ДокументыУправлениеПоискомРасширеннаяПодсказка" id="88"/>
+			</SearchControlAddition>
+			<ChildItems>
+				<LabelField name="ДокументыНомерСтроки" id="89">
+					<DataPath>Объект.Документы.LineNumber</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ДокументыНомерСтрокиКонтекстноеМеню" id="90"/>
+					<ExtendedTooltip name="ДокументыНомерСтрокиРасширеннаяПодсказка" id="91"/>
+				</LabelField>
+				<InputField name="ДокументыДокумент" id="116">
+					<DataPath>Объект.Документы.Документ</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ДокументыДокументКонтекстноеМеню" id="117"/>
+					<ExtendedTooltip name="ДокументыДокументРасширеннаяПодсказка" id="118"/>
+				</InputField>
+				<InputField name="ДокументыВидМероприятия" id="122">
+					<DataPath>Объект.Документы.ВидМероприятия</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ДокументыВидМероприятияКонтекстноеМеню" id="123"/>
+					<ExtendedTooltip name="ДокументыВидМероприятияРасширеннаяПодсказка" id="124"/>
+				</InputField>
+				<InputField name="ДокументыДатаЗаключенияДоговораГПХ" id="92">
+					<DataPath>Объект.Документы.Документ.Date</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ДокументыДатаЗаключенияДоговораГПХКонтекстноеМеню" id="93"/>
+					<ExtendedTooltip name="ДокументыДатаЗаключенияДоговораГПХРасширеннаяПодсказка" id="94"/>
+				</InputField>
+				<InputField name="ДокументыНомерДоговора" id="101">
+					<DataPath>Объект.Документы.Документ.НомерПервичногоДокумента</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Номер</v8:content>
+						</v8:item>
+					</Title>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ДокументыНомерДоговораКонтекстноеМеню" id="102"/>
+					<ExtendedTooltip name="ДокументыНомерДоговораРасширеннаяПодсказка" id="103"/>
+				</InputField>
+				<InputField name="ДокументыДатаНачалаДоговораГПХ" id="95">
+					<DataPath>Объект.Документы.Документ.ургюу_ДатаНачалаДоговора</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ДокументыДатаНачалаДоговораГПХКонтекстноеМеню" id="96"/>
+					<ExtendedTooltip name="ДокументыДатаНачалаДоговораГПХРасширеннаяПодсказка" id="97"/>
+				</InputField>
+				<InputField name="ДокументыДатаОкончанияДоговораГПХ" id="98">
+					<DataPath>Объект.Документы.Документ.ургюу_ДатаОкончанияДоговора</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ДокументыДатаОкончанияДоговораГПХКонтекстноеМеню" id="99"/>
+					<ExtendedTooltip name="ДокументыДатаОкончанияДоговораГПХРасширеннаяПодсказка" id="100"/>
+				</InputField>
+				<InputField name="ДокументыДатаНачалаОказанияУслуг" id="131">
+					<DataPath>Объект.Документы.Документ.ДатаНачала</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Дата начала оказания услуг</v8:content>
+						</v8:item>
+					</Title>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ДокументыДатаНачалаОказанияУслугКонтекстноеМеню" id="132"/>
+					<ExtendedTooltip name="ДокументыДатаНачалаОказанияУслугРасширеннаяПодсказка" id="133"/>
+				</InputField>
+				<InputField name="ДокументыДатаОкончанияОказанияУслуг" id="134">
+					<DataPath>Объект.Документы.Документ.ДатаОкончания</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Дата окончания оказания услуг</v8:content>
+						</v8:item>
+					</Title>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ДокументыДатаОкончанияОказанияУслугКонтекстноеМеню" id="135"/>
+					<ExtendedTooltip name="ДокументыДатаОкончанияОказанияУслугРасширеннаяПодсказка" id="136"/>
+				</InputField>
+				<InputField name="ДокументыСотрудник" id="104">
+					<DataPath>Объект.Документы.Документ.Сотрудник</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ДокументыСотрудникКонтекстноеМеню" id="105"/>
+					<ExtendedTooltip name="ДокументыСотрудникРасширеннаяПодсказка" id="106"/>
+				</InputField>
+				<InputField name="ДокументыСтатусЗастрахованногоЛица" id="107">
+					<DataPath>Объект.Документы.СтатусЗастрахованногоЛица</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ДокументыСтатусЗастрахованногоЛицаКонтекстноеМеню" id="108"/>
+					<ExtendedTooltip name="ДокументыСтатусЗастрахованногоЛицаРасширеннаяПодсказка" id="109"/>
+				</InputField>
+				<InputField name="ДокументыГражданинСтраны" id="128">
+					<DataPath>Объект.Документы.ГражданинСтраны</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ДокументыГражданинСтраныКонтекстноеМеню" id="129"/>
+					<ExtendedTooltip name="ДокументыГражданинСтраныРасширеннаяПодсказка" id="130"/>
+				</InputField>
+				<InputField name="ДокументыТипДоговора" id="110">
+					<DataPath>Объект.Документы.Документ.ургюу_ТипДоговора</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ДокументыТипДоговораКонтекстноеМеню" id="111"/>
+					<ExtendedTooltip name="ДокументыТипДоговораРасширеннаяПодсказка" id="112"/>
+				</InputField>
+				<InputField name="ДокументыКодПоОКЗ" id="113">
+					<DataPath>Объект.Документы.Документ.КодПоОКЗ</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ДокументыКодПоОКЗКонтекстноеМеню" id="114"/>
+					<ExtendedTooltip name="ДокументыКодПоОКЗРасширеннаяПодсказка" id="115"/>
+				</InputField>
+				<InputField name="ДокументыИНН" id="125">
+					<DataPath>Объект.Документы.Документ.Сотрудник.ФизическоеЛицо.ИНН</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ДокументыИННКонтекстноеМеню" id="126"/>
+					<ExtendedTooltip name="ДокументыИННРасширеннаяПодсказка" id="127"/>
+				</InputField>
+			</ChildItems>
+		</Table>
+		<UsualGroup name="ГруппаКомментарийОтветственный" id="139">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа комментарий ответственный</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа комментарий ответственный</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаКомментарийОтветственныйРасширеннаяПодсказка" id="140"/>
+			<ChildItems>
+				<InputField name="Комментарий" id="31">
+					<DataPath>Объект.Комментарий</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="КомментарийКонтекстноеМеню" id="32"/>
+					<ExtendedTooltip name="КомментарийРасширеннаяПодсказка" id="33"/>
+				</InputField>
+				<InputField name="Ответственный" id="28">
+					<DataPath>Объект.Ответственный</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ОтветственныйКонтекстноеМеню" id="29"/>
+					<ExtendedTooltip name="ОтветственныйРасширеннаяПодсказка" id="30"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DocumentObject.ургюу_РеестрГПД</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+			<UseAlways>
+				<Field>Объект.RegisterRecords</Field>
+			</UseAlways>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="Заполнить" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заполнить</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заполнить</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>Заполнить</Action>
+		</Command>
+	</Commands>
+</Form>

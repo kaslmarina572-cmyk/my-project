@@ -136,14 +136,6 @@
 			</role>
 		</field>
 		<field xsi:type="DataSetFieldField">
-			<dataPath>ПериодСекунда</dataPath>
-			<field>ПериодСекунда</field>
-			<role>
-				<dcscom:periodNumber>2</dcscom:periodNumber>
-				<dcscom:periodType>Main</dcscom:periodType>
-			</role>
-		</field>
-		<field xsi:type="DataSetFieldField">
 			<dataPath>Регистратор</dataPath>
 			<field>Регистратор</field>
 			<title xsi:type="v8:LocalStringType">
@@ -176,8 +168,7 @@
 	НачисленияПоСметамГПХОстаткиИОбороты.Смета КАК Смета,
 	НачисленияПоСметамГПХОстаткиИОбороты.СуммаНачальныйОстаток КАК СуммаНачальныйОстаток,
 	НачисленияПоСметамГПХОстаткиИОбороты.СуммаКонечныйОстаток КАК СуммаКонечныйОстаток,
-	НачисленияПоСметамГПХОстаткиИОбороты.Регистратор КАК Регистратор,
-	НачисленияПоСметамГПХОстаткиИОбороты.ПериодСекунда
+	НачисленияПоСметамГПХОстаткиИОбороты.Регистратор КАК Регистратор
 {ВЫБРАТЬ
 	ВидРаботы.*,
 	ПреподаваемаяДисциплина.*,
@@ -192,13 +183,145 @@
 	СуммаНачальныйОстаток,
 	СуммаКонечныйОстаток}
 ИЗ
-	РегистрНакопления.ургюу_НачисленияПоСметамГПХ.ОстаткиИОбороты(&amp;НачалоПериода, &amp;КонецПериода, Авто, , ) КАК НачисленияПоСметамГПХОстаткиИОбороты
+	РегистрНакопления.ургюу_НачисленияПоСметамГПХ.ОстаткиИОбороты(&amp;НачалоПериода, &amp;КонецПериода, Регистратор, , ) КАК НачисленияПоСметамГПХОстаткиИОбороты
 {ГДЕ
 	НачисленияПоСметамГПХОстаткиИОбороты.ВидРаботы.*,
 	НачисленияПоСметамГПХОстаткиИОбороты.ПреподаваемаяДисциплина.*,
 	НачисленияПоСметамГПХОстаткиИОбороты.ПодразделениеЗатрат.*,
 	НачисленияПоСметамГПХОстаткиИОбороты.Смета.*}</query>
 	</dataSet>
+	<dataSet xsi:type="DataSetQuery">
+		<name>НаборДанных2</name>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Сотрудник</dataPath>
+			<field>Сотрудник</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ПодразделениеЗатрат</dataPath>
+			<field>ПодразделениеЗатрат</field>
+			<role>
+				<dcscom:dimension>true</dcscom:dimension>
+			</role>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ВидРаботы</dataPath>
+			<field>ВидРаботы</field>
+			<role>
+				<dcscom:dimension>true</dcscom:dimension>
+			</role>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ФизЛицо</dataPath>
+			<field>ФизЛицо</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Договор</dataPath>
+			<field>Договор</field>
+			<role>
+				<dcscom:dimension>true</dcscom:dimension>
+			</role>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ПреподаваемаяДисциплина</dataPath>
+			<field>ПреподаваемаяДисциплина</field>
+			<role>
+				<dcscom:dimension>true</dcscom:dimension>
+			</role>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>КоличествоПоАкту</dataPath>
+			<field>КоличествоПоАкту</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Количество</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>СуммаПоАкту</dataPath>
+			<field>СуммаПоАкту</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сумма</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Регистратор1</dataPath>
+			<field>Регистратор1</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Акт</v8:content>
+				</v8:item>
+			</title>
+			<role>
+				<dcscom:periodNumber>1</dcscom:periodNumber>
+				<dcscom:periodType>Main</dcscom:periodType>
+			</role>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Организация</dataPath>
+			<field>Организация</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>УровеньПодготовкиОбучающихся</dataPath>
+			<field>УровеньПодготовкиОбучающихся</field>
+		</field>
+		<dataSource>ИсточникДанных1</dataSource>
+		<query>ВЫБРАТЬ
+	НачисленияПоДоговорамГПХОстаткиИОбороты.Договор КАК Договор,
+	НачисленияПоДоговорамГПХОстаткиИОбороты.ВидРаботы КАК ВидРаботы,
+	НачисленияПоДоговорамГПХОстаткиИОбороты.ПреподаваемаяДисциплина КАК ПреподаваемаяДисциплина,
+	НачисленияПоДоговорамГПХОстаткиИОбороты.ПодразделениеЗатрат КАК ПодразделениеЗатрат,
+	НачисленияПоДоговорамГПХОстаткиИОбороты.КоличествоРасход КАК КоличествоПоАкту,
+	НачисленияПоДоговорамГПХОстаткиИОбороты.СуммаРасход КАК СуммаПоАкту,
+	НачисленияПоДоговорамГПХОстаткиИОбороты.Регистратор КАК Регистратор1
+{ВЫБРАТЬ
+	Договор.*,
+	ВидРаботы.*,
+	ПреподаваемаяДисциплина.*,
+	ПодразделениеЗатрат.*,
+	КоличествоПоАкту,
+	СуммаПоАкту}
+ИЗ
+	РегистрНакопления.ургюу_НачисленияПоДоговорамГПХ.ОстаткиИОбороты(&amp;НачалоПериода, &amp;КонецПериода, Регистратор, , ) КАК НачисленияПоДоговорамГПХОстаткиИОбороты
+ГДЕ
+	НачисленияПоДоговорамГПХОстаткиИОбороты.Регистратор ССЫЛКА Документ.АктПриемкиВыполненныхРаботОказанныхУслуг
+{ГДЕ
+	НачисленияПоДоговорамГПХОстаткиИОбороты.Сотрудник.*,
+	НачисленияПоДоговорамГПХОстаткиИОбороты.ФизЛицо.*,
+	НачисленияПоДоговорамГПХОстаткиИОбороты.Договор.*,
+	НачисленияПоДоговорамГПХОстаткиИОбороты.ВидРаботы.*,
+	НачисленияПоДоговорамГПХОстаткиИОбороты.ПреподаваемаяДисциплина.*,
+	НачисленияПоДоговорамГПХОстаткиИОбороты.ПодразделениеЗатрат.*}</query>
+	</dataSet>
+	<dataSetLink>
+		<sourceDataSet>НаборДанных1</sourceDataSet>
+		<destinationDataSet>НаборДанных2</destinationDataSet>
+		<sourceExpression>ВидРаботы</sourceExpression>
+		<destinationExpression>ВидРаботы</destinationExpression>
+	</dataSetLink>
+	<dataSetLink>
+		<sourceDataSet>НаборДанных1</sourceDataSet>
+		<destinationDataSet>НаборДанных2</destinationDataSet>
+		<sourceExpression>ПреподаваемаяДисциплина</sourceExpression>
+		<destinationExpression>ПреподаваемаяДисциплина</destinationExpression>
+	</dataSetLink>
+	<dataSetLink>
+		<sourceDataSet>НаборДанных1</sourceDataSet>
+		<destinationDataSet>НаборДанных2</destinationDataSet>
+		<sourceExpression>ПодразделениеЗатрат</sourceExpression>
+		<destinationExpression>ПодразделениеЗатрат</destinationExpression>
+	</dataSetLink>
+	<dataSetLink>
+		<sourceDataSet>НаборДанных1</sourceDataSet>
+		<destinationDataSet>НаборДанных2</destinationDataSet>
+		<sourceExpression>Регистратор</sourceExpression>
+		<destinationExpression>Договор</destinationExpression>
+	</dataSetLink>
 	<totalField>
 		<dataPath>КоличествоКонечныйОстаток</dataPath>
 		<expression>Сумма(КоличествоКонечныйОстаток)</expression>
@@ -230,6 +353,14 @@
 	<totalField>
 		<dataPath>СуммаПоСмете</dataPath>
 		<expression>Сумма(СуммаПоСмете)</expression>
+	</totalField>
+	<totalField>
+		<dataPath>СуммаПоАкту</dataPath>
+		<expression>Сумма(СуммаПоАкту)</expression>
+	</totalField>
+	<totalField>
+		<dataPath>КоличествоПоАкту</dataPath>
+		<expression>Сумма(КоличествоПоАкту)</expression>
 	</totalField>
 	<parameter>
 		<name>Период</name>
@@ -349,6 +480,21 @@
 					</dcsset:item>
 					<dcsset:item xsi:type="dcsset:SelectedItemField">
 						<dcsset:field>КоличествоПоДоговору</dcsset:field>
+					</dcsset:item>
+					<dcsset:placement>Vertically</dcsset:placement>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemFolder">
+					<dcsset:lwsTitle>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>По акту</v8:content>
+						</v8:item>
+					</dcsset:lwsTitle>
+					<dcsset:item xsi:type="dcsset:SelectedItemField">
+						<dcsset:field>СуммаПоАкту</dcsset:field>
+					</dcsset:item>
+					<dcsset:item xsi:type="dcsset:SelectedItemField">
+						<dcsset:field>КоличествоПоАкту</dcsset:field>
 					</dcsset:item>
 					<dcsset:placement>Vertically</dcsset:placement>
 				</dcsset:item>
@@ -527,6 +673,21 @@
 					<dcsset:lwsTitle>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
+							<v8:content>По акту</v8:content>
+						</v8:item>
+					</dcsset:lwsTitle>
+					<dcsset:item xsi:type="dcsset:SelectedItemField">
+						<dcsset:field>СуммаПоАкту</dcsset:field>
+					</dcsset:item>
+					<dcsset:item xsi:type="dcsset:SelectedItemField">
+						<dcsset:field>КоличествоПоАкту</dcsset:field>
+					</dcsset:item>
+					<dcsset:placement>Vertically</dcsset:placement>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemFolder">
+					<dcsset:lwsTitle>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
 							<v8:content>Конечный остаток</v8:content>
 						</v8:item>
 					</dcsset:lwsTitle>
@@ -619,6 +780,100 @@
 					</dcsset:item>
 					<dcsset:item xsi:type="dcsset:SelectedItemAuto"/>
 				</dcsset:selection>
+				<dcsset:item xsi:type="dcsset:StructureItemGroup">
+					<dcsset:groupItems>
+						<dcsset:item xsi:type="dcsset:GroupItemField">
+							<dcsset:field>Регистратор1</dcsset:field>
+							<dcsset:groupType>Items</dcsset:groupType>
+							<dcsset:periodAdditionType>None</dcsset:periodAdditionType>
+							<dcsset:periodAdditionBegin xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionBegin>
+							<dcsset:periodAdditionEnd xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionEnd>
+						</dcsset:item>
+					</dcsset:groupItems>
+					<dcsset:order>
+						<dcsset:item xsi:type="dcsset:OrderItemAuto"/>
+					</dcsset:order>
+					<dcsset:selection>
+						<dcsset:item xsi:type="dcsset:SelectedItemField">
+							<dcsset:field>Регистратор1</dcsset:field>
+						</dcsset:item>
+						<dcsset:item xsi:type="dcsset:SelectedItemFolder">
+							<dcsset:lwsTitle>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Начальный остаток</v8:content>
+								</v8:item>
+							</dcsset:lwsTitle>
+							<dcsset:item xsi:type="dcsset:SelectedItemField">
+								<dcsset:field>СуммаНачальныйОстаток</dcsset:field>
+							</dcsset:item>
+							<dcsset:item xsi:type="dcsset:SelectedItemField">
+								<dcsset:field>КоличествоНачальныйОстаток</dcsset:field>
+							</dcsset:item>
+							<dcsset:placement>Vertically</dcsset:placement>
+						</dcsset:item>
+						<dcsset:item xsi:type="dcsset:SelectedItemFolder">
+							<dcsset:lwsTitle>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>По смете</v8:content>
+								</v8:item>
+							</dcsset:lwsTitle>
+							<dcsset:item xsi:type="dcsset:SelectedItemField">
+								<dcsset:field>СуммаПоСмете</dcsset:field>
+							</dcsset:item>
+							<dcsset:item xsi:type="dcsset:SelectedItemField">
+								<dcsset:field>КоличествоПоСмете</dcsset:field>
+							</dcsset:item>
+							<dcsset:placement>Vertically</dcsset:placement>
+						</dcsset:item>
+						<dcsset:item xsi:type="dcsset:SelectedItemFolder">
+							<dcsset:lwsTitle>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>По договору</v8:content>
+								</v8:item>
+							</dcsset:lwsTitle>
+							<dcsset:item xsi:type="dcsset:SelectedItemField">
+								<dcsset:field>СуммаПоДоговору</dcsset:field>
+							</dcsset:item>
+							<dcsset:item xsi:type="dcsset:SelectedItemField">
+								<dcsset:field>КоличествоПоДоговору</dcsset:field>
+							</dcsset:item>
+							<dcsset:placement>Vertically</dcsset:placement>
+						</dcsset:item>
+						<dcsset:item xsi:type="dcsset:SelectedItemFolder">
+							<dcsset:lwsTitle>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>По акту</v8:content>
+								</v8:item>
+							</dcsset:lwsTitle>
+							<dcsset:item xsi:type="dcsset:SelectedItemField">
+								<dcsset:field>СуммаПоАкту</dcsset:field>
+							</dcsset:item>
+							<dcsset:item xsi:type="dcsset:SelectedItemField">
+								<dcsset:field>КоличествоПоАкту</dcsset:field>
+							</dcsset:item>
+							<dcsset:placement>Vertically</dcsset:placement>
+						</dcsset:item>
+						<dcsset:item xsi:type="dcsset:SelectedItemFolder">
+							<dcsset:lwsTitle>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Конечный остаток</v8:content>
+								</v8:item>
+							</dcsset:lwsTitle>
+							<dcsset:item xsi:type="dcsset:SelectedItemField">
+								<dcsset:field>СуммаКонечныйОстаток</dcsset:field>
+							</dcsset:item>
+							<dcsset:item xsi:type="dcsset:SelectedItemField">
+								<dcsset:field>КоличествоКонечныйОстаток</dcsset:field>
+							</dcsset:item>
+							<dcsset:placement>Vertically</dcsset:placement>
+						</dcsset:item>
+					</dcsset:selection>
+				</dcsset:item>
 			</dcsset:item>
 		</dcsset:settings>
 	</settingsVariant>
@@ -686,6 +941,21 @@
 					</dcsset:item>
 					<dcsset:item xsi:type="dcsset:SelectedItemField">
 						<dcsset:field>КоличествоПоДоговору</dcsset:field>
+					</dcsset:item>
+					<dcsset:placement>Vertically</dcsset:placement>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemFolder">
+					<dcsset:lwsTitle>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>По акту</v8:content>
+						</v8:item>
+					</dcsset:lwsTitle>
+					<dcsset:item xsi:type="dcsset:SelectedItemField">
+						<dcsset:field>СуммаПоАкту</dcsset:field>
+					</dcsset:item>
+					<dcsset:item xsi:type="dcsset:SelectedItemField">
+						<dcsset:field>КоличествоПоАкту</dcsset:field>
 					</dcsset:item>
 					<dcsset:placement>Vertically</dcsset:placement>
 				</dcsset:item>

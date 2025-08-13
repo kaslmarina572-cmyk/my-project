@@ -1,6 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
 <Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.18">
-	<AutoTitle>false</AutoTitle>
 	<AutoTime>CurrentOrLast</AutoTime>
 	<UsePostingMode>Auto</UsePostingMode>
 	<RepostOnWrite>true</RepostOnWrite>
@@ -1446,6 +1445,7 @@
 							<EnableStartDrag>true</EnableStartDrag>
 							<EnableDrag>true</EnableDrag>
 							<FileDragMode>AsFile</FileDragMode>
+							<DataPath>Объект.ургюу_ИсторияСтатусов</DataPath>
 							<RowFilter xsi:nil="true"/>
 							<ContextMenu name="ИсторияСтатусовКонтекстноеМеню" id="377"/>
 							<AutoCommandBar name="ИсторияСтатусовКоманднаяПанель" id="378"/>
@@ -1475,25 +1475,36 @@
 								<ExtendedTooltip name="ИсторияСтатусовУправлениеПоискомРасширеннаяПодсказка" id="388"/>
 							</SearchControlAddition>
 							<ChildItems>
-								<LabelField name="ИсторияСтатусовНомерСтроки" id="389">
+								<LabelField name="ИсторияСтатусовНомерСтроки" id="456">
+									<DataPath>Объект.ургюу_ИсторияСтатусов.LineNumber</DataPath>
+									<ReadOnly>true</ReadOnly>
 									<EditMode>EnterOnInput</EditMode>
-									<ContextMenu name="ИсторияСтатусовНомерСтрокиКонтекстноеМеню" id="390"/>
-									<ExtendedTooltip name="ИсторияСтатусовНомерСтрокиРасширеннаяПодсказка" id="391"/>
+									<ContextMenu name="ИсторияСтатусовНомерСтрокиКонтекстноеМеню" id="457"/>
+									<ExtendedTooltip name="ИсторияСтатусовНомерСтрокиРасширеннаяПодсказка" id="458"/>
 								</LabelField>
-								<InputField name="ИсторияСтатусовСтатусДокумента" id="392">
+								<InputField name="ИсторияСтатусовСтатусДокумента" id="459">
+									<DataPath>Объект.ургюу_ИсторияСтатусов.СтатусДокумента</DataPath>
+									<ReadOnly>true</ReadOnly>
 									<EditMode>EnterOnInput</EditMode>
-									<ContextMenu name="ИсторияСтатусовСтатусДокументаКонтекстноеМеню" id="393"/>
-									<ExtendedTooltip name="ИсторияСтатусовСтатусДокументаРасширеннаяПодсказка" id="394"/>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ИсторияСтатусовСтатусДокументаКонтекстноеМеню" id="460"/>
+									<ExtendedTooltip name="ИсторияСтатусовСтатусДокументаРасширеннаяПодсказка" id="461"/>
 								</InputField>
-								<InputField name="ИсторияСтатусовДатаИзменения" id="395">
+								<InputField name="ИсторияСтатусовДатаИзменения" id="462">
+									<DataPath>Объект.ургюу_ИсторияСтатусов.ДатаИзменения</DataPath>
+									<ReadOnly>true</ReadOnly>
 									<EditMode>EnterOnInput</EditMode>
-									<ContextMenu name="ИсторияСтатусовДатаИзмененияКонтекстноеМеню" id="396"/>
-									<ExtendedTooltip name="ИсторияСтатусовДатаИзмененияРасширеннаяПодсказка" id="397"/>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ИсторияСтатусовДатаИзмененияКонтекстноеМеню" id="463"/>
+									<ExtendedTooltip name="ИсторияСтатусовДатаИзмененияРасширеннаяПодсказка" id="464"/>
 								</InputField>
-								<InputField name="ИсторияСтатусовДокумент" id="398">
+								<InputField name="ИсторияСтатусовДокумент" id="465">
+									<DataPath>Объект.ургюу_ИсторияСтатусов.Документ</DataPath>
+									<Visible>false</Visible>
 									<EditMode>EnterOnInput</EditMode>
-									<ContextMenu name="ИсторияСтатусовДокументКонтекстноеМеню" id="399"/>
-									<ExtendedTooltip name="ИсторияСтатусовДокументРасширеннаяПодсказка" id="400"/>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ИсторияСтатусовДокументКонтекстноеМеню" id="466"/>
+									<ExtendedTooltip name="ИсторияСтатусовДокументРасширеннаяПодсказка" id="467"/>
 								</InputField>
 							</ChildItems>
 						</Table>
