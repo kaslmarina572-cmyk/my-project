@@ -733,6 +733,12 @@
 														</InputField>
 													</ChildItems>
 												</UsualGroup>
+												<InputField name="КатегорияПерсонала" id="468">
+													<DataPath>Объект.ургюу_КатегорияПерсонала</DataPath>
+													<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+													<ContextMenu name="КатегорияПерсоналаКонтекстноеМеню" id="469"/>
+													<ExtendedTooltip name="КатегорияПерсоналаРасширеннаяПодсказка" id="470"/>
+												</InputField>
 												<InputField name="ДолжностьГПХ" id="214">
 													<DataPath>Объект.ургюу_ДолжностьГПХ</DataPath>
 													<ClearButton>true</ClearButton>

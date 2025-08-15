@@ -288,6 +288,7 @@
 			<Report>ургюу_Доработка_СтатистикаПерсонала</Report>
 			<Report>ургюу_СписокШтатныхРаботников</Report>
 			<Report>ШтатноеРасписаниеНачисления</Report>
+			<Report>ургюу_ПолныеЗатраты</Report>
 			<DataProcessor>УниверсальныйОбменДаннымиXML</DataProcessor>
 			<InformationRegister>ИсторияИспользованияШтатногоРасписания</InformationRegister>
 			<InformationRegister>МинимальнаяОплатаТрудаРФ</InformationRegister>

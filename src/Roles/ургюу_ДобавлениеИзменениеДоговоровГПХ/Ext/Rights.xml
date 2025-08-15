@@ -4,39 +4,6 @@
 	<setForAttributesByDefault>true</setForAttributesByDefault>
 	<independentRightsOfChildObjects>false</independentRightsOfChildObjects>
 	<object>
-		<name>Document.ургюу_РеестрГПД.TabularSection.Документы.Attribute.ВидМероприятия</name>
-		<right>
-			<name>View</name>
-			<value>false</value>
-		</right>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Document.ургюу_РеестрГПД.TabularSection.Документы.Attribute.ГражданинСтраны</name>
-		<right>
-			<name>View</name>
-			<value>false</value>
-		</right>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Document.ургюу_РеестрГПД.Attribute.ДатаНачала</name>
-		<right>
-			<name>View</name>
-			<value>false</value>
-		</right>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Configuration.УРГЮУ</name>
 		<right>
 			<name>ThinClient</name>
@@ -84,17 +51,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Document.ургюу_РеестрГПД.Attribute.Организация</name>
-		<right>
-			<name>View</name>
-			<value>false</value>
-		</right>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>InformationRegister.ургюу_ДанныеДоговоровГПХ</name>
 		<right>
 			<name>Read</name>
@@ -133,17 +89,6 @@
 		<right>
 			<name>View</name>
 			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Document.ургюу_РеестрГПД.Attribute.Комментарий</name>
-		<right>
-			<name>View</name>
-			<value>false</value>
-		</right>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -384,28 +329,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Document.ургюу_РеестрГПД.Attribute.ДатаОкончания</name>
-		<right>
-			<name>View</name>
-			<value>false</value>
-		</right>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Document.ургюу_РеестрГПД.TabularSection.Документы.Attribute.Документ</name>
-		<right>
-			<name>View</name>
-			<value>false</value>
-		</right>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Catalog.ургюу_ДоговорыГПХСтатусыДокументов</name>
 		<right>
 			<name>Read</name>
@@ -452,6 +375,17 @@
 		</right>
 		<right>
 			<name>Update</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>Report.ургюу_ПолныеЗатраты</name>
+		<right>
+			<name>Use</name>
 			<value>true</value>
 		</right>
 		<right>
@@ -613,17 +547,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Document.ургюу_РеестрГПД.TabularSection.Документы</name>
-		<right>
-			<name>View</name>
-			<value>false</value>
-		</right>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>InformationRegister.ургюу_СуффиксыНомеровДокументовГПХ</name>
 		<right>
 			<name>Read</name>
@@ -636,17 +559,6 @@
 		<right>
 			<name>View</name>
 			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Document.ургюу_РеестрГПД.Attribute.СтатусДокумента</name>
-		<right>
-			<name>View</name>
-			<value>false</value>
-		</right>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -686,17 +598,6 @@
 		<right>
 			<name>ViewDataHistory</name>
 			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Document.ургюу_РеестрГПД.TabularSection.Документы.Attribute.СтатусЗастрахованногоЛица</name>
-		<right>
-			<name>View</name>
-			<value>false</value>
-		</right>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -974,61 +875,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Document.ургюу_РеестрГПД.StandardAttribute.Posted</name>
-		<right>
-			<name>View</name>
-			<value>false</value>
-		</right>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Document.ургюу_РеестрГПД.StandardAttribute.Ref</name>
-		<right>
-			<name>View</name>
-			<value>false</value>
-		</right>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Document.ургюу_РеестрГПД.StandardAttribute.DeletionMark</name>
-		<right>
-			<name>View</name>
-			<value>false</value>
-		</right>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Document.ургюу_РеестрГПД.StandardAttribute.Date</name>
-		<right>
-			<name>View</name>
-			<value>false</value>
-		</right>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Document.ургюу_РеестрГПД.StandardAttribute.Number</name>
-		<right>
-			<name>View</name>
-			<value>false</value>
-		</right>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Catalog.ургюу_СтатусыДокументов</name>
 		<right>
 			<name>Read</name>
@@ -1187,17 +1033,6 @@
 		<right>
 			<name>ViewDataHistory</name>
 			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Document.ургюу_РеестрГПД.Attribute.Ответственный</name>
-		<right>
-			<name>View</name>
-			<value>false</value>
-		</right>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
 		</right>
 	</object>
 	<object>
