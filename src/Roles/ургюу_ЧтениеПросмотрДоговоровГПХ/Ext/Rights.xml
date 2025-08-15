@@ -4,6 +4,27 @@
 	<setForAttributesByDefault>true</setForAttributesByDefault>
 	<independentRightsOfChildObjects>false</independentRightsOfChildObjects>
 	<object>
+		<name>Document.ургюу_РеестрГПД.TabularSection.Документы.Attribute.ВидМероприятия</name>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.ургюу_РеестрГПД.TabularSection.Документы.Attribute.ГражданинСтраны</name>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.ургюу_РеестрГПД.Attribute.ДатаНачала</name>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
 		<name>Configuration.УРГЮУ</name>
 		<right>
 			<name>ThinClient</name>
@@ -51,6 +72,13 @@
 		</right>
 	</object>
 	<object>
+		<name>Document.ургюу_РеестрГПД.Attribute.Организация</name>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
 		<name>Report.ургюу_АнализСметГПХ</name>
 		<right>
 			<name>Use</name>
@@ -63,6 +91,13 @@
 	</object>
 	<object>
 		<name>Document.ургюу_РеестрДокументовГПХ.Attribute.ДатаНачала</name>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.ургюу_РеестрГПД.Attribute.Комментарий</name>
 		<right>
 			<name>Edit</name>
 			<value>false</value>
@@ -177,6 +212,13 @@
 		</right>
 	</object>
 	<object>
+		<name>Document.ургюу_РеестрГПД.Attribute.ДатаОкончания</name>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
 		<name>Document.ургюу_РеестрДокументовГПХ.Attribute.СтатусДокумента</name>
 		<right>
 			<name>Edit</name>
@@ -188,6 +230,24 @@
 		<right>
 			<name>Edit</name>
 			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.ургюу_РеестрГПД.TabularSection.Документы.Attribute.Документ</name>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>Report.ургюу_ПолныеЗатраты</name>
+		<right>
+			<name>Use</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>View</name>
+			<value>true</value>
 		</right>
 	</object>
 	<object>
@@ -206,6 +266,13 @@
 		</right>
 	</object>
 	<object>
+		<name>Document.ургюу_РеестрГПД.TabularSection.Документы</name>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
 		<name>InformationRegister.ургюу_СуффиксыНомеровДокументовГПХ</name>
 		<right>
 			<name>Read</name>
@@ -217,7 +284,21 @@
 		</right>
 	</object>
 	<object>
+		<name>Document.ургюу_РеестрГПД.Attribute.СтатусДокумента</name>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
 		<name>Document.ургюу_РеестрДокументовГПХ.TabularSection.РеестрДокументов.Attribute.Документ</name>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.ургюу_РеестрГПД.TabularSection.Документы.Attribute.СтатусЗастрахованногоЛица</name>
 		<right>
 			<name>Edit</name>
 			<value>false</value>
@@ -286,6 +367,41 @@
 		<right>
 			<name>View</name>
 			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.ургюу_РеестрГПД.StandardAttribute.Posted</name>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.ургюу_РеестрГПД.StandardAttribute.Ref</name>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.ургюу_РеестрГПД.StandardAttribute.DeletionMark</name>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.ургюу_РеестрГПД.StandardAttribute.Date</name>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.ургюу_РеестрГПД.StandardAttribute.Number</name>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -444,6 +560,13 @@
 		<right>
 			<name>InputByString</name>
 			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.ургюу_РеестрГПД.Attribute.Ответственный</name>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
 		</right>
 	</object>
 	<object>
