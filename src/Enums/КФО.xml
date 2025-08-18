@@ -1,0 +1,26 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.18">
+	<Enum uuid="a1861b62-e73d-4d8c-ac3d-56082a96232b">
+		<InternalInfo>
+			<xr:GeneratedType name="EnumRef.КФО" category="Ref">
+				<xr:TypeId>4fd2b50d-02fd-4faa-9eca-81de0301bf40</xr:TypeId>
+				<xr:ValueId>23e8da1d-a03e-4286-bc0e-79b8b6fb3ed1</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumManager.КФО" category="Manager">
+				<xr:TypeId>01dfa6bb-8d6d-479c-a3ba-387b9930c618</xr:TypeId>
+				<xr:ValueId>2aa79caa-5ac2-450f-ae69-a3309e7fbc1b</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumList.КФО" category="List">
+				<xr:TypeId>53994ecb-68e7-4342-bb08-572d14b15888</xr:TypeId>
+				<xr:ValueId>6ab8b46b-95ae-4741-8076-88e57ecaeed0</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>КФО</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>ce110c64-a8b2-4e7c-b7ac-2a9493c233bf</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects/>
+	</Enum>
+</MetaDataObject>
