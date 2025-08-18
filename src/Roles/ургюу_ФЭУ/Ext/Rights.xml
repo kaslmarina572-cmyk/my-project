@@ -51,11 +51,25 @@
 		</right>
 	</object>
 	<object>
+		<name>Subsystem.ургюу_Основная</name>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
 		<name>Report.ургюу_СписокШтатныхРаботников</name>
 		<right>
 			<name>Use</name>
 			<value>true</value>
 		</right>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>Subsystem.ургюу_Основная.Subsystem.ВПО1</name>
 		<right>
 			<name>View</name>
 			<value>true</value>

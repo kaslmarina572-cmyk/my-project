@@ -150,6 +150,12 @@
 				</UsualGroup>
 			</ChildItems>
 		</UsualGroup>
+		<InputField name="ургюу_ВидОперации" id="433">
+			<DataPath>Объект.ургюу_ВидОперации</DataPath>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="ургюу_ВидОперацииКонтекстноеМеню" id="434"/>
+			<ExtendedTooltip name="ургюу_ВидОперацииРасширеннаяПодсказка" id="435"/>
+		</InputField>
 		<Table name="Позиции" id="13">
 			<Height>2</Height>
 			<HeightInTableRows>2</HeightInTableRows>
