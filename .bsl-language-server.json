@@ -9,7 +9,10 @@
             "LatinAndCyrillicSymbolInWord": false,
             "MagicNumber": {
                 "authorizedNumbers": "-1,0,1,2"
-            }
+            },
+            "LineLength": {
+                "maxLineLength": 160
+              }
         }
     }
 }

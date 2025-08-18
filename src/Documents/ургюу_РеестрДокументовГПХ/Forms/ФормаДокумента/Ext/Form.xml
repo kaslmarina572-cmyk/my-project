@@ -1,0 +1,498 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.18">
+	<AutoTime>CurrentOrLast</AutoTime>
+	<UsePostingMode>Auto</UsePostingMode>
+	<RepostOnWrite>true</RepostOnWrite>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="AfterWrite">ПослеЗаписи</Event>
+		<Event name="ChoiceProcessing">ОбработкаВыбора</Event>
+		<Event name="OnReadAtServer">ПриЧтенииНаСервере</Event>
+		<Event name="OnOpen">ПриОткрытии</Event>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<UsualGroup name="ГруппаОбщая" id="50">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа общая</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа общая</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Vertical</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаОбщаяРасширеннаяПодсказка" id="51"/>
+			<ChildItems>
+				<UsualGroup name="ГруппаНомерДата" id="52">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа номер дата</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа номер дата</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаНомерДатаРасширеннаяПодсказка" id="53"/>
+					<ChildItems>
+						<InputField name="Номер" id="1">
+							<DataPath>Объект.Number</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="НомерКонтекстноеМеню" id="2"/>
+							<ExtendedTooltip name="НомерРасширеннаяПодсказка" id="3"/>
+						</InputField>
+						<InputField name="Дата" id="4">
+							<DataPath>Объект.Date</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="ДатаКонтекстноеМеню" id="5"/>
+							<ExtendedTooltip name="ДатаРасширеннаяПодсказка" id="6"/>
+						</InputField>
+					</ChildItems>
+				</UsualGroup>
+				<InputField name="Организация" id="7">
+					<DataPath>Объект.Организация</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ОрганизацияКонтекстноеМеню" id="8"/>
+					<ExtendedTooltip name="ОрганизацияРасширеннаяПодсказка" id="9"/>
+				</InputField>
+				<UsualGroup name="ГруппаПериоды" id="60">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа периоды</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа периоды</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаПериодыРасширеннаяПодсказка" id="61"/>
+					<ChildItems>
+						<InputField name="ДатаНачала" id="19">
+							<DataPath>Объект.ДатаНачала</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="ДатаНачалаКонтекстноеМеню" id="20"/>
+							<ExtendedTooltip name="ДатаНачалаРасширеннаяПодсказка" id="21"/>
+						</InputField>
+						<InputField name="ДатаОкончания" id="22">
+							<DataPath>Объект.ДатаОкончания</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="ДатаОкончанияКонтекстноеМеню" id="23"/>
+							<ExtendedTooltip name="ДатаОкончанияРасширеннаяПодсказка" id="24"/>
+						</InputField>
+					</ChildItems>
+				</UsualGroup>
+				<InputField name="СтатусДокумента" id="16">
+					<DataPath>Объект.СтатусДокумента</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="СтатусДокументаКонтекстноеМеню" id="17"/>
+					<ExtendedTooltip name="СтатусДокументаРасширеннаяПодсказка" id="18"/>
+				</InputField>
+				<UsualGroup name="ГруппаРеестр" id="62">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа реестр</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа реестр</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаРеестрРасширеннаяПодсказка" id="63"/>
+					<ChildItems>
+						<Table name="РеестрДокументов" id="25">
+							<Representation>List</Representation>
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<DataPath>Объект.РеестрДокументов</DataPath>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="РеестрДокументовКонтекстноеМеню" id="26"/>
+							<AutoCommandBar name="РеестрДокументовКоманднаяПанель" id="27">
+								<ChildItems>
+									<Popup name="Заполнить" id="99">
+										<Title>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Заполнить</v8:content>
+											</v8:item>
+										</Title>
+										<ToolTip>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Заполнить</v8:content>
+											</v8:item>
+										</ToolTip>
+										<ExtendedTooltip name="ЗаполнитьРасширеннаяПодсказка" id="100"/>
+										<ChildItems>
+											<Button name="РеестрДокументовЗаполнитьЗаПериод" id="97">
+												<Type>CommandBarButton</Type>
+												<CommandName>Form.Command.ЗаполнитьЗаПериод</CommandName>
+												<ExtendedTooltip name="РеестрДокументовЗаполнитьЗаПериодРасширеннаяПодсказка" id="98"/>
+											</Button>
+										</ChildItems>
+									</Popup>
+									<Popup name="Действия" id="101">
+										<Title>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Действия</v8:content>
+											</v8:item>
+										</Title>
+										<ToolTip>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Действия</v8:content>
+											</v8:item>
+										</ToolTip>
+										<ExtendedTooltip name="ДействияРасширеннаяПодсказка" id="102"/>
+										<ChildItems>
+											<Button name="РеестрДокументовИзменитьСтатусыДоговоровГПХ" id="103">
+												<Type>CommandBarButton</Type>
+												<CommandName>Form.Command.ИзменитьСтатусыДоговоровГПХ</CommandName>
+												<ExtendedTooltip name="РеестрДокументовИзменитьСтатусыДоговоровГПХРасширеннаяПодсказка" id="104"/>
+											</Button>
+											<Button name="РеестрДокументовИзменитьСтатусыАктовПриемкиВыполненныхРаботГПХ" id="105">
+												<Type>CommandBarButton</Type>
+												<CommandName>Form.Command.ИзменитьСтатусыАктовПриемкиВыполненныхРаботГПХ</CommandName>
+												<ExtendedTooltip name="РеестрДокументовИзменитьСтатусыАктовПриемкиВыполненныхРаботГПХРасширеннаяПодсказка" id="106"/>
+											</Button>
+											<Button name="РеестрДокументовПерепровестиДокументы" id="107">
+												<Type>CommandBarButton</Type>
+												<CommandName>Form.Command.ПерепровестиДокументы</CommandName>
+												<ExtendedTooltip name="РеестрДокументовПерепровестиДокументыРасширеннаяПодсказка" id="108"/>
+											</Button>
+										</ChildItems>
+									</Popup>
+								</ChildItems>
+							</AutoCommandBar>
+							<ExtendedTooltip name="РеестрДокументовРасширеннаяПодсказка" id="28"/>
+							<SearchStringAddition name="РеестрДокументовСтрокаПоиска" id="29">
+								<AdditionSource>
+									<Item>РеестрДокументов</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="РеестрДокументовСтрокаПоискаКонтекстноеМеню" id="30"/>
+								<ExtendedTooltip name="РеестрДокументовСтрокаПоискаРасширеннаяПодсказка" id="31"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="РеестрДокументовСостояниеПросмотра" id="32">
+								<AdditionSource>
+									<Item>РеестрДокументов</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="РеестрДокументовСостояниеПросмотраКонтекстноеМеню" id="33"/>
+								<ExtendedTooltip name="РеестрДокументовСостояниеПросмотраРасширеннаяПодсказка" id="34"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="РеестрДокументовУправлениеПоиском" id="35">
+								<AdditionSource>
+									<Item>РеестрДокументов</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="РеестрДокументовУправлениеПоискомКонтекстноеМеню" id="36"/>
+								<ExtendedTooltip name="РеестрДокументовУправлениеПоискомРасширеннаяПодсказка" id="37"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<LabelField name="РеестрДокументовНомерСтроки" id="64">
+									<DataPath>Объект.РеестрДокументов.LineNumber</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="РеестрДокументовНомерСтрокиКонтекстноеМеню" id="65"/>
+									<ExtendedTooltip name="РеестрДокументовНомерСтрокиРасширеннаяПодсказка" id="66"/>
+								</LabelField>
+								<InputField name="РеестрДокументовДокумент" id="67">
+									<DataPath>Объект.РеестрДокументов.Документ</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="РеестрДокументовДокументКонтекстноеМеню" id="68"/>
+									<ExtendedTooltip name="РеестрДокументовДокументРасширеннаяПодсказка" id="69"/>
+									<Events>
+										<Event name="OnChange">РеестрДокументовДокументПриИзменении</Event>
+									</Events>
+								</InputField>
+								<InputField name="РеестрДокументовСтатусДокумента" id="76">
+									<DataPath>Объект.РеестрДокументов.СтатусДокумента</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="РеестрДокументовСтатусДокументаКонтекстноеМеню" id="77"/>
+									<ExtendedTooltip name="РеестрДокументовСтатусДокументаРасширеннаяПодсказка" id="78"/>
+								</InputField>
+								<CheckBoxField name="РеестрДокументовИзъят" id="70">
+									<DataPath>Объект.РеестрДокументов.Изъят</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="РеестрДокументовИзъятКонтекстноеМеню" id="71"/>
+									<ExtendedTooltip name="РеестрДокументовИзъятРасширеннаяПодсказка" id="72"/>
+								</CheckBoxField>
+								<InputField name="РеестрДокументовСотрудник" id="79">
+									<DataPath>Объект.РеестрДокументов.Сотрудник</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="РеестрДокументовСотрудникКонтекстноеМеню" id="80"/>
+									<ExtendedTooltip name="РеестрДокументовСотрудникРасширеннаяПодсказка" id="81"/>
+								</InputField>
+								<InputField name="РеестрДокументовДата" id="82">
+									<DataPath>Объект.РеестрДокументов.Дата</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="РеестрДокументовДатаКонтекстноеМеню" id="83"/>
+									<ExtendedTooltip name="РеестрДокументовДатаРасширеннаяПодсказка" id="84"/>
+								</InputField>
+								<InputField name="РеестрДокументовНомер" id="85">
+									<DataPath>Объект.РеестрДокументов.Номер</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="РеестрДокументовНомерКонтекстноеМеню" id="86"/>
+									<ExtendedTooltip name="РеестрДокументовНомерРасширеннаяПодсказка" id="87"/>
+								</InputField>
+								<InputField name="РеестрДокументовСуффикс" id="88">
+									<DataPath>Объект.РеестрДокументов.Суффикс</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="РеестрДокументовСуффиксКонтекстноеМеню" id="89"/>
+									<ExtendedTooltip name="РеестрДокументовСуффиксРасширеннаяПодсказка" id="90"/>
+								</InputField>
+								<InputField name="РеестрДокументовСумма" id="91">
+									<DataPath>Объект.РеестрДокументов.Сумма</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="РеестрДокументовСуммаКонтекстноеМеню" id="92"/>
+									<ExtendedTooltip name="РеестрДокументовСуммаРасширеннаяПодсказка" id="93"/>
+								</InputField>
+								<InputField name="РеестрДокументовКомментарий" id="94">
+									<DataPath>Объект.РеестрДокументов.Комментарий</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="РеестрДокументовКомментарийКонтекстноеМеню" id="95"/>
+									<ExtendedTooltip name="РеестрДокументовКомментарийРасширеннаяПодсказка" id="96"/>
+								</InputField>
+								<InputField name="РеестрДокументовПримечание" id="73">
+									<DataPath>Объект.РеестрДокументов.Примечание</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="РеестрДокументовПримечаниеКонтекстноеМеню" id="74"/>
+									<ExtendedTooltip name="РеестрДокументовПримечаниеРасширеннаяПодсказка" id="75"/>
+								</InputField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</UsualGroup>
+			</ChildItems>
+		</UsualGroup>
+		<InputField name="Ответственный" id="10">
+			<DataPath>Объект.Ответственный</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="ОтветственныйКонтекстноеМеню" id="11"/>
+			<ExtendedTooltip name="ОтветственныйРасширеннаяПодсказка" id="12"/>
+		</InputField>
+		<InputField name="Комментарий" id="13">
+			<DataPath>Объект.Комментарий</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="КомментарийКонтекстноеМеню" id="14"/>
+			<ExtendedTooltip name="КомментарийРасширеннаяПодсказка" id="15"/>
+		</InputField>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DocumentObject.ургюу_РеестрДокументовГПХ</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+			<UseAlways>
+				<Field>Объект.RegisterRecords</Field>
+			</UseAlways>
+			<Columns>
+				<AdditionalColumns table="Объект.РеестрДокументов">
+					<Column name="СтатусДокумента" id="1">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Статус документа</v8:content>
+							</v8:item>
+						</Title>
+						<Type>
+							<v8:Type>cfg:CatalogRef.ургюу_СтатусыДокументовАктПриемкиВыполненныхРаботГПХ</v8:Type>
+							<v8:Type>cfg:CatalogRef.ургюу_ДоговорыГПХСтатусыДокументов</v8:Type>
+						</Type>
+					</Column>
+					<Column name="Сотрудник" id="2">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Сотрудник</v8:content>
+							</v8:item>
+						</Title>
+						<Type>
+							<v8:Type>cfg:CatalogRef.Сотрудники</v8:Type>
+						</Type>
+					</Column>
+					<Column name="Дата" id="3">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Дата</v8:content>
+							</v8:item>
+						</Title>
+						<Type>
+							<v8:Type>xs:dateTime</v8:Type>
+							<v8:DateQualifiers>
+								<v8:DateFractions>Date</v8:DateFractions>
+							</v8:DateQualifiers>
+						</Type>
+					</Column>
+					<Column name="Номер" id="4">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Номер</v8:content>
+							</v8:item>
+						</Title>
+						<Type>
+							<v8:Type>xs:string</v8:Type>
+							<v8:StringQualifiers>
+								<v8:Length>11</v8:Length>
+								<v8:AllowedLength>Variable</v8:AllowedLength>
+							</v8:StringQualifiers>
+						</Type>
+					</Column>
+					<Column name="Суффикс" id="5">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Суффикс</v8:content>
+							</v8:item>
+						</Title>
+						<Type>
+							<v8:Type>xs:string</v8:Type>
+							<v8:StringQualifiers>
+								<v8:Length>6</v8:Length>
+								<v8:AllowedLength>Variable</v8:AllowedLength>
+							</v8:StringQualifiers>
+						</Type>
+					</Column>
+					<Column name="Сумма" id="6">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Сумма</v8:content>
+							</v8:item>
+						</Title>
+						<Type>
+							<v8:Type>xs:decimal</v8:Type>
+							<v8:NumberQualifiers>
+								<v8:Digits>15</v8:Digits>
+								<v8:FractionDigits>2</v8:FractionDigits>
+								<v8:AllowedSign>Any</v8:AllowedSign>
+							</v8:NumberQualifiers>
+						</Type>
+					</Column>
+					<Column name="Комментарий" id="7">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Комментарий</v8:content>
+							</v8:item>
+						</Title>
+						<Type>
+							<v8:Type>xs:string</v8:Type>
+							<v8:StringQualifiers>
+								<v8:Length>0</v8:Length>
+								<v8:AllowedLength>Variable</v8:AllowedLength>
+							</v8:StringQualifiers>
+						</Type>
+					</Column>
+				</AdditionalColumns>
+			</Columns>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="ЗаполнитьЗаПериод" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заполнить за период</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заполнить за период</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ЗаполнитьЗаПериод</Action>
+		</Command>
+		<Command name="ИзменитьСтатусыДоговоровГПХ" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Изменить статусы договоров ГПХ</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Изменить статусы договоров ГПХ</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ИзменитьСтатусыДоговоровГПХ</Action>
+		</Command>
+		<Command name="ИзменитьСтатусыАктовПриемкиВыполненныхРаботГПХ" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Изменить статусы актов приемки выполненных работ ГПХ</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Изменить статусы актов приемки выполненных работ ГПХ</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ИзменитьСтатусыАктовПриемкиВыполненныхРаботГПХ</Action>
+		</Command>
+		<Command name="ПерепровестиДокументы" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Перепровести документы</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Перепровести документы</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ПерепровестиДокументы</Action>
+		</Command>
+	</Commands>
+</Form>

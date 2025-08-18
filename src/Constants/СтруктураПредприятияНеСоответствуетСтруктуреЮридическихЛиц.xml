@@ -1,0 +1,28 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.18">
+	<Constant uuid="0d7bc210-54bb-47d5-bda8-a2d30c360731">
+		<InternalInfo>
+			<xr:GeneratedType name="ConstantManager.СтруктураПредприятияНеСоответствуетСтруктуреЮридическихЛиц" category="Manager">
+				<xr:TypeId>3fa74e49-4cc4-4f6f-8c78-9907bbc85010</xr:TypeId>
+				<xr:ValueId>62ac1f67-5ff5-476c-a65f-6731c6dd44b2</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="ConstantValueManager.СтруктураПредприятияНеСоответствуетСтруктуреЮридическихЛиц" category="ValueManager">
+				<xr:TypeId>27d378d7-6f48-473d-834e-537ead74b9bc</xr:TypeId>
+				<xr:ValueId>57090436-c748-4618-ae85-c4066f74ac95</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="ConstantValueKey.СтруктураПредприятияНеСоответствуетСтруктуреЮридическихЛиц" category="ValueKey">
+				<xr:TypeId>1277918b-05ee-46a9-93e4-421ed58a36bb</xr:TypeId>
+				<xr:ValueId>54ffd53f-c9e0-475e-8ead-06db3761686c</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>СтруктураПредприятияНеСоответствуетСтруктуреЮридическихЛиц</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>d6fca679-7a3d-4d20-bf8a-b0e37f0dc67b</ExtendedConfigurationObject>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Properties>
+	</Constant>
+</MetaDataObject>
