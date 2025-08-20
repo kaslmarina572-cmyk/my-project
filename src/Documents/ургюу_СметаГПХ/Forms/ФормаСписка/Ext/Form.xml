@@ -217,6 +217,14 @@
 							<ContextMenu name="НомерКонтекстноеМеню" id="18"/>
 							<ExtendedTooltip name="НомерРасширеннаяПодсказка" id="19"/>
 						</LabelField>
+						<LabelField name="Ссылка" id="67">
+							<DataPath>Список.Ссылка</DataPath>
+							<UserVisible>
+								<xr:Common>false</xr:Common>
+							</UserVisible>
+							<ContextMenu name="СсылкаКонтекстноеМеню" id="68"/>
+							<ExtendedTooltip name="СсылкаРасширеннаяПодсказка" id="69"/>
+						</LabelField>
 					</ChildItems>
 				</Table>
 			</ChildItems>
