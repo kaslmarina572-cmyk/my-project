@@ -21,6 +21,25 @@
 			<Comment/>
 			<ExtendedConfigurationObject>3712be65-71b1-4a77-b7e1-21c8cf005712</ExtendedConfigurationObject>
 		</Properties>
-		<ChildObjects/>
+		<ChildObjects>
+			<EnumValue uuid="18ce26e4-d5a4-4a02-9349-74e42bf12b08">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>НачалоДоговораГПХ</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>37c7ac1e-dc0b-4784-a9bd-3c50bd3739f2</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="d32bf8f0-ece7-4757-ad21-544363fd7538">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ОкончаниеДоговораГПХ</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>86000aa9-cae4-4eb2-b935-11b5407c92cf</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+		</ChildObjects>
 	</Enum>
 </MetaDataObject>
