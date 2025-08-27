@@ -4,6 +4,45 @@
 	<setForAttributesByDefault>true</setForAttributesByDefault>
 	<independentRightsOfChildObjects>false</independentRightsOfChildObjects>
 	<object>
+		<name>Document.ДоговорРаботыУслуги.Attribute.ургюу_ВыполнениеТрудовойФункцииКоличествоСтавок</name>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.АктПриемкиВыполненныхРаботОказанныхУслуг.Attribute.Комментарий</name>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.ДоговорРаботыУслуги.Attribute.ургюу_КатегорияПерсонала</name>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.ДоговорРаботыУслуги.Attribute.ургюу_СтатусДокумента</name>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>Report.ургюу_АнализДоговоровГПХ</name>
+		<right>
+			<name>Use</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
 		<name>Document.ургюу_РеестрГПД.TabularSection.Документы.Attribute.ВидМероприятия</name>
 		<right>
 			<name>Edit</name>
@@ -11,7 +50,35 @@
 		</right>
 	</object>
 	<object>
+		<name>Document.ДоговорРаботыУслуги.Attribute.ургюу_ВнештатныйСотрудник</name>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.ДоговорРаботыУслуги.Attribute.Ответственный</name>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.АктПриемкиВыполненныхРаботОказанныхУслуг.Attribute.Ответственный</name>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
 		<name>Document.ургюу_РеестрГПД.TabularSection.Документы.Attribute.ГражданинСтраны</name>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.ДоговорРаботыУслуги.TabularSection.ургюу_ВидыРабот.Attribute.Сумма</name>
 		<right>
 			<name>Edit</name>
 			<value>false</value>
@@ -72,7 +139,102 @@
 		</right>
 	</object>
 	<object>
+		<name>Document.ДоговорРаботыУслуги.Attribute.НомерПервичногоДокумента</name>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.ДоговорРаботыУслуги.Attribute.СпособРасчетовСФизическимиЛицами</name>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.АктПриемкиВыполненныхРаботОказанныхУслуг.Attribute.ургюу_ДатаОкончания</name>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.АктПриемкиВыполненныхРаботОказанныхУслуг.Attribute.ургюу_СтатусДокумента</name>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
 		<name>Document.ургюу_РеестрГПД.Attribute.Организация</name>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.ДоговорРаботыУслуги.Attribute.ургюу_ПредметДоговора</name>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.ДоговорРаботыУслуги.Attribute.Организация</name>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.ДоговорРаботыУслуги.TabularSection.ургюу_ВременныйТворческийКоллектив</name>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.ДоговорРаботыУслуги.Attribute.ургюу_ВидДоговора</name>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.АктПриемкиВыполненныхРаботОказанныхУслуг.Attribute.ургюу_УченаяСтепень</name>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.ДоговорРаботыУслуги.Attribute.НаименованиеДокумента</name>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>InformationRegister.ургюу_ДанныеДоговоровГПХ</name>
+		<right>
+			<name>Read</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.АктПриемкиВыполненныхРаботОказанныхУслуг.TabularSection.ургюу_ВидыРабот.Attribute.УровеньПодготовкиОбучающихся</name>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.ДоговорРаботыУслуги.TabularSection.ургюу_ВидыРабот.Attribute.ПодразделениеЗатрат</name>
 		<right>
 			<name>Edit</name>
 			<value>false</value>
@@ -97,10 +259,63 @@
 		</right>
 	</object>
 	<object>
+		<name>Document.ДоговорРаботыУслуги.TabularSection.ургюу_ИсторияСтатусов.Attribute.Документ</name>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.АктПриемкиВыполненныхРаботОказанныхУслуг.TabularSection.ургюу_ВидыРабот.Attribute.Сумма</name>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.ДоговорРаботыУслуги.Attribute.СуммаВычета</name>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.ДоговорРаботыУслуги.Attribute.ДатаОкончания</name>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.ДоговорРаботыУслуги.TabularSection.ургюу_ВидыРабот.Attribute.ВидРаботы</name>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>AccumulationRegister.ургюу_НачисленияПоДоговорамГПХ</name>
+		<right>
+			<name>Read</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
 		<name>Document.ургюу_РеестрГПД.Attribute.Комментарий</name>
 		<right>
 			<name>Edit</name>
 			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.ДоговорРаботыУслуги.Attribute.НеОблагаетсяНДФЛ</name>
+		<right>
+			<name>View</name>
+			<value>true</value>
 		</right>
 	</object>
 	<object>
@@ -190,6 +405,13 @@
 		</right>
 	</object>
 	<object>
+		<name>Document.ДоговорРаботыУслуги.Attribute.КодПоОКЗ</name>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
 		<name>Document.ургюу_СметаГПХ</name>
 		<right>
 			<name>Read</name>
@@ -205,7 +427,56 @@
 		</right>
 	</object>
 	<object>
+		<name>Document.ДоговорРаботыУслуги.Attribute.СтатьяРасходов</name>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.АктПриемкиВыполненныхРаботОказанныхУслуг.TabularSection.ургюу_ВидыРабот.Attribute.Цена</name>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.ДоговорРаботыУслуги.Attribute.СпособОтраженияЗарплатыВБухучете</name>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
 		<name>Document.ургюу_РеестрДокументовГПХ.Attribute.Организация</name>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.ДоговорРаботыУслуги.Attribute.ургюу_УровеньПодготовкиОбучающихся</name>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.ДоговорРаботыУслуги.Attribute.ЗаключенСоСтудентомРаботающимВСтудотряде</name>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.ДоговорРаботыУслуги.TabularSection.ургюу_ВидыРабот</name>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.ДоговорРаботыУслуги.Attribute.ургюу_ВходящийНомер</name>
 		<right>
 			<name>Edit</name>
 			<value>false</value>
@@ -216,6 +487,56 @@
 		<right>
 			<name>Edit</name>
 			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.АктПриемкиВыполненныхРаботОказанныхУслуг</name>
+		<right>
+			<name>Read</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>InputByString</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.АктПриемкиВыполненныхРаботОказанныхУслуг.StandardAttribute.Posted</name>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.АктПриемкиВыполненныхРаботОказанныхУслуг.StandardAttribute.Ref</name>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.АктПриемкиВыполненныхРаботОказанныхУслуг.StandardAttribute.DeletionMark</name>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.АктПриемкиВыполненныхРаботОказанныхУслуг.StandardAttribute.Date</name>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.АктПриемкиВыполненныхРаботОказанныхУслуг.StandardAttribute.Number</name>
+		<right>
+			<name>View</name>
+			<value>true</value>
 		</right>
 	</object>
 	<object>
@@ -240,11 +561,40 @@
 		</right>
 	</object>
 	<object>
+		<name>Catalog.ургюу_ДоговорыГПХСтатусыДокументов</name>
+		<right>
+			<name>Read</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>InformationRegister.ургюу_ДанныеАктовГПХ</name>
+		<right>
+			<name>Read</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
 		<name>Report.ургюу_ПолныеЗатраты</name>
 		<right>
 			<name>Use</name>
 			<value>true</value>
 		</right>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.АктПриемкиВыполненныхРаботОказанныхУслуг.Attribute.Организация</name>
 		<right>
 			<name>View</name>
 			<value>true</value>
@@ -266,7 +616,116 @@
 		</right>
 	</object>
 	<object>
+		<name>Document.ДоговорРаботыУслуги.Attribute.ургюу_ПодразделениеЗатратВШапке</name>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.ДоговорРаботыУслуги.Attribute.Подразделение</name>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.ДоговорРаботыУслуги.TabularSection.ургюу_ИсторияСтатусов.Attribute.СтатусДокумента</name>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.ДоговорРаботыУслуги.TabularSection.ургюу_ВременныйТворческийКоллектив.Attribute.Сотрудник</name>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.ДоговорРаботыУслуги.Attribute.ургюу_ДатаОкончанияДоговора</name>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.ДоговорРаботыУслуги.Attribute.ургюу_УровеньПодготовкиОбучающихсяВШапке</name>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.ДоговорРаботыУслуги.Attribute.ургюу_СпортивноеИлиПочетноеЗвание</name>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.ДоговорРаботыУслуги.Attribute.Территория</name>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.ДоговорРаботыУслуги.Attribute.ургюу_ДолжностьГПХ</name>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.ДоговорРаботыУслуги.Attribute.СпособОплаты</name>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.ДоговорРаботыУслуги.Attribute.ургюу_Смета</name>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>InformationRegister.ургюу_СотрудникиДоговоровГПХ</name>
+		<right>
+			<name>Read</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.ДоговорРаботыУслуги.Attribute.РазмерПлатежа</name>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.ДоговорРаботыУслуги.TabularSection.ургюу_ВидыРабот.Attribute.Количество</name>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
 		<name>Document.ургюу_РеестрГПД.TabularSection.Документы</name>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.ДоговорРаботыУслуги.Attribute.ургюу_НомерОбъекта</name>
 		<right>
 			<name>Edit</name>
 			<value>false</value>
@@ -284,6 +743,55 @@
 		</right>
 	</object>
 	<object>
+		<name>Document.АктПриемкиВыполненныхРаботОказанныхУслуг.TabularSection.ургюу_ИсторияСтатусов.Attribute.Документ</name>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.ДоговорРаботыУслуги.Attribute.ургюу_УченаяСтепень</name>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.ДоговорРаботыУслуги.TabularSection.ургюу_ИсторияСтатусов.Attribute.ДатаИзменения</name>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.АктПриемкиВыполненныхРаботОказанныхУслуг.TabularSection.ургюу_ВидыРабот.Attribute.ПреподаваемаяДисциплина</name>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.АктПриемкиВыполненныхРаботОказанныхУслуг.Attribute.ПланируемаяДатаВыплаты</name>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.АктПриемкиВыполненныхРаботОказанныхУслуг.Attribute.ургюу_УченоеЗвание</name>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.ДоговорРаботыУслуги.Attribute.СуммаВычетаДополнительная</name>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
 		<name>Document.ургюу_РеестрГПД.Attribute.СтатусДокумента</name>
 		<right>
 			<name>Edit</name>
@@ -291,7 +799,46 @@
 		</right>
 	</object>
 	<object>
+		<name>Document.ДоговорРаботыУслуги.Attribute.ургюу_ИсходныйДоговор</name>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>Catalog.ургюу_ДолжностиГПХ</name>
+		<right>
+			<name>Read</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
 		<name>Document.ургюу_РеестрДокументовГПХ.TabularSection.РеестрДокументов.Attribute.Документ</name>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.ДоговорРаботыУслуги.Attribute.ОблагаетсяФСС_НС</name>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.ДоговорРаботыУслуги.Attribute.ургюу_ВыполнениеТрудовойФункцииДолжность</name>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.ДоговорРаботыУслуги.TabularSection.ургюу_ВидыРабот.Attribute.Цена</name>
 		<right>
 			<name>Edit</name>
 			<value>false</value>
@@ -305,10 +852,85 @@
 		</right>
 	</object>
 	<object>
+		<name>Document.ДоговорРаботыУслуги.Attribute.ургюу_ТипДоговора</name>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
 		<name>Document.ургюу_РеестрДокументовГПХ.TabularSection.РеестрДокументов</name>
 		<right>
 			<name>Edit</name>
 			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>Catalog.ургюу_СтатусыДокументовАктПриемкиВыполненныхРаботГПХ</name>
+		<right>
+			<name>Read</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.ДоговорРаботыУслуги.Attribute.Сотрудник</name>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.ДоговорРаботыУслуги</name>
+		<right>
+			<name>Read</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>InputByString</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.ДоговорРаботыУслуги.StandardAttribute.Posted</name>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.ДоговорРаботыУслуги.StandardAttribute.Ref</name>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.ДоговорРаботыУслуги.StandardAttribute.DeletionMark</name>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.ДоговорРаботыУслуги.StandardAttribute.Date</name>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.ДоговорРаботыУслуги.StandardAttribute.Number</name>
+		<right>
+			<name>View</name>
+			<value>true</value>
 		</right>
 	</object>
 	<object>
@@ -319,7 +941,158 @@
 		</right>
 	</object>
 	<object>
+		<name>Document.АктПриемкиВыполненныхРаботОказанныхУслуг.TabularSection.ургюу_ВидыРабот.Attribute.ПодразделениеЗатрат</name>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.АктПриемкиВыполненныхРаботОказанныхУслуг.Attribute.ургюу_ДатаНачала</name>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.АктПриемкиВыполненныхРаботОказанныхУслуг.TabularSection.ургюу_ВидыРабот.Attribute.ВидРаботы</name>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.АктПриемкиВыполненныхРаботОказанныхУслуг.Attribute.ургюу_НомерОбъекта</name>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.ДоговорРаботыУслуги.Attribute.ОтношениеКЕНВД</name>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.ДоговорРаботыУслуги.Attribute.ургюу_ПодразделениеЗатрат</name>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>InformationRegister.ургюу_РазмерыСтавокДляРасчетаГПХ</name>
+		<right>
+			<name>Read</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.ДоговорРаботыУслуги.Attribute.ургюу_ВыполнениеТрудовойФункции</name>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.АктПриемкиВыполненныхРаботОказанныхУслуг.TabularSection.ургюу_ИсторияСтатусов</name>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.ДоговорРаботыУслуги.Attribute.СтатьяФинансирования</name>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.ДоговорРаботыУслуги.Attribute.ургюу_Представление</name>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.АктПриемкиВыполненныхРаботОказанныхУслуг.Attribute.ургюу_СпортивноеИлиПочетноеЗвание</name>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.ДоговорРаботыУслуги.Attribute.ургюу_ДатаНачалаДоговора</name>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.АктПриемкиВыполненныхРаботОказанныхУслуг.TabularSection.ургюу_ВидыРабот.Attribute.Количество</name>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
 		<name>Catalog.ургюу_СтатусыДокументов.Attribute.Цвет</name>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.ДоговорРаботыУслуги.Attribute.ургюу_ЭтоВременныйТворческийКоллектив</name>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.ДоговорРаботыУслуги.Attribute.ургюу_ВидОперации</name>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.АктПриемкиВыполненныхРаботОказанныхУслуг.TabularSection.ургюу_ВидыРабот</name>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.ДоговорРаботыУслуги.TabularSection.ургюу_ВидыРабот.Attribute.ПреподаваемаяДисциплина</name>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.ДоговорРаботыУслуги.Attribute.ОтразитьТрудовуюДеятельность</name>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.ДоговорРаботыУслуги.Attribute.СуммаЕНВД</name>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.АктПриемкиВыполненныхРаботОказанныхУслуг.TabularSection.ургюу_ИсторияСтатусов.Attribute.ДатаИзменения</name>
 		<right>
 			<name>Edit</name>
 			<value>false</value>
@@ -348,6 +1121,13 @@
 		</right>
 	</object>
 	<object>
+		<name>Document.АктПриемкиВыполненныхРаботОказанныхУслуг.Attribute.ФизическоеЛицо</name>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
 		<name>AccumulationRegister.ургюу_НачисленияПоСметамГПХ</name>
 		<right>
 			<name>Read</name>
@@ -356,6 +1136,48 @@
 		<right>
 			<name>View</name>
 			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.ДоговорРаботыУслуги.Attribute.Комментарий</name>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.АктПриемкиВыполненныхРаботОказанныхУслуг.Attribute.Договор</name>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.АктПриемкиВыполненныхРаботОказанныхУслуг.Attribute.ургюу_СотрудникВТК</name>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.АктПриемкиВыполненныхРаботОказанныхУслуг.Attribute.Сотрудник</name>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.ДоговорРаботыУслуги.Attribute.ДатаНачала</name>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.ДоговорРаботыУслуги.TabularSection.ургюу_ВидыРабот.Attribute.УровеньПодготовкиОбучающихся</name>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -405,7 +1227,21 @@
 		</right>
 	</object>
 	<object>
+		<name>Document.ДоговорРаботыУслуги.TabularSection.ургюу_ИсторияСтатусов</name>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
 		<name>Catalog.ургюу_СтатусыДокументов.Attribute.БелыйТекст</name>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.АктПриемкиВыполненныхРаботОказанныхУслуг.Attribute.ургюу_Представление</name>
 		<right>
 			<name>Edit</name>
 			<value>false</value>
@@ -548,6 +1384,20 @@
 		</right>
 	</object>
 	<object>
+		<name>Document.АктПриемкиВыполненныхРаботОказанныхУслуг.TabularSection.ургюу_ИсторияСтатусов.Attribute.СтатусДокумента</name>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.ДоговорРаботыУслуги.Attribute.ургюу_УченоеЗвание</name>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
 		<name>Catalog.ургюу_ВидыРаботГПХ</name>
 		<right>
 			<name>Read</name>
@@ -560,6 +1410,13 @@
 		<right>
 			<name>InputByString</name>
 			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.ДоговорРаботыУслуги.TabularSection.ургюу_ВременныйТворческийКоллектив.Attribute.ВнештатныйСотрудник</name>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -577,6 +1434,13 @@
 		</right>
 	</object>
 	<object>
+		<name>Document.ДоговорРаботыУслуги.Attribute.Сумма</name>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
 		<name>Catalog.ургюу_ВидыУчебнойПреподавательскойРаботы</name>
 		<right>
 			<name>Read</name>
@@ -589,6 +1453,20 @@
 		<right>
 			<name>InputByString</name>
 			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.ДоговорРаботыУслуги.Attribute.ФизическоеЛицо</name>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.ДоговорРаботыУслуги.Attribute.ургюу_СуффиксНомерОбъекта</name>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
 		</right>
 	</object>
 	<object>
