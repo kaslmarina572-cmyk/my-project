@@ -139,6 +139,7 @@
 			<DefinedType>ТерриторияВыполненияРаботВОрганизации</DefinedType>
 			<CommonCommand>ургюу_СоздатьДоговорГПХНаОснованииСметы</CommonCommand>
 			<Constant>СтруктураПредприятияНеСоответствуетСтруктуреЮридическихЛиц</Constant>
+			<Constant>СведенияОБлокируемыхОбъектах</Constant>
 			<CommonForm>ВводКоличестваСтавок</CommonForm>
 			<Catalog>ВидыВычетовНДФЛ</Catalog>
 			<Catalog>ВидыДокументовОбОбразовании</Catalog>
