@@ -1204,6 +1204,42 @@
 														</LabelField>
 													</ChildItems>
 												</UsualGroup>
+												<UsualGroup name="ургюу_ГруппаРежимРаботы" id="1166">
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Ургюу группа режим работы</v8:content>
+														</v8:item>
+													</Title>
+													<ToolTip>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Ургюу группа режим работы</v8:content>
+														</v8:item>
+													</ToolTip>
+													<Representation>None</Representation>
+													<ShowTitle>false</ShowTitle>
+													<ExtendedTooltip name="ургюу_ГруппаРежимРаботыРасширеннаяПодсказка" id="1167"/>
+													<ChildItems>
+														<CheckBoxField name="ургюу_ИзменитьРежимРаботы" id="1168">
+															<DataPath>Объект.ургюу_ИзменитьРежимРаботы</DataPath>
+															<TitleFont ref="sys:DefaultGUIFont" bold="true" italic="false" underline="false" strikeout="false" kind="WindowsFont"/>
+															<TitleLocation>Right</TitleLocation>
+															<CheckBoxType>Auto</CheckBoxType>
+															<ContextMenu name="ургюу_ИзменитьРежимРаботыКонтекстноеМеню" id="1169"/>
+															<ExtendedTooltip name="ургюу_ИзменитьРежимРаботыРасширеннаяПодсказка" id="1170"/>
+															<Events>
+																<Event name="OnChange" callType="After">ургюу_ургюу_ИзменитьРежимРаботыПриИзмененииПосле</Event>
+															</Events>
+														</CheckBoxField>
+														<InputField name="ургюу_РежимРаботы" id="1147">
+															<DataPath>Объект.ургюу_РежимРаботы</DataPath>
+															<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+															<ContextMenu name="ургюу_РежимРаботыКонтекстноеМеню" id="1148"/>
+															<ExtendedTooltip name="ургюу_РежимРаботыРасширеннаяПодсказка" id="1149"/>
+														</InputField>
+													</ChildItems>
+												</UsualGroup>
 											</ChildItems>
 										</UsualGroup>
 									</ChildItems>
@@ -3527,12 +3563,6 @@
 											<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
 											<ContextMenu name="ургюу_ЗамещаемыйСотрудникКонтекстноеМеню" id="1145"/>
 											<ExtendedTooltip name="ургюу_ЗамещаемыйСотрудникРасширеннаяПодсказка" id="1146"/>
-										</InputField>
-										<InputField name="ургюу_РежимРаботы" id="1147">
-											<DataPath>Объект.ургюу_РежимРаботы</DataPath>
-											<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
-											<ContextMenu name="ургюу_РежимРаботыКонтекстноеМеню" id="1148"/>
-											<ExtendedTooltip name="ургюу_РежимРаботыРасширеннаяПодсказка" id="1149"/>
 										</InputField>
 										<InputField name="ургюу_УсловияТруда" id="1156">
 											<DataPath>Объект.ургюу_УсловияТруда</DataPath>
