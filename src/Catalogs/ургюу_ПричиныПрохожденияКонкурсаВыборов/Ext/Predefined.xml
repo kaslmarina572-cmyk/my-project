@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<PredefinedData xmlns="http://v8.1c.ru/8.3/xcf/predef" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="CatalogPredefinedItems" version="2.18">
+	<Item id="0906fb3a-5cd1-4394-a3fc-243c57ba6b92">
+		<Name>ПереводНаДругуюРаботу</Name>
+		<Code>000000002</Code>
+		<Description>Перевод на другую работу</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="b1624a2b-dc7d-469e-a214-2c48db5f2388">
+		<Name>ПриемНаРаботу</Name>
+		<Code>000000001</Code>
+		<Description>Прием на работу</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="ef861bf3-516c-41f4-92b1-b235efe09306">
+		<Name>ПродлениеТрудовогоДоговора</Name>
+		<Code>000000003</Code>
+		<Description>Продление трудового договора</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+</PredefinedData>

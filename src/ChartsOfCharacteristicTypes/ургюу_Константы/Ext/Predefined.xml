@@ -1,5 +1,41 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
 <PredefinedData xmlns="http://v8.1c.ru/8.3/xcf/predef" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="PlanOfCharacteristicKindPredefinedItems" version="2.18">
+	<Item id="f714e9a9-5a91-4f3a-a8f3-8f16e66af6f0">
+		<Name>БезИзбранияНаВыборнуюДолжность</Name>
+		<Code>000000016</Code>
+		<Description>Без избрания на выборную должность</Description>
+		<Type>
+			<v8:Type xmlns:d4p1="http://v8.1c.ru/8.1/data/enterprise/current-config">d4p1:CatalogRef.ургюу_Константы</v8:Type>
+		</Type>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="88ea9fa0-ac4c-48f7-8c48-74fbf07d4b0d">
+		<Name>БезИзбранияПоКонкурсуВЦеляхСохраненияНепрерывностиНД</Name>
+		<Code>000000014</Code>
+		<Description>Без избрания по конкурсу  в целях сохранения непрерывности научной деятельности</Description>
+		<Type>
+			<v8:Type xmlns:d4p1="http://v8.1c.ru/8.1/data/enterprise/current-config">d4p1:CatalogRef.ургюу_Константы</v8:Type>
+		</Type>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="dcbece70-a48f-45eb-b7b7-dcdea6caf503">
+		<Name>БезИзбранияПоКонкурсуВЦеляхСохраненияНепрерывностиУП</Name>
+		<Code>000000015</Code>
+		<Description>Без избрания по конкурсу  в целях сохранения непрерывности учебного процесса</Description>
+		<Type>
+			<v8:Type xmlns:d4p1="http://v8.1c.ru/8.1/data/enterprise/current-config">d4p1:CatalogRef.ургюу_Константы</v8:Type>
+		</Type>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="fe73f05f-d4ad-4a86-a9b4-83a149cd84cb">
+		<Name>БезИзбранияПоКонкурсуНаЗамещениеДолжности</Name>
+		<Code>000000017</Code>
+		<Description>Без избрания по конкурсу на замещение должности</Description>
+		<Type>
+			<v8:Type xmlns:d4p1="http://v8.1c.ru/8.1/data/enterprise/current-config">d4p1:CatalogRef.ургюу_Константы</v8:Type>
+		</Type>
+		<IsFolder>false</IsFolder>
+	</Item>
 	<Item id="2e1ceba1-a7b5-4165-8613-55601b5eae82">
 		<Name>Больничный</Name>
 		<Code>000000002</Code>
@@ -31,6 +67,24 @@
 		<Name>Внебюджет</Name>
 		<Code>000000004</Code>
 		<Description>Внебюджет</Description>
+		<Type>
+			<v8:Type xmlns:d4p1="http://v8.1c.ru/8.1/data/enterprise/current-config">d4p1:CatalogRef.ургюу_Константы</v8:Type>
+		</Type>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="29be1805-ede0-415d-abdc-39a5e0b1e019">
+		<Name>КатегорияНР</Name>
+		<Code>000000013</Code>
+		<Description>Категория НР</Description>
+		<Type>
+			<v8:Type xmlns:d4p1="http://v8.1c.ru/8.1/data/enterprise/current-config">d4p1:CatalogRef.ургюу_Константы</v8:Type>
+		</Type>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="c9d5d167-f17a-4718-aacd-5393cf7d89af">
+		<Name>КатегорияППС</Name>
+		<Code>000000012</Code>
+		<Description>Категория ППС</Description>
 		<Type>
 			<v8:Type xmlns:d4p1="http://v8.1c.ru/8.1/data/enterprise/current-config">d4p1:CatalogRef.ургюу_Константы</v8:Type>
 		</Type>
