@@ -28,6 +28,10 @@
 			<Name>ТрудовыеФункции</Name>
 			<Comment/>
 			<ExtendedConfigurationObject>ff3b4793-500f-4b25-bb98-8a8c35445027</ExtendedConfigurationObject>
+			<CodeLength>0</CodeLength>
+			<DescriptionLength>150</DescriptionLength>
+			<CodeType>String</CodeType>
+			<CodeAllowedLength>Variable</CodeAllowedLength>
 		</Properties>
 		<ChildObjects/>
 	</Catalog>

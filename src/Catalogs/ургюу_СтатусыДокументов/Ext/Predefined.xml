@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<PredefinedData xmlns="http://v8.1c.ru/8.3/xcf/predef" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="CatalogPredefinedItems" version="2.18">
+	<Item id="942bfc34-2764-496b-a620-07a547d979f1">
+		<Name>НаПодписи</Name>
+		<Code>000000002</Code>
+		<Description>На подписи</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="053fa048-7d8d-4ed9-8cd2-0de2b4a30dc1">
+		<Name>Подписан</Name>
+		<Code>000000003</Code>
+		<Description>Подписан</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="782c3f86-47a1-47da-9f9c-736d3d5626ca">
+		<Name>РаботникиОзнакомлены</Name>
+		<Code>000000004</Code>
+		<Description>Работник(и) ознакомлен(ы)</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="b01db4ea-c2cc-4d42-a2a9-0f9d894d50b0">
+		<Name>Согласование</Name>
+		<Code>000000001</Code>
+		<Description>Согласование</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+</PredefinedData>

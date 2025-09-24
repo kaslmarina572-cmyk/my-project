@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<PredefinedData xmlns="http://v8.1c.ru/8.3/xcf/predef" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="CatalogPredefinedItems" version="2.18">
+	<Item id="bb4b559f-d777-4741-90b1-eb468f12bebb">
+		<Name>Лекции</Name>
+		<Code>000000001</Code>
+		<Description>Лекции</Description>
+		<IsFolder>false</IsFolder>
+		<ChildItems>
+			<Item id="bd0b17cd-2b19-4b54-9e79-66e1a1348be8">
+				<Name>ДругаяАудиторнаяРабота</Name>
+				<Code>000000002</Code>
+				<Description>Другая аудиторная работа</Description>
+				<IsFolder>false</IsFolder>
+				<ChildItems>
+					<Item id="ab4b7baa-ccbd-433b-acbf-4aa73a58a59e">
+						<Name>РуководствоПодготовкойВыпускныхРабот</Name>
+						<Code>000000003</Code>
+						<Description>Руководство подготовкой выпускных работ</Description>
+						<IsFolder>false</IsFolder>
+						<ChildItems>
+							<Item id="c71e260b-952c-4d56-b124-2d9818e07a91">
+								<Name>ДругаяВнеаудиторнаяРабота</Name>
+								<Code>000000004</Code>
+								<Description>Другая внеаудиторная работа</Description>
+								<IsFolder>false</IsFolder>
+							</Item>
+						</ChildItems>
+					</Item>
+				</ChildItems>
+			</Item>
+		</ChildItems>
+	</Item>
+</PredefinedData>
