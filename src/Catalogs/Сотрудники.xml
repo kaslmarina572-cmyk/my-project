@@ -55,6 +55,19 @@
 					</Type>
 				</Properties>
 			</Attribute>
+			<Attribute uuid="3ae0cd9f-40a1-4296-b9f2-1f81efc07558">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ВАрхиве</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>0be23ee7-2744-4238-aae6-8cb1b220c38d</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Form>ФормаСписка</Form>
 		</ChildObjects>
 	</Catalog>
 </MetaDataObject>

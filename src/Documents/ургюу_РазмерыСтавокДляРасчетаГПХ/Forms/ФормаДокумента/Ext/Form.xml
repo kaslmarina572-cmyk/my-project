@@ -1,0 +1,457 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.18">
+	<AutoTime>CurrentOrLast</AutoTime>
+	<UsePostingMode>Auto</UsePostingMode>
+	<RepostOnWrite>true</RepostOnWrite>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<ChildItems>
+		<UsualGroup name="ГруппаНомерДата" id="150">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа номер дата</v8:content>
+				</v8:item>
+			</Title>
+			<Group>AlwaysHorizontal</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаНомерДатаРасширеннаяПодсказка" id="151"/>
+			<ChildItems>
+				<InputField name="Номер" id="1">
+					<DataPath>Объект.Number</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="НомерКонтекстноеМеню" id="2"/>
+					<ExtendedTooltip name="НомерРасширеннаяПодсказка" id="3"/>
+				</InputField>
+				<InputField name="Дата" id="4">
+					<DataPath>Объект.Date</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ДатаКонтекстноеМеню" id="5"/>
+					<ExtendedTooltip name="ДатаРасширеннаяПодсказка" id="6"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<InputField name="ДатаНачала" id="7">
+			<DataPath>Объект.ДатаНачала</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="ДатаНачалаКонтекстноеМеню" id="8"/>
+			<ExtendedTooltip name="ДатаНачалаРасширеннаяПодсказка" id="9"/>
+		</InputField>
+		<InputField name="Организация" id="13">
+			<DataPath>Объект.Организация</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="ОрганизацияКонтекстноеМеню" id="14"/>
+			<ExtendedTooltip name="ОрганизацияРасширеннаяПодсказка" id="15"/>
+		</InputField>
+		<InputField name="ПорядокОкругления" id="19">
+			<DataPath>Объект.ПорядокОкругления</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="ПорядокОкругленияКонтекстноеМеню" id="20"/>
+			<ExtendedTooltip name="ПорядокОкругленияРасширеннаяПодсказка" id="21"/>
+		</InputField>
+		<InputField name="РегистрационныйНомер" id="22">
+			<DataPath>Объект.РегистрационныйНомер</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="РегистрационныйНомерКонтекстноеМеню" id="23"/>
+			<ExtendedTooltip name="РегистрационныйНомерРасширеннаяПодсказка" id="24"/>
+		</InputField>
+		<InputField name="РегистрационнаяДата" id="25">
+			<DataPath>Объект.РегистрационнаяДата</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="РегистрационнаяДатаКонтекстноеМеню" id="26"/>
+			<ExtendedTooltip name="РегистрационнаяДатаРасширеннаяПодсказка" id="27"/>
+		</InputField>
+		<InputField name="Основание" id="28">
+			<DataPath>Объект.Основание</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="ОснованиеКонтекстноеМеню" id="29"/>
+			<ExtendedTooltip name="ОснованиеРасширеннаяПодсказка" id="30"/>
+		</InputField>
+		<Pages name="Страницы" id="31">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Страницы</v8:content>
+				</v8:item>
+			</Title>
+			<ExtendedTooltip name="СтраницыРасширеннаяПодсказка" id="32"/>
+			<ChildItems>
+				<Page name="ГруппаСтавки" id="33">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Ставки</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="ГруппаСтавкиРасширеннаяПодсказка" id="34"/>
+					<ChildItems>
+						<Table name="Ставки" id="35">
+							<Representation>List</Representation>
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<DataPath>Объект.Ставки</DataPath>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="СтавкиКонтекстноеМеню" id="36"/>
+							<AutoCommandBar name="СтавкиКоманднаяПанель" id="37"/>
+							<ExtendedTooltip name="СтавкиРасширеннаяПодсказка" id="38"/>
+							<SearchStringAddition name="СтавкиСтрокаПоиска" id="39">
+								<AdditionSource>
+									<Item>Ставки</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="СтавкиСтрокаПоискаКонтекстноеМеню" id="40"/>
+								<ExtendedTooltip name="СтавкиСтрокаПоискаРасширеннаяПодсказка" id="41"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="СтавкиСостояниеПросмотра" id="42">
+								<AdditionSource>
+									<Item>Ставки</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="СтавкиСостояниеПросмотраКонтекстноеМеню" id="43"/>
+								<ExtendedTooltip name="СтавкиСостояниеПросмотраРасширеннаяПодсказка" id="44"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="СтавкиУправлениеПоиском" id="45">
+								<AdditionSource>
+									<Item>Ставки</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="СтавкиУправлениеПоискомКонтекстноеМеню" id="46"/>
+								<ExtendedTooltip name="СтавкиУправлениеПоискомРасширеннаяПодсказка" id="47"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<LabelField name="СтавкиНомерСтроки" id="48">
+									<DataPath>Объект.Ставки.LineNumber</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="СтавкиНомерСтрокиКонтекстноеМеню" id="49"/>
+									<ExtendedTooltip name="СтавкиНомерСтрокиРасширеннаяПодсказка" id="50"/>
+								</LabelField>
+								<InputField name="СтавкиУровеньПодготовкиОбучающихся" id="51">
+									<DataPath>Объект.Ставки.УровеньПодготовкиОбучающихся</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="СтавкиУровеньПодготовкиОбучающихсяКонтекстноеМеню" id="52"/>
+									<ExtendedTooltip name="СтавкиУровеньПодготовкиОбучающихсяРасширеннаяПодсказка" id="53"/>
+								</InputField>
+								<InputField name="СтавкиУченаяСтепень" id="54">
+									<DataPath>Объект.Ставки.УченаяСтепень</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="СтавкиУченаяСтепеньКонтекстноеМеню" id="55"/>
+									<ExtendedTooltip name="СтавкиУченаяСтепеньРасширеннаяПодсказка" id="56"/>
+								</InputField>
+								<InputField name="СтавкиУченоеЗвание" id="57">
+									<DataPath>Объект.Ставки.УченоеЗвание</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="СтавкиУченоеЗваниеКонтекстноеМеню" id="58"/>
+									<ExtendedTooltip name="СтавкиУченоеЗваниеРасширеннаяПодсказка" id="59"/>
+								</InputField>
+								<InputField name="СтавкиЛекции" id="60">
+									<DataPath>Объект.Ставки.Лекции</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="СтавкиЛекцииКонтекстноеМеню" id="61"/>
+									<ExtendedTooltip name="СтавкиЛекцииРасширеннаяПодсказка" id="62"/>
+								</InputField>
+								<InputField name="СтавкиДругаяАудиторнаяРабота" id="63">
+									<DataPath>Объект.Ставки.ДругаяАудиторнаяРабота</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="СтавкиДругаяАудиторнаяРаботаКонтекстноеМеню" id="64"/>
+									<ExtendedTooltip name="СтавкиДругаяАудиторнаяРаботаРасширеннаяПодсказка" id="65"/>
+								</InputField>
+								<InputField name="СтавкиРуководствоПодготовкойВыпускныхРабот" id="66">
+									<DataPath>Объект.Ставки.РуководствоПодготовкойВыпускныхРабот</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="СтавкиРуководствоПодготовкойВыпускныхРаботКонтекстноеМеню" id="67"/>
+									<ExtendedTooltip name="СтавкиРуководствоПодготовкойВыпускныхРаботРасширеннаяПодсказка" id="68"/>
+								</InputField>
+								<InputField name="СтавкиДругаяВнеаудиторнаяРабота" id="69">
+									<DataPath>Объект.Ставки.ДругаяВнеаудиторнаяРабота</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="СтавкиДругаяВнеаудиторнаяРаботаКонтекстноеМеню" id="70"/>
+									<ExtendedTooltip name="СтавкиДругаяВнеаудиторнаяРаботаРасширеннаяПодсказка" id="71"/>
+								</InputField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+				<Page name="ГруппаСтавкиПоСпортивнымИлиПочетнымЗваниям" id="72">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Ставки по спортивным (почетным) званиям</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="ГруппаСтавкиПоСпортивнымИлиПочетнымЗваниямРасширеннаяПодсказка" id="73"/>
+					<ChildItems>
+						<Table name="СтавкиПоСпортивнымИлиПочетнымЗваниям" id="74">
+							<Representation>List</Representation>
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<DataPath>Объект.СтавкиПоСпортивнымИлиПочетнымЗваниям</DataPath>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="СтавкиПоСпортивнымИлиПочетнымЗваниямКонтекстноеМеню" id="75"/>
+							<AutoCommandBar name="СтавкиПоСпортивнымИлиПочетнымЗваниямКоманднаяПанель" id="76"/>
+							<ExtendedTooltip name="СтавкиПоСпортивнымИлиПочетнымЗваниямРасширеннаяПодсказка" id="77"/>
+							<SearchStringAddition name="СтавкиПоСпортивнымИлиПочетнымЗваниямСтрокаПоиска" id="78">
+								<AdditionSource>
+									<Item>СтавкиПоСпортивнымИлиПочетнымЗваниям</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="СтавкиПоСпортивнымИлиПочетнымЗваниямСтрокаПоискаКонтекстноеМеню" id="79"/>
+								<ExtendedTooltip name="СтавкиПоСпортивнымИлиПочетнымЗваниямСтрокаПоискаРасширеннаяПодсказка" id="80"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="СтавкиПоСпортивнымИлиПочетнымЗваниямСостояниеПросмотра" id="81">
+								<AdditionSource>
+									<Item>СтавкиПоСпортивнымИлиПочетнымЗваниям</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="СтавкиПоСпортивнымИлиПочетнымЗваниямСостояниеПросмотраКонтекстноеМеню" id="82"/>
+								<ExtendedTooltip name="СтавкиПоСпортивнымИлиПочетнымЗваниямСостояниеПросмотраРасширеннаяПодсказка" id="83"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="СтавкиПоСпортивнымИлиПочетнымЗваниямУправлениеПоиском" id="84">
+								<AdditionSource>
+									<Item>СтавкиПоСпортивнымИлиПочетнымЗваниям</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="СтавкиПоСпортивнымИлиПочетнымЗваниямУправлениеПоискомКонтекстноеМеню" id="85"/>
+								<ExtendedTooltip name="СтавкиПоСпортивнымИлиПочетнымЗваниямУправлениеПоискомРасширеннаяПодсказка" id="86"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<LabelField name="СтавкиПоСпортивнымИлиПочетнымЗваниямНомерСтроки" id="87">
+									<DataPath>Объект.СтавкиПоСпортивнымИлиПочетнымЗваниям.LineNumber</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="СтавкиПоСпортивнымИлиПочетнымЗваниямНомерСтрокиКонтекстноеМеню" id="88"/>
+									<ExtendedTooltip name="СтавкиПоСпортивнымИлиПочетнымЗваниямНомерСтрокиРасширеннаяПодсказка" id="89"/>
+								</LabelField>
+								<InputField name="СтавкиПоСпортивнымИлиПочетнымЗваниямСпортивноеИлиПочетноеЗвание" id="90">
+									<DataPath>Объект.СтавкиПоСпортивнымИлиПочетнымЗваниям.СпортивноеИлиПочетноеЗвание</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="СтавкиПоСпортивнымИлиПочетнымЗваниямСпортивноеИлиПочетноеЗваниеКонтекстноеМеню" id="91"/>
+									<ExtendedTooltip name="СтавкиПоСпортивнымИлиПочетнымЗваниямСпортивноеИлиПочетноеЗваниеРасширеннаяПодсказка" id="92"/>
+								</InputField>
+								<InputField name="СтавкиПоСпортивнымИлиПочетнымЗваниямСумма" id="93">
+									<DataPath>Объект.СтавкиПоСпортивнымИлиПочетнымЗваниям.Сумма</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="СтавкиПоСпортивнымИлиПочетнымЗваниямСуммаКонтекстноеМеню" id="94"/>
+									<ExtendedTooltip name="СтавкиПоСпортивнымИлиПочетнымЗваниямСуммаРасширеннаяПодсказка" id="95"/>
+								</InputField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+				<Page name="ГруппаСтавкиПоВидамРабот" id="96">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Ставки по видам работ</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="ГруппаСтавкиПоВидамРаботРасширеннаяПодсказка" id="97"/>
+					<ChildItems>
+						<Table name="СтавкиПоВидамРабот" id="98">
+							<Representation>List</Representation>
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<DataPath>Объект.СтавкиПоВидамРабот</DataPath>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="СтавкиПоВидамРаботКонтекстноеМеню" id="99"/>
+							<AutoCommandBar name="СтавкиПоВидамРаботКоманднаяПанель" id="100"/>
+							<ExtendedTooltip name="СтавкиПоВидамРаботРасширеннаяПодсказка" id="101"/>
+							<SearchStringAddition name="СтавкиПоВидамРаботСтрокаПоиска" id="102">
+								<AdditionSource>
+									<Item>СтавкиПоВидамРабот</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="СтавкиПоВидамРаботСтрокаПоискаКонтекстноеМеню" id="103"/>
+								<ExtendedTooltip name="СтавкиПоВидамРаботСтрокаПоискаРасширеннаяПодсказка" id="104"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="СтавкиПоВидамРаботСостояниеПросмотра" id="105">
+								<AdditionSource>
+									<Item>СтавкиПоВидамРабот</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="СтавкиПоВидамРаботСостояниеПросмотраКонтекстноеМеню" id="106"/>
+								<ExtendedTooltip name="СтавкиПоВидамРаботСостояниеПросмотраРасширеннаяПодсказка" id="107"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="СтавкиПоВидамРаботУправлениеПоиском" id="108">
+								<AdditionSource>
+									<Item>СтавкиПоВидамРабот</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="СтавкиПоВидамРаботУправлениеПоискомКонтекстноеМеню" id="109"/>
+								<ExtendedTooltip name="СтавкиПоВидамРаботУправлениеПоискомРасширеннаяПодсказка" id="110"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<LabelField name="СтавкиПоВидамРаботНомерСтроки" id="111">
+									<DataPath>Объект.СтавкиПоВидамРабот.LineNumber</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="СтавкиПоВидамРаботНомерСтрокиКонтекстноеМеню" id="112"/>
+									<ExtendedTooltip name="СтавкиПоВидамРаботНомерСтрокиРасширеннаяПодсказка" id="113"/>
+								</LabelField>
+								<InputField name="СтавкиПоВидамРаботВидРаботы" id="114">
+									<DataPath>Объект.СтавкиПоВидамРабот.ВидРаботы</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="СтавкиПоВидамРаботВидРаботыКонтекстноеМеню" id="115"/>
+									<ExtendedTooltip name="СтавкиПоВидамРаботВидРаботыРасширеннаяПодсказка" id="116"/>
+								</InputField>
+								<InputField name="СтавкиПоВидамРаботДолжностьГПХ" id="117">
+									<DataPath>Объект.СтавкиПоВидамРабот.ДолжностьГПХ</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="СтавкиПоВидамРаботДолжностьГПХКонтекстноеМеню" id="118"/>
+									<ExtendedTooltip name="СтавкиПоВидамРаботДолжностьГПХРасширеннаяПодсказка" id="119"/>
+								</InputField>
+								<InputField name="СтавкиПоВидамРаботСумма" id="120">
+									<DataPath>Объект.СтавкиПоВидамРабот.Сумма</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="СтавкиПоВидамРаботСуммаКонтекстноеМеню" id="121"/>
+									<ExtendedTooltip name="СтавкиПоВидамРаботСуммаРасширеннаяПодсказка" id="122"/>
+								</InputField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+				<Page name="ГруппаПункты" id="123">
+					<Visible>false</Visible>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Пункты</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="ГруппаПунктыРасширеннаяПодсказка" id="124"/>
+					<ChildItems>
+						<Table name="Пункты" id="125">
+							<Representation>List</Representation>
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<DataPath>Объект.Пункты</DataPath>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="ПунктыКонтекстноеМеню" id="126"/>
+							<AutoCommandBar name="ПунктыКоманднаяПанель" id="127"/>
+							<ExtendedTooltip name="ПунктыРасширеннаяПодсказка" id="128"/>
+							<SearchStringAddition name="ПунктыСтрокаПоиска" id="129">
+								<AdditionSource>
+									<Item>Пункты</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ПунктыСтрокаПоискаКонтекстноеМеню" id="130"/>
+								<ExtendedTooltip name="ПунктыСтрокаПоискаРасширеннаяПодсказка" id="131"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="ПунктыСостояниеПросмотра" id="132">
+								<AdditionSource>
+									<Item>Пункты</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ПунктыСостояниеПросмотраКонтекстноеМеню" id="133"/>
+								<ExtendedTooltip name="ПунктыСостояниеПросмотраРасширеннаяПодсказка" id="134"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="ПунктыУправлениеПоиском" id="135">
+								<AdditionSource>
+									<Item>Пункты</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="ПунктыУправлениеПоискомКонтекстноеМеню" id="136"/>
+								<ExtendedTooltip name="ПунктыУправлениеПоискомРасширеннаяПодсказка" id="137"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<LabelField name="ПунктыНомерСтроки" id="138">
+									<DataPath>Объект.Пункты.LineNumber</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ПунктыНомерСтрокиКонтекстноеМеню" id="139"/>
+									<ExtendedTooltip name="ПунктыНомерСтрокиРасширеннаяПодсказка" id="140"/>
+								</LabelField>
+								<InputField name="ПунктыНомерПункта" id="141">
+									<DataPath>Объект.Пункты.НомерПункта</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ПунктыНомерПунктаКонтекстноеМеню" id="142"/>
+									<ExtendedTooltip name="ПунктыНомерПунктаРасширеннаяПодсказка" id="143"/>
+								</InputField>
+								<InputField name="ПунктыСодержаниеПункта" id="144">
+									<DataPath>Объект.Пункты.СодержаниеПункта</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ПунктыСодержаниеПунктаКонтекстноеМеню" id="145"/>
+									<ExtendedTooltip name="ПунктыСодержаниеПунктаРасширеннаяПодсказка" id="146"/>
+								</InputField>
+								<InputField name="ПунктыПечатьПункта" id="147">
+									<DataPath>Объект.Пункты.ПечатьПункта</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ПунктыПечатьПунктаКонтекстноеМеню" id="148"/>
+									<ExtendedTooltip name="ПунктыПечатьПунктаРасширеннаяПодсказка" id="149"/>
+								</InputField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+			</ChildItems>
+		</Pages>
+		<UsualGroup name="ГруппаКомментарийОтветственный" id="152">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа комментарий ответственный</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа комментарий ответственный</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаКомментарийОтветственныйРасширеннаяПодсказка" id="153"/>
+			<ChildItems>
+				<InputField name="Комментарий" id="10">
+					<DataPath>Объект.Комментарий</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="КомментарийКонтекстноеМеню" id="11"/>
+					<ExtendedTooltip name="КомментарийРасширеннаяПодсказка" id="12"/>
+				</InputField>
+				<InputField name="Ответственный" id="16">
+					<DataPath>Объект.Ответственный</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ОтветственныйКонтекстноеМеню" id="17"/>
+					<ExtendedTooltip name="ОтветственныйРасширеннаяПодсказка" id="18"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DocumentObject.ургюу_РазмерыСтавокДляРасчетаГПХ</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+			<UseAlways>
+				<Field>Объект.RegisterRecords</Field>
+			</UseAlways>
+		</Attribute>
+	</Attributes>
+</Form>

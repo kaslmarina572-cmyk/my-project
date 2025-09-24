@@ -391,6 +391,38 @@
 												</InputField>
 											</ChildItems>
 										</UsualGroup>
+										<UsualGroup name="ургюу_ГруппаКонкурсыВыборы" id="905">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Ургюу группа конкурсы выборы</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Ургюу группа конкурсы выборы</v8:content>
+												</v8:item>
+											</ToolTip>
+											<Group>AlwaysHorizontal</Group>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="ургюу_ГруппаКонкурсыВыборыРасширеннаяПодсказка" id="906"/>
+											<ChildItems>
+												<InputField name="ургюу_ИзбраниеПоКонкурсуВыборам" id="902">
+													<DataPath>Объект.ургюу_ИзбраниеПоКонкурсуВыборам</DataPath>
+													<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+													<ContextMenu name="ургюу_ИзбраниеПоКонкурсуВыборамКонтекстноеМеню" id="903"/>
+													<ExtendedTooltip name="ургюу_ИзбраниеПоКонкурсуВыборамРасширеннаяПодсказка" id="904"/>
+												</InputField>
+												<Button name="ургюу_ЗаполнитьПоКонкурсу" id="907">
+													<Type>UsualButton</Type>
+													<Representation>Picture</Representation>
+													<CommandName>Form.Command.ургюу_ЗаполнитьПоКонкурсу</CommandName>
+													<ExtendedTooltip name="ургюу_ЗаполнитьПоКонкурсуРасширеннаяПодсказка" id="908"/>
+												</Button>
+											</ChildItems>
+										</UsualGroup>
 										<InputField name="Подразделение" id="106">
 											<DataPath>Объект.Подразделение</DataPath>
 											<ContextMenu name="ПодразделениеКонтекстноеМеню" id="107"/>
@@ -1395,6 +1427,13 @@
 													<Width>20</Width>
 													<ContextMenu name="НачисленияНачислениеКонтекстноеМеню" id="139"/>
 													<ExtendedTooltip name="НачисленияНачислениеExtendedTooltip" id="297"/>
+												</InputField>
+												<InputField name="Начисленияургюу_ДатаОкончания" id="899">
+													<DataPath>Объект.Начисления.ургюу_ДатаОкончания</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+													<ContextMenu name="Начисленияургюу_ДатаОкончанияКонтекстноеМеню" id="900"/>
+													<ExtendedTooltip name="Начисленияургюу_ДатаОкончанияРасширеннаяПодсказка" id="901"/>
 												</InputField>
 												<InputField name="НачисленияРазмер" id="175">
 													<DataPath>Объект.Начисления.Размер</DataPath>
@@ -2616,6 +2655,28 @@
 			</dcsset:item>
 		</ConditionalAppearance>
 	</Attributes>
+	<Commands>
+		<Command name="ургюу_ЗаполнитьПоКонкурсу" id="1000000">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заполнить по результату конкурса, выборов</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заполнить по результату конкурса, выборов</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>CommonPicture.ЗаполнитьФорму</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action callType="After">ургюу_ЗаполнитьПоКонкурсуПосле</Action>
+			<Representation>Picture</Representation>
+		</Command>
+	</Commands>
 	<BaseForm version="2.18">
 		<AutoTime>CurrentOrLast</AutoTime>
 		<UsePostingMode>Auto</UsePostingMode>
