@@ -292,6 +292,38 @@
 								</InputField>
 							</ChildItems>
 						</UsualGroup>
+						<UsualGroup name="ургюу_ГруппаКонкурсыВыборы" id="1159">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Ургюу группа конкурсы выборы</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Ургюу группа конкурсы выборы</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>AlwaysHorizontal</Group>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ургюу_ГруппаКонкурсыВыборыРасширеннаяПодсказка" id="1160"/>
+							<ChildItems>
+								<InputField name="ургюу_ИзбраниеПоКонкурсуВыборам" id="1161">
+									<DataPath>Объект.ургюу_ИзбраниеПоКонкурсуВыборам</DataPath>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ургюу_ИзбраниеПоКонкурсуВыборамКонтекстноеМеню" id="1162"/>
+									<ExtendedTooltip name="ургюу_ИзбраниеПоКонкурсуВыборамРасширеннаяПодсказка" id="1163"/>
+								</InputField>
+								<Button name="ургюу_ЗаполнитьПоКонкурсу" id="1164">
+									<Type>UsualButton</Type>
+									<Representation>Picture</Representation>
+									<CommandName>Form.Command.ургюу_ЗаполнитьПоКонкурсу</CommandName>
+									<ExtendedTooltip name="ургюу_ЗаполнитьПоКонкурсуРасширеннаяПодсказка" id="1165"/>
+								</Button>
+							</ChildItems>
+						</UsualGroup>
 					</ChildItems>
 				</UsualGroup>
 				<UsualGroup name="Дополнительно" id="43">
@@ -1170,6 +1202,42 @@
 															<ContextMenu name="БухучетЗарплатыКомментарийКонтекстноеМеню" id="1130"/>
 															<ExtendedTooltip name="БухучетЗарплатыКомментарийРасширеннаяПодсказка" id="1131"/>
 														</LabelField>
+													</ChildItems>
+												</UsualGroup>
+												<UsualGroup name="ургюу_ГруппаРежимРаботы" id="1166">
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Ургюу группа режим работы</v8:content>
+														</v8:item>
+													</Title>
+													<ToolTip>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Ургюу группа режим работы</v8:content>
+														</v8:item>
+													</ToolTip>
+													<Representation>None</Representation>
+													<ShowTitle>false</ShowTitle>
+													<ExtendedTooltip name="ургюу_ГруппаРежимРаботыРасширеннаяПодсказка" id="1167"/>
+													<ChildItems>
+														<CheckBoxField name="ургюу_ИзменитьРежимРаботы" id="1168">
+															<DataPath>Объект.ургюу_ИзменитьРежимРаботы</DataPath>
+															<TitleFont ref="sys:DefaultGUIFont" bold="true" italic="false" underline="false" strikeout="false" kind="WindowsFont"/>
+															<TitleLocation>Right</TitleLocation>
+															<CheckBoxType>Auto</CheckBoxType>
+															<ContextMenu name="ургюу_ИзменитьРежимРаботыКонтекстноеМеню" id="1169"/>
+															<ExtendedTooltip name="ургюу_ИзменитьРежимРаботыРасширеннаяПодсказка" id="1170"/>
+															<Events>
+																<Event name="OnChange" callType="After">ургюу_ургюу_ИзменитьРежимРаботыПриИзмененииПосле</Event>
+															</Events>
+														</CheckBoxField>
+														<InputField name="ургюу_РежимРаботы" id="1147">
+															<DataPath>Объект.ургюу_РежимРаботы</DataPath>
+															<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+															<ContextMenu name="ургюу_РежимРаботыКонтекстноеМеню" id="1148"/>
+															<ExtendedTooltip name="ургюу_РежимРаботыРасширеннаяПодсказка" id="1149"/>
+														</InputField>
 													</ChildItems>
 												</UsualGroup>
 											</ChildItems>
@@ -3490,6 +3558,18 @@
 											<ContextMenu name="ОснованиеПереводаКонтекстноеМеню" id="267"/>
 											<ExtendedTooltip name="ОснованиеПереводаExtendedTooltip" id="445"/>
 										</InputField>
+										<InputField name="ургюу_ЗамещаемыйСотрудник" id="1144">
+											<DataPath>Объект.ургюу_ЗамещаемыйСотрудник</DataPath>
+											<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+											<ContextMenu name="ургюу_ЗамещаемыйСотрудникКонтекстноеМеню" id="1145"/>
+											<ExtendedTooltip name="ургюу_ЗамещаемыйСотрудникРасширеннаяПодсказка" id="1146"/>
+										</InputField>
+										<InputField name="ургюу_УсловияТруда" id="1156">
+											<DataPath>Объект.ургюу_УсловияТруда</DataPath>
+											<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+											<ContextMenu name="ургюу_УсловияТрудаКонтекстноеМеню" id="1157"/>
+											<ExtendedTooltip name="ургюу_УсловияТрудаРасширеннаяПодсказка" id="1158"/>
+										</InputField>
 									</ChildItems>
 								</UsualGroup>
 							</ChildItems>
@@ -3795,6 +3875,28 @@
 			</dcsset:item>
 		</ConditionalAppearance>
 	</Attributes>
+	<Commands>
+		<Command name="ургюу_ЗаполнитьПоКонкурсу" id="1000000">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заполнить по результату конкурса, выборов</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заполнить по результату конкурса, выборов</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>CommonPicture.ЗаполнитьФорму</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action callType="After">ургюу_ЗаполнитьПоКонкурсуПосле</Action>
+			<Representation>Picture</Representation>
+		</Command>
+	</Commands>
 	<BaseForm version="2.18">
 		<CommandSet>
 			<ExcludedCommand>Post</ExcludedCommand>
